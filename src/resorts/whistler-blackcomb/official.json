@@ -1,0 +1,1302 @@
+{
+  "source": "Whistler Blackcomb 2026-27 winter trail map (whistlerblackcomb.com/-/aemasset/.../winter-2026-2027/20261123_WB_winter-trail_map_001.pdf, page 2 main map plus the Symphony, 7th Heaven and Blackcomb Glacier insets on page 1); spellings checked against the Terrain & Lift Status page (TerrainStatusFeed, 2026-12-20). North American colours: GREEN = green circle, BLUE = blue square, BLACK = black diamond, DOUBLE_BLACK = double black diamond. Runs drawn with both a diamond and a double diamond (Flute Bowl, North Flute Bowl) are DOUBLE_BLACK. Left out: Whistler Bowl, West Cirque and West Ridge (CLOSED FOR 2027 on the map), terrain parks, learning zones and kids' trails. officialCounts.lifts is the map's printed total (34); the list has the 26 lifts the map draws (the three gondolas split at their mid-stations, as in the lift status feed) plus the 9 carpets in the data.",
+  "officialCounts": {
+    "green": 38,
+    "blue": 81,
+    "red": 0,
+    "black": 83,
+    "doubleBlack": 19,
+    "lifts": 34
+  },
+  "slopes": [
+    {
+      "name": "Crystal Road",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Crosscut",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Come-a-Long",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Catskinner Traverse",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Southside Green",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "7th Avenue",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Expressway",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Last Resort",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Sunset Boulevard",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Easy Out",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Over Easy",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Greenline",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Sunnyside Up",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Download Road",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Dale's Way",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Mainline - Lower",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Merlin",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Village Run",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Yellow Brick Road",
+      "colour": "GREEN",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Rock Alley",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Pumpkin Way",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Crystal Traverse",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Blueline",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Jersey Cream",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Cougar Milk",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Wally World",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Wishbone",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Ross' Gold",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Buzz Cut",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Honeycomb",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Cruiser",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Ridge Runner",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Rock 'n' Roll",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Trapline",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "White Light",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Twist & Shout",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Backstage Pass",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Crystal Glide",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Glacier Road",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Cloud Nine",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Hugh's Heaven",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Panorama",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Sluiceway",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Big Easy",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Countdown",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Racer Alley",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Springboard",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Zig Zag",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Espresso",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Stoker",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Strawline",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Jackpot",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Slingshot",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Grub Stake",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Mainline - Upper",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "School Marm",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Shorthorn",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Cruiser - Lower",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Gear Jammer - Lower",
+      "colour": "BLUE",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Showcase",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Showcase Bowl",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Showcase Traverse",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Glacier Drive",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Entrance to Blackcomb Glacier",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Blackcomb Glacier",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Brownlie Basin",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Entrance to Grey Zone",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Dave's Day Off",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Secret Bowl",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Secret Chute",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Quasar",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Dakine",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Overbite",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Straight Shot",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Davies Dervish",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "The Bite",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Staircase",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Blowdown",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Jersey Cream Wall",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Gnarly Knots",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Cruiser Bumps",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Stoker Bumps",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Log Jam",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Rider's Revenge",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Arthur's Choice",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Lakeside Bowl",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Xhiggy's Meadow",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Angel Dust",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Sunburn",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Everglades",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Yard Sale",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Watch Out",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Where's Joe",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Raptor's Ride",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Bark Sandwich",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Catskinner",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Renegade",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Little Cub",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "So Sweet",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Gear Jammer",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Undercut",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Freefall",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Black Magic",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Upper Glacier Road",
+      "colour": "BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Horstman Face",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Spanky's Ladder",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Sylvain",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Saudan Couloir",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Pakalolo",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Cougar Chute",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Jersey Cream Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Outer Limits",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Sapphire Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Garnet Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Diamond Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Ruby Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Burnt Stew Trail",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Pika's Traverse",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Mathews Traverse",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Ego Bowl - Upper",
+      "colour": "GREEN",
+      "sector": "Whistler",
+      "osmName": "Ego Bowl"
+    },
+    {
+      "name": "Ego Bowl - Lower",
+      "colour": "GREEN",
+      "sector": "Whistler",
+      "osmName": "Ego Bowl"
+    },
+    {
+      "name": "Upper Whiskey Jack",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Lower Whiskey Jack",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Marmot",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Sidewinder",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Lower Ratfink",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Upper Olympic",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Lower Olympic",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Fantastic",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Pony Trail",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Porcupine",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Papoose",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Banana Peel",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Bear Cub",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Expressway (Whistler)",
+      "colour": "GREEN",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Jeff's Ode to Joy",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Glissando",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Glissando Glades",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Adagio",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Rhapsody Bowl",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Staccato Glades",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Harmony Ridge",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Krummholz",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "The Glades",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Harmony Piste",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Rabbit Tracks",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "G.S.",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Blue Road",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Green Acres",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Jolly Green Giant",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Cougar",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Emerald Forest",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Coyote",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Bobcat",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Bean Sprout",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Old Crow",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Ptarmigan",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Ridge Run",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Headwall",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "T-Bar Run",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Old Man",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Orange Peel",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Fisheye",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Little Red Run",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Franz's",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Peak to Creek - Upper",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Peak to Creek - Lower",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Highway 86",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Seppo's - Lower",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Tokum",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Crabapple",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Northern Lights",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Cross Roads",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Frondola",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Kadenwood Trail",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Kadenwood",
+      "colour": "BLUE",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Encore Ridge",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Access to Flute Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Crescendo",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Sun Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Harvey's",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Robertson's",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Harmony Horseshoes",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Camel Humps",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "McConkey's",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Low Roll",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Die Hard",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Kaleidoscope",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Boomer Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Gun Barrels",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Chunky's Choice",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Ratfink",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Pale Face",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Closed Captions",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "T-Bar Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Little Whistler",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Glacier Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "The Saddle",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Surprise",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Shale Slope",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Franz's Meadows",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Wild Card",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Jimmy's Joker",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Raven",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Seppo's - Upper",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Bear Paw",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Upper Dave Murray Downhill",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Dave Murray Downhill - Lower",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Goat's Gully",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Doom & Gloom",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Grande Finale",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "West Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Bagel Bowl",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Bernie's Bumps",
+      "colour": "BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Flute Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "North Flute Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "The Couloir",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "The Cirque",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Monday's",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Cockalorum",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Stefan's Chute",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Whistler"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Excalibur Gondola - Lower",
+      "type": "GONDOLA",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Excalibur Gondola - Upper",
+      "type": "GONDOLA",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Blackcomb Gondola - Lower",
+      "type": "GONDOLA",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Blackcomb Gondola - Upper",
+      "type": "GONDOLA",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Magic Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Excelerator Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Catskinner Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Jersey Cream Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Crystal Ridge Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Glacier Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "7th Heaven Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Showcase Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Blackcomb Kids Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Chateau Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Base2 Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "It Happens Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Blackcomb"
+    },
+    {
+      "name": "Peak 2 Peak Gondola",
+      "type": "GONDOLA",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Whistler Village Gondola - Lower",
+      "type": "GONDOLA",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Whistler Village Gondola - Upper",
+      "type": "GONDOLA",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Creekside Gondola",
+      "type": "GONDOLA",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Fitzsimmons Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Garbanzo Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Olympic Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Big Red Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Franz's Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Emerald 6 Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Harmony 6 Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Symphony Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Peak Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "T-Bar",
+      "type": "DRAG_LIFT",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Super Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Whistler"
+    },
+    {
+      "name": "It Happens Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Never Ever Flats Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Scampland Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Top Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Whistler"
+    },
+    {
+      "name": "Creekside Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Whistler"
+    }
+  ]
+}

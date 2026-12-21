@@ -54,8 +54,10 @@ connect. Corrections live in `src/resorts/<id>/overrides.json`; `official.json` 
 | Jackson Hole | Resort trail feed, checked against the 2026-27 map | 132/136 slopes, 13/13 lifts |
 | Banff Sunshine Village | Lifts & trails report, checked against the four current maps | 127/129 slopes, 12/12 lifts |
 | Lake Louise | Status feed, checked against the 2025-26 maps (no 2026-27 map yet) | 155/169 slopes, 13/13 lifts |
+| Whistler Blackcomb | The 2026-27 map (main map and three insets), spellings from the terrain status page | 215/221 slopes, 36/36 lifts |
+| Mammoth Mountain | The 2026-27 map; its "Difficult" rating (blue square in a black diamond) counts as black | 139/163 slopes, 25/25 lifts |
 
-The four North American resorts use their own scale: green circle, blue square, black diamond and double
+The North American resorts use their own scale: green circle, blue square, black diamond and double
 black diamond (no red); the level picker shows it there. Double blacks come from each resort's run list.
 
 No colour differences remain. Chamonix is four areas not linked by ski (Brévent-Flégère, Grands
@@ -70,7 +72,8 @@ Official map PDFs go in `maps/<id>/` (git-ignored, never shipped: the artwork be
 `/api/lift-status?resort=<id>` (a Vercel function) relays Tignes' Lumiplan widget, Chamonix's Lumiplan
 bulletin and the Lumiplay maps of Paradiski and La Clusaz. Serre Chevalier has none. The four North
 American resorts' own pages and feeds are relayed too: Whitefish's snow report, Jackson Hole's website
-backend, Banff Sunshine's lifts & trails report and Lake Louise's status app. Closed lifts are left out of routes unless "Include closed lifts" is on. These feeds are
+backend, Banff Sunshine's lifts & trails report, Lake Louise's status app and Whistler Blackcomb's terrain
+& lift status page. Mammoth has none: its only feed needs a token from the website's code, which isn't used. Closed lifts are left out of routes unless "Include closed lifts" is on. These feeds are
 undocumented: ask the resorts for permission before relying on them. The Android app doesn't call them.
 
 ## Tools

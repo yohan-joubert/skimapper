@@ -1,0 +1,444 @@
+{
+  "difficultyConvention": "north_america",
+  "renames": {
+    "Panorama Gondola Lower": "Lower Panorama Gondola",
+    "Panorama Gondola Upper": "Upper Panorama Gondola",
+    "Discovery Express": "Discovery Chair",
+    "Avalanche Chute 1": "Avalanche Chutes",
+    "Avalance Chute 2": "Avalanche Chutes",
+    "Avalance Chute 3": "Avalanche Chutes",
+    "Dropout Chute 1": "Dropout Chutes",
+    "Dropout Chute 2": "Dropout Chutes",
+    "Drop Out Chute 3": "Dropout Chutes",
+    "Wipeout Chute 1": "Wipeout Chutes",
+    "Wipeout Chute 2": "Wipeout Chutes",
+    "Wipeout Chute 3": "Wipeout Chutes",
+    "P1": "Paranoid Chutes",
+    "P2": "Paranoid Chutes",
+    "P3": "Paranoid Chutes",
+    "P4": "Paranoid Chutes",
+    "Blue Jay": "Bluejay",
+    "Chickadee": "Antin Alley / Chickadee",
+    "Clover Leaf": "Cloverleaf",
+    "Commin Through": "Comin' Thru",
+    "Dave's Glade": "Dave's Glades",
+    "Daves Run": "Dave's Run",
+    "Dragons Back": "Dragon's Back",
+    "Dragons Tail": "Dragon's Tail",
+    "Easy Over": "Over Easy",
+    "Fascination": "Snowflakes / Fascination",
+    "Havent The Foggiest": "Haven't The Foggiest",
+    "Hemlock Bowl": "The Hemlocks",
+    "Jills Run": "Jill's Run",
+    "Kiwi Flat": "Kiwi Flats",
+    "Old Comeback Trail": "Old Comeback",
+    "Patrolmens": "Patrolmen's",
+    "Phantoms Escape": "Phantom's Escape",
+    "Philippes": "Philippe's",
+    "Red Tail": "Redtail",
+    "Repeat": "Repeat 22",
+    "Roger's Ridge": "Rogers' Ridge",
+    "Saint Moritz": "St. Moritz",
+    "Sesame Street West": "Sesame Street",
+    "Side Show": "Sideshow",
+    "Ski Back Trail": "Village Ski Back Trail",
+    "Solitude": "Lower Solitude",
+    "Starr Chute": "Starr Chutes",
+    "The Wall": "Wall",
+    "Water Tank": "Watertank",
+    "White Bark Bowl": "Whitebark Bowl",
+    "White Bark Ridge": "Whitebark Ridge",
+    "Back For More": "Upper Back For More",
+    "Gretel": "Village Ski Back Trail"
+  },
+  "unnamed": [
+    "Saint Moritz, Mambo",
+    "Gus Pasture",
+    "Powder Bowl",
+    "Waterfall",
+    "Roger's Right",
+    "Baby Gravy",
+    "Sign Line",
+    "The Hump",
+    "East Bowl"
+  ],
+  "difficultyByName": {
+    "Village Ski Back Trail": "BLUE",
+    "Over Easy": "BLUE",
+    "Old Comeback": "BLUE",
+    "Round Robin": "GREEN",
+    "Big Bird": "GREEN",
+    "Santiago Bowl": "BLACK",
+    "Old 10 Breakover": "BLACK",
+    "Upper Road Runner": "BLACK",
+    "Center Bowl": "BLACK",
+    "Saddle Bowl": "BLACK",
+    "Lower Ricochet": "BLACK",
+    "Goldhill": "BLACK",
+    "Quicksilver": "BLACK",
+    "Slot": "BLACK",
+    "Upper Back For More": "BLACK",
+    "Haven't The Foggiest": "BLACK",
+    "Repeat 22": "BLACK",
+    "Follow Me": "BLACK",
+    "Redwing": "BLACK",
+    "Redtail": "BLACK",
+    "Downhill": "BLACK",
+    "Crosswalk": "BLACK",
+    "Avalanche": "BLACK",
+    "Sideshow": "BLACK",
+    "Roller Coaster": "BLACK",
+    "Lost In The Woods": "BLACK",
+    "Wall Street": "BLACK",
+    "Lower Dry Creek": "BLACK",
+    "Coyote": "BLACK",
+    "Knee Deep": "BLACK",
+    "Terry's Run": "BLACK",
+    "Ralphie's": "BLACK",
+    "Ponderosa": "BLACK",
+    "Arriba": "BLACK",
+    "Oops": "BLACK"
+  },
+  "ways": [
+    {
+      "osmId": 87217741,
+      "name": "Upper Ricochet",
+      "note": "the map's black Upper Ricochet below Dragon's Back"
+    },
+    {
+      "osmId": 87217745,
+      "name": "Lower Ricochet",
+      "note": "the map's Lower Ricochet (Difficult) down to Cloud Nine Express"
+    },
+    {
+      "osmId": 87174853,
+      "name": "Road Runner",
+      "note": "OSM's blue Lower Road Runner piece on the back side is the map's blue Road Runner"
+    },
+    {
+      "osmId": 87174859,
+      "name": "Apple Pie",
+      "difficulty": "GREEN",
+      "note": "unnamed in OSM; the map's green Apple Pie runs west of Discovery Chair down to Lower Road Runner"
+    },
+    {
+      "osmId": 87208074,
+      "name": "Schoolyard",
+      "difficulty": "GREEN",
+      "note": "unnamed in OSM; the map's green Schoolyard runs beside Schoolyard Express from its top"
+    },
+    {
+      "osmId": 769175922,
+      "name": "Easy Rider",
+      "difficulty": "GREEN",
+      "note": "unnamed in OSM: upper Easy Rider, from the Roller Coaster and Canyon Express tops to High-Five Express"
+    },
+    {
+      "osmId": 769175921,
+      "name": "Easy Rider",
+      "difficulty": "GREEN",
+      "note": "unnamed in OSM: Easy Rider past the bottom of High-Five Express"
+    },
+    {
+      "osmId": 799235064,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: link from the Canyon Express top onto Easy Rider"
+    },
+    {
+      "osmId": 799235065,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: link at the Canyon Express top"
+    },
+    {
+      "osmId": 799235066,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: link at the Canyon Express top"
+    },
+    {
+      "osmId": 769175917,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Chair 8 top"
+    },
+    {
+      "osmId": 769175919,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Chair 21 top onto Easy Rider"
+    },
+    {
+      "osmId": 1018878023,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Chair 21 top onto Easy Rider"
+    },
+    {
+      "osmId": 769175926,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Cloud Nine Express bottom"
+    },
+    {
+      "osmId": 1018878021,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Canyon Lodge base"
+    },
+    {
+      "osmId": 1018878022,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Canyon Lodge base"
+    },
+    {
+      "osmId": 1018878025,
+      "difficulty": "GREEN",
+      "note": "no difficulty in OSM: Canyon Lodge base"
+    },
+    {
+      "osmId": 769175928,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: High-Five top onto Lower Solitude"
+    },
+    {
+      "osmId": 769175923,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: ridge traverse from the Chair 25 top toward the Gold Rush top (map: blue traverse line)"
+    },
+    {
+      "osmId": 769175924,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: ridge traverse from the Chair 22 top toward the Gold Rush top"
+    },
+    {
+      "osmId": 799071151,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: Gold Rush top"
+    },
+    {
+      "osmId": 769175916,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: below the Eagle Express top"
+    },
+    {
+      "osmId": 769175918,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: Chair 20 top"
+    },
+    {
+      "osmId": 769175920,
+      "difficulty": "BLUE",
+      "note": "no difficulty in OSM: down to the Chair 21 bottom"
+    },
+    {
+      "osmId": 32781149,
+      "reverse": true,
+      "note": "Village Gondola drawn from Canyon Lodge down to The Village"
+    },
+    {
+      "osmId": 1499653534,
+      "difficulty": "BLACK",
+      "note": "OSM's East Bowl, a bowl the map leaves unnamed between Face Lift Express and the gondola: not easier than its neighbours"
+    },
+    {
+      "osmId": 258127173,
+      "exclude": true,
+      "note": "Festival Poma: not on the 2026-27 map"
+    },
+    {
+      "osmId": 258128472,
+      "exclude": true,
+      "note": "Eagle Lodge carpet: not on the map"
+    },
+    {
+      "osmId": 258128473,
+      "exclude": true,
+      "note": "Eagle Lodge carpet: not on the map"
+    }
+  ],
+  "twoWayLifts": [
+    "Village Gondola"
+  ],
+  "addedSlopes": [
+    {
+      "name": "Easy Rider",
+      "difficulty": "GREEN",
+      "from": "Canyon Express",
+      "fromEnd": "end",
+      "to": "Easy Rider",
+      "toEnd": "start",
+      "via": [
+        [
+          37.6399,
+          -119.0211
+        ]
+      ],
+      "note": "the map's Easy Rider starts at the Canyon Express and Roller Coaster Express tops; OSM's pieces stop 70 m apart"
+    },
+    {
+      "name": "Easy Rider",
+      "difficulty": "GREEN",
+      "from": "Roller Coaster Express",
+      "fromEnd": "end",
+      "to": "Easy Rider",
+      "toEnd": "start"
+    },
+    {
+      "name": "Easy Rider",
+      "difficulty": "GREEN",
+      "from": "Easy Rider",
+      "fromEnd": "end",
+      "to": "Easy Rider",
+      "toEnd": "start",
+      "via": [
+        [
+          37.6425,
+          -119.0253
+        ],
+        [
+          37.6432,
+          -119.0257
+        ],
+        [
+          37.6438,
+          -119.0261
+        ]
+      ],
+      "note": "OSM's Easy Rider breaks for 150 m below High-Five Express; the map draws it unbroken to Stump Alley Express and Gold Rush Express"
+    },
+    {
+      "name": "Easy Rider",
+      "difficulty": "GREEN",
+      "from": "Gold Rush Express",
+      "fromEnd": "end",
+      "to": "Easy Rider",
+      "toEnd": "nearest",
+      "via": [
+        [
+          37.6372,
+          -119.0219
+        ],
+        [
+          37.6385,
+          -119.0217
+        ]
+      ],
+      "note": "the map's green way from the Gold Rush Express top (the Ski Back Trail access) onto Easy Rider; OSM has no piece from the top"
+    },
+    {
+      "name": "Village Ski Back Trail",
+      "difficulty": "BLUE",
+      "from": "Roller Coaster Express",
+      "fromEnd": "end",
+      "to": "Roller Coaster Express",
+      "toEnd": "start",
+      "via": [
+        [
+          37.64102,
+          -119.02096
+        ],
+        [
+          37.64241,
+          -119.01999
+        ],
+        [
+          37.64451,
+          -119.01727
+        ],
+        [
+          37.64584,
+          -119.01472
+        ]
+      ],
+      "note": "the map's dotted route to the Village Ski Back Trail, beside South Park from the Chair 4 top to the Bottom of Chair 4 (green/blue access, as the map's legend says)"
+    },
+    {
+      "name": "Upper St. Anton",
+      "difficulty": "BLUE",
+      "from": "Face Lift Express",
+      "fromEnd": "end",
+      "to": "World Cup",
+      "toEnd": "start",
+      "note": "missing in OSM: the map's blue Upper St. Anton from the Face Lift Express top to World Cup, Gremlin's Gulch and Europa Cup"
+    },
+    {
+      "name": "Upper St. Anton",
+      "difficulty": "BLUE",
+      "from": "World Cup",
+      "fromEnd": "start",
+      "to": "Gremlin's Gulch",
+      "toEnd": "start"
+    },
+    {
+      "name": "Bristlecone",
+      "difficulty": "BLUE",
+      "from": "Chair 12",
+      "fromEnd": "end",
+      "to": "Bristlecone",
+      "toEnd": "start",
+      "note": "the map's Bristlecone starts at the Chair 12 top; OSM's piece starts 490 m lower"
+    }
+  ],
+  "extraLinks": [
+    {
+      "from": "Cloud Nine Express",
+      "fromEnd": "end",
+      "to": "Head Chutes",
+      "toEnd": "start"
+    },
+    {
+      "from": "Cloud Nine Express",
+      "fromEnd": "end",
+      "to": "Dragon's Back",
+      "toEnd": "start"
+    },
+    {
+      "from": "Cloud Nine Express",
+      "fromEnd": "end",
+      "to": "Wazoo",
+      "toEnd": "start"
+    },
+    {
+      "from": "Cloud Nine Express",
+      "fromEnd": "end",
+      "to": "Dragon's Tail",
+      "toEnd": "start"
+    },
+    {
+      "from": "Cloud Nine Express",
+      "fromEnd": "end",
+      "to": "Dave's Glades",
+      "toEnd": "start"
+    },
+    {
+      "from": "Upper Panorama Gondola",
+      "fromEnd": "end",
+      "to": "Dave's Run",
+      "toEnd": "start"
+    },
+    {
+      "from": "Chair 14",
+      "fromEnd": "end",
+      "to": "Kiwi Flats",
+      "toEnd": "start"
+    },
+    {
+      "from": "Chair 14",
+      "fromEnd": "end",
+      "to": "Starr Chutes",
+      "toEnd": "start"
+    },
+    {
+      "from": "Chair 14",
+      "fromEnd": "end",
+      "to": "Philippe's",
+      "toEnd": "start"
+    },
+    {
+      "from": "High Five Express",
+      "fromEnd": "start",
+      "to": "Lower Dry Creek",
+      "toEnd": "start"
+    },
+    {
+      "from": "Lower Panorama Gondola",
+      "fromEnd": "end",
+      "to": "The Bear",
+      "toEnd": "start"
+    }
+  ]
+}

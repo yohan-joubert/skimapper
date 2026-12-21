@@ -1,0 +1,955 @@
+{
+  "source": "Mammoth Mountain 2026-27 trail map (James Niehues; https://sc.mammothmountain.com/-/media/project/mammoth/library/pdfs/maps/26-27_mmsa_trailmap_brochure_web.pdf, linked from mammothmountain.com/on-the-mountain/winter-trail-map), front side and the Back Side (Chairs 13 & 14) inset; lift names from its 'Chair Lifts & Gondolas' table. The map has five ratings: Easiest (green circle) GREEN, Slightly Difficult (blue square) BLUE, Difficult (blue square in a black diamond) and Very Difficult (black diamond) both BLACK, Extremely Difficult (double black diamond) DOUBLE_BLACK. Unbound terrain parks, playgrounds and Adventure Zones left out. The map prints 180 trails and 25 lifts; the list below is every labelled run.",
+  "officialCounts": {
+    "green": 20,
+    "blue": 41,
+    "red": 0,
+    "black": 76,
+    "doubleBlack": 26,
+    "lifts": 25
+  },
+  "slopes": [
+    {
+      "name": "Upper Road Runner",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Top of the World",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Huevos Grande",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Upper Dry Creek",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Climax",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Hangman's Hollow",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "MJB's",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Cornice Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Rooster Tail",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "China Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Dry Creek",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Christmas Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Center Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "West Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Saddle Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Dropout Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Wipeout Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Skyline",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Scotty's",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Monument",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Paranoid Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Paranoid Flats",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Kiwi Flats",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Philippe's",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Starr Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Whitebark Bowl",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Walters",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Ricardo Bluffs",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "The Bear",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Main Traverse",
+      "colour": "BLUE",
+      "sector": "Summit"
+    },
+    {
+      "name": "Dave's Run",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Dave's Glades",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Face of Five",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Sanctuary",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Sliver",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Triangle",
+      "colour": "BLACK",
+      "sector": "Summit"
+    },
+    {
+      "name": "Head Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Dragon's Back",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Wazoo",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Dragon's Pass",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Dragon's Tail",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Dragon Alley",
+      "colour": "BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Upper Ricochet",
+      "colour": "BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Lower Ricochet",
+      "colour": "BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Roma's Road",
+      "colour": "BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Roma's Glades",
+      "colour": "BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Goldhill",
+      "colour": "BLACK",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Upper Solitude",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Lower Solitude",
+      "colour": "BLUE",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Quicksilver",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Slot",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Relief",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Upper Back For More",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Lower Back For More",
+      "colour": "GREEN",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Haven't The Foggiest",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Canyon Connector",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Repeat 22",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Sunshine Glades",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Shaft",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Grizzly",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Viva",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Avalanche Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Sunset",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Lower Shaft",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Lower Grizzly",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Lower Viva",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Encore",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "The Acts",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Follow Me",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Lower Face of Five",
+      "colour": "BLACK",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Holiday",
+      "colour": "GREEN",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Sleepy Hollow",
+      "colour": "GREEN",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Pumpkin",
+      "colour": "GREEN",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Lupin",
+      "colour": "GREEN",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Manzanita",
+      "colour": "BLUE",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Juniper",
+      "colour": "BLUE",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Watertank",
+      "colour": "BLUE",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Christmas Tree",
+      "colour": "BLUE",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Bridges",
+      "colour": "BLUE",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Milk Run",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Hully Gully",
+      "colour": "BLUE",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Swell",
+      "colour": "BLUE",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Antin Alley / Chickadee",
+      "colour": "BLUE",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Redwing",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Redtail",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Bluejay",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Cloverleaf",
+      "colour": "BLUE",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Downhill",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Round Robin",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Ginger Bread",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Schoolyard",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Spring Canyon",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Round About",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Little Bird",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Hansel",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Way Home",
+      "colour": "BLUE",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Crosswalk",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Avalanche",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Sideshow",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Roller Coaster",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Easy Rider",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Big Bird",
+      "colour": "GREEN",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Lost In The Woods",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Wall Street",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Lower Dry Creek",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Old 10 Breakover",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Coyote",
+      "colour": "BLACK",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Knee Deep",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Rogers' Ridge",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Drop 18",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Comeback Trail",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Old Comeback",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Stump Alley",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Exhibition",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Upper St. Anton",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Gremlin's Gulch",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "World Cup",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Europa Cup",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "St. Anton",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Silver Tip",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Broadway",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Wall",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Gravy Chute",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Glades",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Rusty's",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Terry's Run",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Agee's Run",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Blue Ox",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Ralphie's",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Snowflakes / Fascination",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Andy's Double Gold",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Bristlecone",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Lodgepole",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "New Critters",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Comin' Thru",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Ponderosa",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Lower St. Anton",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Sesame Street",
+      "colour": "GREEN",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Apple Pie",
+      "colour": "GREEN",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Lower Road Runner",
+      "colour": "GREEN",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Mambo",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "St. Moritz",
+      "colour": "GREEN",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Patrolmen's",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Over Easy",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Jill's Run",
+      "colour": "GREEN",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Phantom's Escape",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Lower Whitebark Bowl",
+      "colour": "BLACK",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Critters",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Secret Spot",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Whitebark Ridge",
+      "colour": "BLUE",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Reds Lake Run",
+      "colour": "BLUE",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Road Runner",
+      "colour": "BLUE",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Arriba",
+      "colour": "BLACK",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Lower Arriba",
+      "colour": "BLACK",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Santiago",
+      "colour": "BLUE",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Rigley's Bowl",
+      "colour": "BLUE",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Santiago Bowl",
+      "colour": "BLACK",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Outpost Glades",
+      "colour": "BLACK",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Surprise",
+      "colour": "BLUE",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Oops",
+      "colour": "BLACK",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Training Wheels",
+      "colour": "BLUE",
+      "sector": "Back Side"
+    },
+    {
+      "name": "The Hemlocks",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Village Ski Back Trail",
+      "colour": "BLUE",
+      "sector": "The Village"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Broadway Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Stump Alley Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Face Lift Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Roller Coaster Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "High-Five Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Unbound Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Chair 7",
+      "type": "CHAIR_LIFT",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Chair 8",
+      "type": "CHAIR_LIFT",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Cloud Nine Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Dragon's Back"
+    },
+    {
+      "name": "Gold Rush Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Discovery Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Chair 12",
+      "type": "CHAIR_LIFT",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Chair 13",
+      "type": "CHAIR_LIFT",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Chair 14",
+      "type": "CHAIR_LIFT",
+      "sector": "Back Side"
+    },
+    {
+      "name": "Eagle Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Canyon Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Schoolyard Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Chair 20",
+      "type": "CHAIR_LIFT",
+      "sector": "Canyon Lodge"
+    },
+    {
+      "name": "Chair 21",
+      "type": "CHAIR_LIFT",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Chair 22",
+      "type": "CHAIR_LIFT",
+      "sector": "Lincoln Mountain"
+    },
+    {
+      "name": "Chair 23",
+      "type": "CHAIR_LIFT",
+      "sector": "Summit"
+    },
+    {
+      "name": "Chair 25",
+      "type": "CHAIR_LIFT",
+      "sector": "Eagle Lodge"
+    },
+    {
+      "name": "Lower Panorama Gondola",
+      "type": "GONDOLA",
+      "sector": "Main Lodge"
+    },
+    {
+      "name": "Upper Panorama Gondola",
+      "type": "GONDOLA",
+      "sector": "Summit"
+    },
+    {
+      "name": "Village Gondola",
+      "type": "GONDOLA",
+      "sector": "The Village"
+    }
+  ]
+}

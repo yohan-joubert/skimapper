@@ -18,6 +18,11 @@ import serreChevalierOfficial from '../../resorts/serre-chevalier/official.json'
 import laClusazOverrides from '../../resorts/la-clusaz/overrides.json'
 import laClusazOfficial from '../../resorts/la-clusaz/official.json'
 import laClusazLiftStatus from '../../resorts/la-clusaz/lift-status.json'
+import whistlerBlackcombOverrides from '../../resorts/whistler-blackcomb/overrides.json'
+import whistlerBlackcombOfficial from '../../resorts/whistler-blackcomb/official.json'
+import whistlerBlackcombLiftStatus from '../../resorts/whistler-blackcomb/lift-status.json'
+import mammothOverrides from '../../resorts/mammoth/overrides.json'
+import mammothOfficial from '../../resorts/mammoth/official.json'
 import whitefishLiftStatus from '../../resorts/whitefish/lift-status.json'
 import jacksonHoleLiftStatus from '../../resorts/jackson-hole/lift-status.json'
 import banffSunshineLiftStatus from '../../resorts/banff-sunshine/lift-status.json'
@@ -179,7 +184,32 @@ export const LAKE_LOUISE: KnownResort = {
   liftStatus: lakeLouiseLiftStatus as LiftStatusConfig,
 }
 
-export const KNOWN_RESORTS: KnownResort[] = [LES_3_VALLEES, PARADISKI, TIGNES_VAL_DISERE, CHAMONIX, SERRE_CHEVALIER, LA_CLUSAZ, WHITEFISH, JACKSON_HOLE, BANFF_SUNSHINE, LAKE_LOUISE]
+export const WHISTLER_BLACKCOMB: KnownResort = {
+  id: 'whistler-blackcomb',
+  name: 'Whistler Blackcomb',
+  bounds: { south: 50.033, west: -123.001, north: 50.128, east: -122.855 },
+  overrides: whistlerBlackcombOverrides as unknown as ResortOverrides,
+  aliases: ['Whistler', 'Blackcomb', 'Whistler Mountain', 'Blackcomb Mountain', 'Whistler Village', 'Upper Village', 'Blackcomb Base', 'Creekside', 'Whistler Creekside', 'Base 2', 'Peak 2 Peak'],
+  villages: ['Whistler Village', 'Upper Village', 'Creekside'],
+  ...counts(whistlerBlackcombOfficial as Official),
+  tileSky: ['#01579b', '#b3e5fc'],
+  liftStatus: whistlerBlackcombLiftStatus as LiftStatusConfig,
+}
+
+export const MAMMOTH: KnownResort = {
+  id: 'mammoth',
+  name: 'Mammoth Mountain',
+  bounds: { south: 37.616, west: -119.064, north: 37.662, east: -118.977 },
+  overrides: mammothOverrides as unknown as ResortOverrides,
+  aliases: ['Mammoth', 'Mammoth Lakes', 'Main Lodge', 'Canyon Lodge', 'Eagle Lodge', 'The Village', 'Village at Mammoth', 'McCoy Station', 'Panorama Gondola', 'The Outpost', 'Chair 2 Parking Lot'],
+  villages: ['Main Lodge', 'Canyon Lodge', 'Eagle Lodge', 'The Village'],
+  ...counts(mammothOfficial as Official),
+  tileSky: ['#bf360c', '#ffab91'],
+  // No live lift status: the only feed (Alterra MtnFeed) needs a token from the site's code. See
+  // src/resorts/mammoth/lift-status.json.
+}
+
+export const KNOWN_RESORTS: KnownResort[] = [LES_3_VALLEES, PARADISKI, TIGNES_VAL_DISERE, CHAMONIX, SERRE_CHEVALIER, LA_CLUSAZ, WHITEFISH, JACKSON_HOLE, BANFF_SUNSHINE, LAKE_LOUISE, WHISTLER_BLACKCOMB, MAMMOTH]
 
 export const knownResortById = (id: string): KnownResort | undefined => KNOWN_RESORTS.find((r) => r.id === id)
 

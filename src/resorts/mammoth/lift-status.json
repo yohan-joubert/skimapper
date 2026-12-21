@@ -1,0 +1,6 @@
+{
+  "source": "None wired. The Mountain Report page (mammothmountain.com/on-the-mountain/mountain-report) renders lift status client-side with Alterra's MtnFeed widget (v4.mtnfeed.com), which reads mtnpowder.com/feed/v3.json with a bearer_token taken from the site's configuration. That token is a credential, so it is not used; the page itself carries no lift data.",
+  "aliases": {},
+  "notInApp": [],
+  "notInFeed": []
+}

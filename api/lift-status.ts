@@ -3,6 +3,7 @@
 import { request as httpsRequest } from 'node:https'
 import { parseLumiplanBulletin, parseLumiplanLifts, type ResortLiftStatus } from '../src/core/status/lumiplan.js'
 import { parseLumiplayLifts, type LumiplayDynamic, type LumiplayStatic } from '../src/core/status/lumiplay.js'
+import { parseVailTerrainStatusHtml } from '../src/core/status/whistlerBlackcomb.js'
 import { parseSkiBanffHtml, parseSkiLouiseXml, parseSkiWhitefishHtml, parseZaneray, type ZanerayFeed } from '../src/core/status/northAmerica.js'
 
 const USER_AGENT = 'SkiMapper/0.2 (+https://skimapper.vercel.app)'
@@ -92,6 +93,7 @@ const SOURCES: Record<string, Source> = {
   'jackson-hole': page('https://jacksonhole-prod.zaneray.com/api/all.json', (text) => parseZaneray(JSON.parse(text) as ZanerayFeed)),
   'banff-sunshine': page('https://www.skibanff.com/the-mountain/mountain-report/lifts-trails-report', parseSkiBanffHtml),
   'lake-louise': page('https://ski-louise-status-page.vercel.app/api/ski-data', parseSkiLouiseXml),
+  'whistler-blackcomb': page('https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx', parseVailTerrainStatusHtml),
 }
 
 const json = (body: unknown, status: number, cache: string) =>

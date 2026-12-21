@@ -1,0 +1,1121 @@
+{
+  "difficultyConvention": "north_america",
+  "renames": {
+    "Blue Line": "Blueline",
+    "Green Line": "Greenline",
+    "Upper Green Line": "Greenline",
+    "Ross's Gold": "Ross' Gold",
+    "Rock N'Roll - Lower": "Rock 'n' Roll",
+    "Rock N'Roll - Upper": "Rock 'n' Roll",
+    "Twist and Shout": "Twist & Shout",
+    "Matthew's Traverse": "Mathews Traverse",
+    "Olympic - Lower": "Lower Olympic",
+    "Olympic - Upper": "Upper Olympic",
+    "Pony Trail - Lower": "Pony Trail",
+    "Pony Trail - Middle": "Pony Trail",
+    "Pony Trail - Upper": "Pony Trail",
+    "Peak Traverse, Pony Trail - Upper": "Pony Trail",
+    "Bear Cub - Lower": "Bear Cub",
+    "Bear Cub - Upper": "Bear Cub",
+    "Bear Cub - Lower, Dave Murray Downhill - Upper": "Bear Cub",
+    "Dave Murray Downhill - Upper": "Upper Dave Murray Downhill",
+    "Adagio - Lower": "Adagio",
+    "Adagio - Middle": "Adagio",
+    "Adagio - Upper": "Adagio",
+    "Krummholtz": "Krummholz",
+    "GS Run": "G.S.",
+    "GS Start": "G.S.",
+    "Peak To Creek, Peak to Creek - Upper": "Peak to Creek - Upper",
+    "Crabapple - Lower": "Crabapple",
+    "Crabapple - Middle": "Crabapple",
+    "Crabapple - Upper": "Crabapple",
+    "Upper Kadenwood Trail": "Kadenwood Trail",
+    "Lower Kadenwood Trail": "Kadenwood Trail",
+    "Flute Bowls Access": "Access to Flute Bowl",
+    "Horseshoe 1": "Harmony Horseshoes",
+    "Horseshoe 3": "Harmony Horseshoes",
+    "Horseshoe 4": "Harmony Horseshoes",
+    "Horseshoe 5": "Harmony Horseshoes",
+    "Horseshoe 6": "Harmony Horseshoes",
+    "Horseshoe 7": "Harmony Horseshoes",
+    "Horseshoe 8": "Harmony Horseshoes",
+    "Camel Hump Center": "Camel Humps",
+    "Camel Hump East": "Camel Humps",
+    "Camel Hump West": "Camel Humps",
+    "Lower McConkey's": "McConkey's",
+    "Upper McConkeys": "McConkey's",
+    "Doom": "Doom & Gloom",
+    "Gloom": "Doom & Gloom",
+    "Main Flute Bowl": "Flute Bowl",
+    "Flute North Bowl": "North Flute Bowl",
+    "Stephan's Chute": "Stefan's Chute",
+    "Sapphire Chutes": "Sapphire Bowl",
+    "Sylvain / Big Bang": "Sylvain",
+    "Secret Bowl Traverse": "Secret Bowl",
+    "Secrect Bowl Traverse (High Side)": "Secret Bowl",
+    "Upper Straight Shot": "Straight Shot",
+    "Gear Jammer - Upper": "Gear Jammer",
+    "Blackcomb Glacier Traverse": "Entrance to Blackcomb Glacier",
+    "Spanky's Chute": "Spanky's Ladder",
+    "Cougar Chutes": "Cougar Chute",
+    "Wally's World": "Wally World",
+    "Big Red Express, Tseqwtsíqwa Q̓ilq̓, Kwemkwim K’aýk": "Big Red Express",
+    "Creekside Gondola, Sq̓útsa ti Tsaw̓ewéca, Ch’it ta Swá7elt": "Creekside Gondola",
+    "Fitzsimmons Express, Tsíqten, Sḵwexwnách": "Fitzsimmons Express",
+    "Harmony 6 Express Chairlift": "Harmony 6 Express",
+    "T-Bar 2": "T-Bar",
+    "Adult Supercarpet": "Super Carpet",
+    "Blackcomb Gondola Lower": "Blackcomb Gondola - Lower",
+    "Blackcomb Gondola Upper": "Blackcomb Gondola - Upper",
+    "Excalibur Gondola Lower": "Excalibur Gondola - Lower",
+    "Excalibur Gondola Upper": "Excalibur Gondola - Upper",
+    "Whistler Village Gondola Lower": "Whistler Village Gondola - Lower",
+    "Whistler Village Gondola Upper": "Whistler Village Gondola - Upper",
+    "Old Flute Road": "Flute Road",
+    "Grey Zone": "Entrance to Grey Zone",
+    "Jeff's Ode To Joy": "Jeff's Ode to Joy"
+  },
+  "unnamed": [
+    "4.6",
+    "7th Heave Express Chairlift Line",
+    "Bagel Roll",
+    "Bean Chute",
+    "Bean Patch",
+    "Bear Creek Ski in",
+    "Big Daddy",
+    "Big O",
+    "Blackcomb Bench Climb, Excalibur Gondolar Upload, Lot 7 Access",
+    "Blackcomb Glacier Road - Lower",
+    "Blackcomb Home Run",
+    "Blackcomb Kids Centre",
+    "Blackcomb Terrain Park Exit",
+    "Buzz Cut Connecter",
+    "Buzz Cut, Honeycomb",
+    "Calvin",
+    "Castle Blue",
+    "Castle Green",
+    "Catskinner Road",
+    "Chateau",
+    "Chipmunk",
+    "Chipmunk Bumps",
+    "Christines",
+    "Cloud Nine Connector",
+    "Cougar Milk Connector",
+    "Coyote Road",
+    "Coyote Trees, Sidewinder Connector",
+    "Crabapple Connector",
+    "Creekside Back Alley",
+    "Creekside Kids",
+    "Cruiser / Stoker Access",
+    "Cruiser Connector",
+    "Diamond Bowl Left Entrance (Helter Skelter)",
+    "Diamond Centre",
+    "Ego Bowl Access",
+    "Enchanted Forest Adventure Zone",
+    "Excalibur Gondola Download",
+    "Excalibur Gondolar Upload",
+    "Excelerator Express Chairlift Access",
+    "Excelerator Express Chairlift Exit",
+    "Expressway Access",
+    "Expressway Connector",
+    "Fallaway Bypass",
+    "Fantastic, Foxy Hollow",
+    "Farnz's",
+    "Fitz",
+    "Flute Chutes",
+    "Flute Shoulder",
+    "Foxy Hollow",
+    "Freefall Access",
+    "Garbo Hill",
+    "Garnet Bowl Center",
+    "Garnet Bowl Right",
+    "Gemini Freestyle Center Access",
+    "Gondy Drop",
+    "Hershey Highway",
+    "Hobbs (Left)",
+    "Hobbs (Right)",
+    "Honey Bee",
+    "Horstman Ridge",
+    "Jam Tart",
+    "Jeff's Connector",
+    "Joker Tunnel",
+    "Kadenwood Ski Out",
+    "Lemon Peel",
+    "Lesser Flute Bowl",
+    "Lot 6 Access",
+    "Lot 7 Access",
+    "Lot 8 Exit",
+    "Lower Cat Track",
+    "Lower Roundhouse Roll",
+    "Midway Rock",
+    "Moraine",
+    "Never Ever Flats",
+    "North Bowl Cornice",
+    "Northern Lights Connector",
+    "Painted Cliff",
+    "Panorama Connector",
+    "Peak to Creek - Lower Access",
+    "Piccolo Loop",
+    "Pig's Fancy",
+    "Race Center",
+    "Railroad Adventure Run",
+    "Ratfink Connector",
+    "Red Roll",
+    "Rendevous Drive",
+    "Roundhouse Access",
+    "Roundhouse Roll",
+    "Roundhouse Run",
+    "Saddle Connector",
+    "Sapphire Traverse",
+    "Scampland",
+    "Shredder",
+    "Sideline",
+    "Sidewinder Connector",
+    "Ski Patrol Roll",
+    "Skid Lips",
+    "South Ascent Route, Excelerator Connector",
+    "Spanky's Shoulder",
+    "Symphony Bowl Easy Exit",
+    "Tree Fort Access",
+    "Twist and Shout Exit",
+    "Upper Coyote Road",
+    "Vaurnet Beach",
+    "West & Bagel Bowl Access",
+    "Whistler Beginner Terrain Park",
+    "Whistler Creek Ridge",
+    "Whistler Creek Ski Out",
+    "Wishbone Connector",
+    "Wood Run",
+    "Zig Zag Connector",
+    "kadenwood Gondola Upper Line"
+  ],
+  "difficultyByName": {
+    "Big Easy": "BLUE",
+    "Rhapsody Bowl": "BLUE",
+    "Surprise": "BLACK",
+    "Harmony Horseshoes": "BLACK",
+    "G.S.": "BLUE",
+    "Flute Road": "BLACK",
+    "Entrance to Grey Zone": "BLACK"
+  },
+  "ways": [
+    {
+      "osmId": 475428199,
+      "name": "Expressway (Whistler)",
+      "note": "Whistler's Expressway (Big Red base to the Olympic mid-station); Blackcomb has its own"
+    },
+    {
+      "osmId": 33199484,
+      "name": "Upper Glacier Road",
+      "note": "black above Glacier Creek (Blackcomb Glacier inset)"
+    },
+    {
+      "osmId": 682523542,
+      "exclude": true,
+      "note": "Kadenwood Gondola: private residents' gondola, not on the map"
+    },
+    {
+      "osmId": 1168981498,
+      "name": "",
+      "note": "slope drawn along the Base2 Carpet"
+    },
+    {
+      "osmId": 1250600112,
+      "name": "",
+      "note": "slope drawn along the Super Carpet"
+    },
+    {
+      "osmId": 1165666439,
+      "exclude": true,
+      "note": "Saudan Couloir Traverse (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167536719,
+      "exclude": true,
+      "note": "Arthur's Choice Exit (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1171599257,
+      "exclude": true,
+      "note": "Coyote Trees (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174825717,
+      "exclude": true,
+      "note": "Insanity (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1378911270,
+      "exclude": true,
+      "note": "Piccolo Shoulder (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256756553,
+      "exclude": true,
+      "note": "Sun Bowl Chutes (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1171231667,
+      "exclude": true,
+      "note": "Harmony Chairlift Line (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1378912729,
+      "exclude": true,
+      "note": "Crocodile Chute (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1378912919,
+      "exclude": true,
+      "note": "Sunbowl Shoulder (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167536720,
+      "exclude": true,
+      "note": "Arthur's Choice Exit (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014968,
+      "exclude": true,
+      "note": "Bushrat (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 460133634,
+      "exclude": true,
+      "note": "Corona Bowl (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014980,
+      "exclude": true,
+      "note": "Cutover to Lower Chainsaw Ridge (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 255941586,
+      "exclude": true,
+      "note": "Left Hook (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167979548,
+      "exclude": true,
+      "note": "Hooker Hump (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167540639,
+      "exclude": true,
+      "note": "Side Bottom (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1286626997,
+      "exclude": true,
+      "note": "Come Chute (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014974,
+      "exclude": true,
+      "note": "Regulator (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250485,
+      "exclude": true,
+      "note": "Bagger 1 (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174175612,
+      "exclude": true,
+      "note": "Whistler Bowl (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1173683953,
+      "exclude": true,
+      "note": "Piccolo North Face (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1165666441,
+      "exclude": true,
+      "note": "False Face (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250484,
+      "exclude": true,
+      "note": "Luger's Run (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1172437886,
+      "exclude": true,
+      "note": "Joker Connector (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256649295,
+      "exclude": true,
+      "note": "Dilemma (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166216602,
+      "exclude": true,
+      "note": "Swiss Cheese (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250486,
+      "exclude": true,
+      "note": "Bagger 2 (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166216600,
+      "exclude": true,
+      "note": "Pipeline (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1315937947,
+      "exclude": true,
+      "note": "Whistler Bowl Access (CLOSED FOR 2027): not on the 2026-27 map"
+    },
+    {
+      "osmId": 1166014975,
+      "exclude": true,
+      "note": "Low Test (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 39993423,
+      "exclude": true,
+      "note": "Blackcomb Terrain Park Expert Zone (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 89546305,
+      "exclude": true,
+      "note": "Home Run (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657603,
+      "exclude": true,
+      "note": "Wind Lip (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287411,
+      "exclude": true,
+      "note": "Frog Hollow (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 358301724,
+      "exclude": true,
+      "note": "Sneaky Pete (CLOSED FOR 2027), Whistler Bowl (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1378911269,
+      "exclude": true,
+      "note": "Piccolo Backside Loop (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1378911271,
+      "exclude": true,
+      "note": "Piccolo Windrow Cornice (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1365978295,
+      "exclude": true,
+      "note": "Dapper's Delight (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174825718,
+      "exclude": true,
+      "note": "Powerline (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014971,
+      "exclude": true,
+      "note": "Bushwip (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287413,
+      "exclude": true,
+      "note": "Whistler Bowl (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 48109141,
+      "exclude": true,
+      "note": "Jacob's Ladder (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 257662664,
+      "exclude": true,
+      "note": "Stagger Home Chute (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1173097985,
+      "exclude": true,
+      "note": "Whistler Bowl (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 257662666,
+      "exclude": true,
+      "note": "Water Face (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1173097989,
+      "exclude": true,
+      "note": "Elevator (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167540638,
+      "exclude": true,
+      "note": "Crystal Ridge Express Chairlift Run (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174175616,
+      "exclude": true,
+      "note": "Monkey's Butt Backside (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657614,
+      "exclude": true,
+      "note": "Family Jewels (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1587021124,
+      "exclude": true,
+      "note": "Spearhead Traverse (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256756547,
+      "exclude": true,
+      "note": "Sun Bowl Chutes (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1169399415,
+      "exclude": true,
+      "note": "Mainline Bumps (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250483,
+      "exclude": true,
+      "note": "Don't Stop (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 258340151,
+      "exclude": true,
+      "note": "Boot Chutes (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167852426,
+      "exclude": true,
+      "note": "Bad Attitude (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1174175619,
+      "exclude": true,
+      "note": "Key West (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256649287,
+      "exclude": true,
+      "note": "Glacier Wall (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174558467,
+      "exclude": true,
+      "note": "Bonsai (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167569202,
+      "exclude": true,
+      "note": "7th Heaven Avenue Glades (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1311556788,
+      "exclude": true,
+      "note": "Ryan's (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014973,
+      "exclude": true,
+      "note": "Regulator (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167852429,
+      "exclude": true,
+      "note": "Playland (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1286255434,
+      "exclude": true,
+      "note": "Teetering (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657606,
+      "exclude": true,
+      "note": "Low Entry (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1173683956,
+      "exclude": true,
+      "note": "Piccolo Main (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167540640,
+      "exclude": true,
+      "note": "Fraggle Rock (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1167625639,
+      "exclude": true,
+      "note": "Nick's Bumps (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1165666445,
+      "exclude": true,
+      "note": "Upper Feathertree (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1250603183,
+      "exclude": true,
+      "note": "Lit Champs Glades (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1168308425,
+      "exclude": true,
+      "note": "Cafe Chute (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1171275230,
+      "exclude": true,
+      "note": "Die Hard Start (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 258340150,
+      "exclude": true,
+      "note": "Boot Chutes (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1284102314,
+      "exclude": true,
+      "note": "Symphony Glades (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174175614,
+      "exclude": true,
+      "note": "Chris's Drop (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167351959,
+      "exclude": true,
+      "note": "CBC Trees (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 257662673,
+      "exclude": true,
+      "note": "Jump Hill (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014969,
+      "exclude": true,
+      "note": "Bushrat Shoulder (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1283617113,
+      "exclude": true,
+      "note": "Sender Chute (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174825719,
+      "exclude": true,
+      "note": "Hot Air (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174825720,
+      "exclude": true,
+      "note": "Insanity (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167569203,
+      "exclude": true,
+      "note": "7th Heaven Avenue Glades (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014972,
+      "exclude": true,
+      "note": "Hot Tub (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1286626998,
+      "exclude": true,
+      "note": "Tiger's Terrace (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1165388781,
+      "exclude": true,
+      "note": "Wet Dreams (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1165666444,
+      "exclude": true,
+      "note": "Sunrise Chute (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1378912728,
+      "exclude": true,
+      "note": "Surfer's Chute (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014976,
+      "exclude": true,
+      "note": "High Test (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256756536,
+      "exclude": true,
+      "note": "Hidden Chute (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014970,
+      "exclude": true,
+      "note": "Whiplash (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 358301724,
+      "exclude": true,
+      "note": "Sneaky Pete (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1168308420,
+      "exclude": true,
+      "note": "The Spoon (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1173097984,
+      "exclude": true,
+      "note": "Whistler Bowl (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 48109145,
+      "exclude": true,
+      "note": "Safe Route (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657609,
+      "exclude": true,
+      "note": "2M Gully (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1165993371,
+      "exclude": true,
+      "note": "Lower Feather Tree Traverse (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657608,
+      "exclude": true,
+      "note": "Main Entry (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166216603,
+      "exclude": true,
+      "note": "Clean Out (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1378912727,
+      "exclude": true,
+      "note": "Crocodile Ridge Traverse (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250489,
+      "exclude": true,
+      "note": "Coyote Bumps (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1284102315,
+      "exclude": true,
+      "note": "Sympohny Glades (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256649289,
+      "exclude": true,
+      "note": "Excitation (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1283358048,
+      "exclude": true,
+      "note": "Wolverine Trees (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1169045315,
+      "exclude": true,
+      "note": "Gemini Freestyle Center (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1175905508,
+      "exclude": true,
+      "note": "East Ridge (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 48083475,
+      "exclude": true,
+      "note": "East Ridge (CLOSED FOR 2027) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1173097990,
+      "exclude": true,
+      "note": "Escalator (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287414,
+      "exclude": true,
+      "note": "Shale Chute (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1169196247,
+      "exclude": true,
+      "note": "Apprentice (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1379000415,
+      "exclude": true,
+      "note": "Whistler Bowl Shoulder (CLOSED FOR 2027) (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1171902554,
+      "exclude": true,
+      "note": "Garbonzo Express Chairlift Line (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1313757401,
+      "exclude": true,
+      "note": "Ryan's (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174175613,
+      "exclude": true,
+      "note": "The Coffin (CLOSED FOR 2027) (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1173684344,
+      "exclude": true,
+      "note": "Hidden Chute (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1173784967,
+      "exclude": true,
+      "note": "Symphony Express Chairlift Line (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 256649290,
+      "exclude": true,
+      "note": "Exhilaration (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167979550,
+      "exclude": true,
+      "note": "K Bumps (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1354986263,
+      "exclude": true,
+      "note": "Double Rubble (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287415,
+      "exclude": true,
+      "note": "Sunrise (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1166216601,
+      "exclude": true,
+      "note": "The Curl / Lone Pine (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1173097988,
+      "exclude": true,
+      "note": "West Ridge: not on the 2026-27 map"
+    },
+    {
+      "osmId": 1482734758,
+      "exclude": true,
+      "note": "Asian Pussy (AP) (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1323298990,
+      "exclude": true,
+      "note": "Search Ski Areas, Lifts, and Runs Stuie's Slope (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250487,
+      "exclude": true,
+      "note": "Bagger 3 (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1168800866,
+      "exclude": true,
+      "note": "Blackcomb Upper Halfpipe Exit: not on the 2026-27 map"
+    },
+    {
+      "osmId": 1173683955,
+      "exclude": true,
+      "note": "Piccolo Summit Slope (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 258340158,
+      "exclude": true,
+      "note": "KC Roll (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 399343498,
+      "exclude": true,
+      "note": "Husume (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 472098498,
+      "exclude": true,
+      "note": "Body Bag Bowl (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 39993422,
+      "exclude": true,
+      "note": "Blackcomb Terrain Park Intermediate Zone (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166216592,
+      "exclude": true,
+      "note": "Purple Haze (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1173097986,
+      "exclude": true,
+      "note": "West Cirque (CLOSED FOR 2027) (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1171034218,
+      "exclude": true,
+      "note": "Cutover to Lower Chainsaw Ridge (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1168800865,
+      "exclude": true,
+      "note": "Blackcomb Upper Halfpipe: not on the 2026-27 map"
+    },
+    {
+      "osmId": 1167657615,
+      "exclude": true,
+      "note": "Zut Zut (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287416,
+      "exclude": true,
+      "note": "Alley Bear (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1170955038,
+      "exclude": true,
+      "note": "Roundhouse Roll (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1168308423,
+      "exclude": true,
+      "note": "Pumphouse Roll (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167569204,
+      "exclude": true,
+      "note": "7th Heaven Avenue Glades (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1267565410,
+      "exclude": true,
+      "note": "Bens Shoulder (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1166014977,
+      "exclude": true,
+      "note": "Dogleg (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657605,
+      "exclude": true,
+      "note": "Surf's Up (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1378912730,
+      "exclude": true,
+      "note": "Crocodile Roll (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1172283802,
+      "exclude": true,
+      "note": "Cream Cheese Ridge (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1165666440,
+      "exclude": true,
+      "note": "Chainsaw Ridge (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1167657604,
+      "exclude": true,
+      "note": "Winky Pop (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 257662677,
+      "exclude": true,
+      "note": "Bitter End (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1167734538,
+      "exclude": true,
+      "note": "Wild Thing (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1167979549,
+      "exclude": true,
+      "note": "Hooker Hump (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287409,
+      "exclude": true,
+      "note": "Waterfall Cliffs Drop (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1167250482,
+      "exclude": true,
+      "note": "Smoked Salmon (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1379000414,
+      "exclude": true,
+      "note": "Whistler Bowl Shoulder (CLOSED FOR 2027) (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1168308419,
+      "exclude": true,
+      "note": "Tree Fall (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 292816606,
+      "exclude": true,
+      "note": "DOA (Down, Over, and Around) (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 1165993372,
+      "exclude": true,
+      "note": "Lower Feather Tree (advanced): a line the map does not draw"
+    },
+    {
+      "osmId": 399343703,
+      "exclude": true,
+      "note": "Chamonix Chutes (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 399343702,
+      "exclude": true,
+      "note": "Chamonix Chutes (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174287410,
+      "exclude": true,
+      "note": "Air Jordan Drop (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 1165666442,
+      "exclude": true,
+      "note": "Hawaii 5-0 (freeride): a line the map does not draw"
+    },
+    {
+      "osmId": 460133633,
+      "exclude": true,
+      "note": "Poop Chutes (expert): a line the map does not draw"
+    },
+    {
+      "osmId": 1174175615,
+      "exclude": true,
+      "note": "North Face (expert): a line the map does not draw"
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Spanky's Ladder",
+      "difficulty": "DOUBLE_BLACK",
+      "from": "Glacier Express",
+      "fromEnd": "end",
+      "to": "Spanky's Ladder",
+      "toEnd": "start"
+    },
+    {
+      "name": "Spanky's Ladder",
+      "difficulty": "DOUBLE_BLACK",
+      "from": "Glacier Express",
+      "fromEnd": "end",
+      "to": "Garnet Bowl",
+      "toEnd": "start"
+    },
+    {
+      "name": "Entrance to Grey Zone",
+      "difficulty": "BLACK",
+      "from": "Glacier Express",
+      "fromEnd": "end",
+      "to": "Entrance to Grey Zone",
+      "toEnd": "start",
+      "via": [
+        [
+          50.1003,
+          -122.884
+        ]
+      ]
+    },
+    {
+      "name": "Access to Flute Bowl",
+      "difficulty": "BLACK",
+      "from": "Access to Flute Bowl",
+      "fromEnd": "end",
+      "to": "Flute Bowl",
+      "toEnd": "start"
+    },
+    {
+      "name": "The Couloir",
+      "difficulty": "DOUBLE_BLACK",
+      "from": "Mathews Traverse",
+      "fromEnd": "start",
+      "to": "The Couloir",
+      "toEnd": "start",
+      "via": [
+        [
+          50.05767,
+          -122.95426
+        ]
+      ]
+    },
+    {
+      "name": "Kadenwood",
+      "difficulty": "BLUE",
+      "from": "Kadenwood Trail",
+      "fromEnd": "end",
+      "to": "Kadenwood",
+      "toEnd": "start"
+    },
+    {
+      "name": "Burnt Stew Trail",
+      "difficulty": "GREEN",
+      "from": "Burnt Stew Trail",
+      "fromEnd": "end",
+      "to": "Harmony 6 Express",
+      "toEnd": "start"
+    }
+  ],
+  "extraLinks": [
+    {
+      "from": "Flute Bowl",
+      "fromEnd": "start",
+      "to": "North Flute Bowl",
+      "toEnd": "start"
+    },
+    {
+      "from": "Flute Bowl",
+      "fromEnd": "start",
+      "to": "Encore Ridge",
+      "toEnd": "start"
+    },
+    {
+      "from": "Garnet Bowl",
+      "fromEnd": "start",
+      "to": "Sapphire Bowl",
+      "toEnd": "start"
+    }
+  ],
+  "twoWayLifts": [
+    "Peak 2 Peak Gondola"
+  ]
+}

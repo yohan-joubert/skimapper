@@ -1,5 +1,5 @@
 import { Button, Card } from '@heroui/react'
-import { LEVEL_EMOJI } from '../../core/model/model'
+import { LevelIcon } from '../components/LevelIcon'
 import { MODE_LABEL } from '../../core/routing/router'
 import type { Step } from '../../core/routing/summarizer'
 import { LiftStatusTag } from '../components/LiftStatusTag'
@@ -14,7 +14,7 @@ function instruction(s: Step): string {
   return `Ski ${s.name}`
 }
 
-const icon = (s: Step) => (s.kind === 'LIFT' ? liftEmoji(s.liftType) : s.kind === 'CONNECTOR' ? '🚶' : LEVEL_EMOJI[s.difficulty ?? 'RED'])
+const icon = (s: Step) => (s.kind === 'LIFT' ? liftEmoji(s.liftType) : s.kind === 'CONNECTOR' ? '🚶' : <LevelIcon level={s.difficulty ?? 'RED'} />)
 
 export function RouteDetail({ index }: { index: number }) {
   const ui = useUi()

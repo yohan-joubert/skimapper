@@ -1,0 +1,30 @@
+{
+  "source": "Whistler Blackcomb Terrain & Lift Status page: GET https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx (HTML with the embedded JSON FR.TerrainStatusFeed, Lifts[]: Status Open / OnHold / Scheduled / Closed, OpenTime, CloseTime, Mountain); parsed by parseVailTerrainStatusHtml. Open → open, OnHold and Scheduled → opening, Closed → closed. On 2026-12-20 the feed listed 22 lifts: Crystal Ridge, Fitzsimmons, Garbanzo, Olympic, Magic Chair, Showcase Quad, the Whistler T-Bar and most carpets were not in it (not yet running this season)",
+  "aliases": {
+    "scampland carpet whistler clc whistler kids only": [
+      "scampland carpet"
+    ],
+    "super carpet whistler olympic zone": [
+      "super carpet"
+    ]
+  },
+  "notInApp": [
+    "silver carpet whistler olympic zone"
+  ],
+  "notInFeed": [
+    "base2 carpet",
+    "blackcomb kids carpet",
+    "chateau carpet",
+    "creekside carpet",
+    "crystal ridge express",
+    "fitzsimmons express",
+    "garbanzo express",
+    "it happens carpet",
+    "magic chair",
+    "never ever flats carpet",
+    "olympic chair",
+    "showcase quad",
+    "t bar",
+    "top carpet"
+  ]
+}

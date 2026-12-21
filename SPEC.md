@@ -439,6 +439,14 @@ some return HTML, so the function relays them as JSON. Responses are cached with
   - **Lake Louise:** the resort's status app `ski-louise-status-page.vercel.app/api/ski-data` (XML),
     `<lift status="Open|Closed">` per `<area>`. Its `realtime` attribute reads Closed out of hours and
     isn't used.
+- **Whistler Blackcomb** (`src/core/status/whistlerBlackcomb.ts`, `parseVailTerrainStatusHtml`): the
+  terrain & lift status page `whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx`
+  (Vail Resorts), which embeds `FR.TerrainStatusFeed`: Open → Open, OnHold and Scheduled → Opening,
+  Closed → Closed.
+- **Mammoth:** none. Its Mountain Report uses Alterra's MtnFeed widget, which reads `mtnpowder.com` with a
+  bearer token from the site's configuration; credentials found in a website aren't used.
+- **Never log in:** a feed that needs a login, token or key (even one embedded in the resort's website)
+  is not used without the resort's agreement (Serre Chevalier's Digisnow MQTT, Mammoth's MtnFeed).
 
 **Matching feed lifts to app lifts.** By `key()` and the feed's lift type. Exceptions go in
 `src/resorts/<id>/lift-status.json`:
