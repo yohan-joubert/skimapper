@@ -1,0 +1,256 @@
+{
+  "difficultyConvention": "north_america",
+  "renames": {
+    "\"007\" Ptarmigan Cat Track": "Ptarmigan Cat Track",
+    "Two Thirds Shoulder": "2/3 Shoulder",
+    "Reads' Way": "Read's Way",
+    "Forth Gate": "4th Gate",
+    "Third Gate": "3rd Gate",
+    "Second Gate": "2nd Gate",
+    "Whitehorn 1": "1st Gate",
+    "166 Doughnut Plains": "Doughnut Plains",
+    "Maitenance Gully": "Maintenance Gully",
+    "Eagles Beak": "Eagle's Beak",
+    "Eagles Flight": "Eagle Flight",
+    "Flight Chutes 1": "Flight Chute 1",
+    "Flight Chutes 2": "Flight Chute 2",
+    "Tickety Chute": "Tickety Chute",
+    "Grizzly Express Gondola": "Grizzly Gondola",
+    "Summit": "Summit Chair",
+    "Paradise": "Paradise Chair",
+    "Lower Meadowlark": "Lowest Meadowlark",
+    "Gully": "Grizzly Gully"
+  },
+  "ways": [
+    {
+      "osmId": 23259587,
+      "name": "Ptarmigan Chair"
+    },
+    {
+      "osmId": 258181309,
+      "name": "Magic Carpet"
+    },
+    {
+      "osmId": 474516938,
+      "name": "Lower Sunny Carpet"
+    },
+    {
+      "osmId": 1326513050,
+      "name": "Upper Sunny Carpet"
+    },
+    {
+      "osmId": 298970973,
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 1219654665,
+      "difficulty": "BLACK"
+    }
+  ],
+  "namesByColour": {
+    "Saddleback Bowl": {
+      "GREEN": "Saddleback",
+      "BLUE": "Saddleback Bowl"
+    }
+  },
+  "unnamed": [
+    "Ladies' Downhill",
+    "Upper 5",
+    "Larch Poma to Larch Connector",
+    "Marmot to Lookout connector",
+    "Upper Kiddies'"
+  ],
+  "extraLinks": [
+    {
+      "from": "Little Pipestone",
+      "fromEnd": "start",
+      "to": "Upper Boomerang",
+      "toEnd": "start"
+    },
+    {
+      "from": "Upper Boomerang",
+      "fromEnd": "start",
+      "to": "Brown Cow 1st",
+      "toEnd": "start"
+    },
+    {
+      "from": "Brown Cow 1st",
+      "fromEnd": "start",
+      "to": "Brown Cow Main",
+      "toEnd": "start"
+    },
+    {
+      "from": "Brown Cow Main",
+      "fromEnd": "start",
+      "to": "UNC",
+      "toEnd": "start"
+    },
+    {
+      "from": "UNC",
+      "fromEnd": "start",
+      "to": "Boundary Bowl",
+      "toEnd": "start"
+    },
+    {
+      "from": "Little Pipestone",
+      "fromEnd": "start",
+      "to": "I Gully",
+      "toEnd": "start"
+    },
+    {
+      "from": "4/5 Shoulder",
+      "fromEnd": "end",
+      "to": "Lower 5",
+      "toEnd": "start"
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "F Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "G Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "H Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "I Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "A Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "end"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "B Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "end"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "C Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "end"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "D Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "end"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "E Gully",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "end"
+    },
+    {
+      "name": "Boomerang",
+      "difficulty": "BLACK",
+      "from": "Ridge Run",
+      "fromEnd": "end",
+      "to": "Boomerang",
+      "toEnd": "end"
+    },
+    {
+      "name": "Boundary Bowl",
+      "difficulty": "BLACK",
+      "from": "Lake Pitch",
+      "fromEnd": "end",
+      "to": "Boundary Bowl",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boundary Bowl",
+      "difficulty": "BLACK",
+      "from": "Ghostly Gully",
+      "fromEnd": "end",
+      "to": "Boundary Bowl",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boundary Bowl",
+      "difficulty": "BLACK",
+      "from": "Wild Gully",
+      "fromEnd": "end",
+      "to": "Boundary Bowl",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Boundary Bowl",
+      "difficulty": "BLACK",
+      "from": "North Cornice",
+      "fromEnd": "end",
+      "to": "Boundary Bowl",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Brown Cow",
+      "difficulty": "BLACK",
+      "from": "Brown Cow 1st",
+      "fromEnd": "end",
+      "to": "Brown Cow",
+      "toEnd": "end"
+    },
+    {
+      "name": "Brown Cow",
+      "difficulty": "BLACK",
+      "from": "Brown Cow Main",
+      "fromEnd": "end",
+      "to": "Brown Cow",
+      "toEnd": "end"
+    },
+    {
+      "name": "Split Rock",
+      "difficulty": "BLACK",
+      "from": "Wounded Knee",
+      "fromEnd": "end",
+      "to": "Split Rock",
+      "toEnd": "start"
+    },
+    {
+      "name": "Kiddies' Corner",
+      "difficulty": "BLACK",
+      "from": "E.R. 6",
+      "fromEnd": "end",
+      "to": "Kiddies' Corner",
+      "toEnd": "start"
+    }
+  ],
+  "difficultyByName": {
+    "Couloir": "DOUBLE_BLACK"
+  }
+}

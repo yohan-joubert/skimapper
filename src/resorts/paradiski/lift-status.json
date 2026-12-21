@@ -1,0 +1,9 @@
+{
+  "source": "Lumiplay interactive map 49e0e3f9-d0a6-40c1-858e-6afeca4e7b75 (staticPoiData + dynamicPoiData)",
+  "aliases": {
+    "pre st esprit": ["pre saint esprit"],
+    "st jacques": ["saint jacques"]
+  },
+  "notInApp": ["glaciers 1 retour roche mio", "indiens", "azure"],
+  "notInFeed": []
+}

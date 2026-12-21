@@ -1,0 +1,2766 @@
+{
+ "source": "les3vallees.com opening pages (https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/val-thorens, https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/les-menuires, https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/meribel, https://www.les3vallees.com/fr/live/ouverture-des-pistes-et-remontees/courchevel), December 2026, checked against the 2026-27 piste maps",
+ "officialCounts": {
+  "green": 68,
+  "blue": 152,
+  "red": 126,
+  "black": 40,
+  "lifts": 158
+ },
+ "slopes": [
+  {
+   "name": "2 Combes",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Accès UCPA",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Accès balcons",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Adrien Théaux",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Ardoises",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Armoise",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Arolle",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle",
+   "osmName": "Arolles"
+  },
+  {
+   "name": "Asters",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Bd Goitschel",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Bd Rosaël",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Bd Téléphérique",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Béranger",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Blanchot",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Bleuets",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Boismint",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Bouchet",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Cairn",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Campagnols",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Cascades",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Chalets",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Chamois",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Chardons",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Chasse",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Chocard",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Christine",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Cime",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Col de l'Audzin",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Combe de Caron",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Combe de Peclet",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Combe de Rosaël",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Combe de Thorens",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Coraïa",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Corniche",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Cristaux",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Croissant",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "La croix d'Antide",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Cumin Haut",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle",
+   "osmName": "Cumin"
+  },
+  {
+   "name": "Dalles",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Espace Débutant",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Espace Junior",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Éterlou",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Expérience spatiale",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Face Nord",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Falaise",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Flocon",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Fond Bas",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle",
+   "osmName": "Fond"
+  },
+  {
+   "name": "Fond Haut",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle",
+   "osmName": "Fond"
+  },
+  {
+   "name": "Gentiane",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Gentianes",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Génépi",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Haute Combe",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Hermine",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Lac Blanc",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Lagopede",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Lauzes",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Lory",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Marielle Goitschel",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle",
+   "osmName": "Goitschel"
+  },
+  {
+   "name": "Mauriennaise",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Moraine",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Musaraigne",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Médaille",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Niverolle",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Ours",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Peyron",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Piste de l'espace",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Plan de l'Eau",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Plateau",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Plein Sud",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Pluviomètre",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Portette",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Retour Sud",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Rhodos",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Roc",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Stade Yannick Richard",
+   "colour": "BLACK",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Skicross Jean-Fred Chapuis",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Stade Chloé Trespeuch",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Tourbière",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Traversée Montaulever VT",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Traversée des 2 Lacs",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Tétras",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Tête Ronde",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "VT Park",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "La Val Tho",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Variante",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Vires",
+   "colour": "RED",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Voie Lactée",
+   "colour": "GREEN",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "Voie de la Boucle",
+   "colour": "BLUE",
+   "sector": "Val Thorens / Orelle"
+  },
+  {
+   "name": "3 Marches",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "4 Vents",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Aiglon",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Allamands",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Allée",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Alpage Bas",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Alpage"
+  },
+  {
+   "name": "Alpage Haut",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Alpage"
+  },
+  {
+   "name": "Bd Echauds",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd France",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Girauds",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Guri",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Loy",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Masse",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Sunny",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Tête",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd du Mollard",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Becca",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Doron",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bd Lance",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Becca",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bettex Bas",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Bettex"
+  },
+  {
+   "name": "Bettex Haut",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Bettex"
+  },
+  {
+   "name": "Biolley",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bouquetin",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Boyes",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bruyères",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Bruyères (beginner area)",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Chemin des Vallons",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Cherferie",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Crêtes",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Cumin Bas",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Cumin"
+  },
+  {
+   "name": "Côte Brulée",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Dame Blanche",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "David Douillet Bas",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "David Douillet Haut",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Les Enverses",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Evons",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Fémaz",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Fontanettes",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Fred Covili",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Friendly Natural Park",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Gaston",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Grand Lac",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Grandes Combes",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Gros Tougne Bas",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Gros Tougne"
+  },
+  {
+   "name": "Gros Tougne Haut",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Gros Tougne"
+  },
+  {
+   "name": "Jérusalem",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "La Montagnette Funslope Bas",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "La Montagnette Funslope Haut",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Lac Noir",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Lac des Combes",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Les Marières",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Pylones",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Liberty Ride Masse",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Liberty Ride"
+  },
+  {
+   "name": "Liberty Ride La Riondaz",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Longet",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Léo Lacroix Bas",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Léo Lacroix"
+  },
+  {
+   "name": "Léo Lacroix Haut",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Léo Lacroix"
+  },
+  {
+   "name": "Masse",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Menuires",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Montagnette",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Mont de la Chambre",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Mur Rouge",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Paturages Bas",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Paturages"
+  },
+  {
+   "name": "Paturages Haut",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Paturages"
+  },
+  {
+   "name": "Pelozet",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Pelvoux",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Petits Creux",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Pixel Area Boarder",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Pixel Area Boarder Hoops",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Pixel Area Snowpark",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Planes",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Les Plans",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Les Plans (beginner area)",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Pramint",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Preyerand (beginner area)",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Preyerand Bas",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Preyerand"
+  },
+  {
+   "name": "Preyerand Haut",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Preyerand"
+  },
+  {
+   "name": "Reberty",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Roc 1",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Rocher Noir",
+   "colour": "BLACK",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Rochers",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "St Martin",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "St Martin",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Stade des Combes",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Stade de slalom",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Teppes",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Vallons",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Verdet",
+   "colour": "BLUE",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Violette Bas",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Violette"
+  },
+  {
+   "name": "Violette Haut",
+   "colour": "GREEN",
+   "sector": "Les Menuires / Saint-Martin",
+   "osmName": "Violette"
+  },
+  {
+   "name": "Accès Chasse",
+   "colour": "RED",
+   "sector": "Les Menuires / Saint-Martin"
+  },
+  {
+   "name": "Aigle",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Alouette",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Bartavelle",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Biche",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Blaireau",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Blanchot",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Bosses",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Boulevard de la Loze",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Bourbon",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Bouvreuil Bleue",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Bouvreuil rouge",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Bumpy Run - Bump'N'Jump",
+   "colour": "GREEN",
+   "sector": "Méribel",
+   "osmName": "Bumpy Run"
+  },
+  {
+   "name": "Buse",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Campagnol",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Chamois - 1",
+   "colour": "RED",
+   "sector": "Méribel",
+   "osmName": "Chamois"
+  },
+  {
+   "name": "Chamois - 2",
+   "colour": "RED",
+   "sector": "Méribel",
+   "osmName": "Chamois"
+  },
+  {
+   "name": "Chardonneret Bleue",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Chardonneret Rouge",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Châtelet",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Choucas",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Combe de Tougnète",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Combe du Vallon",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Combe du Laitelet",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Coqs",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Couloir Tournier Vertical Xperience",
+   "colour": "BLACK",
+   "sector": "Méribel",
+   "osmName": "Couloir Tournier"
+  },
+  {
+   "name": "Crêtes",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Daguet",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Dahu",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Doron",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Écureuil",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Escargot",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Éterlou",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Face",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Faon",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Forêt",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Fouine",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Funny Run - Bump'N'Jump",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Geai",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Gélinotte",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Grande Rosière",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Grive",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Gypaète",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Hulotte",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Ibex",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Jn'bee",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Julie",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Lac de la Chambre Bleue",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Lac de la Chambre Rouge",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Lapin",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Little Himalaya",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Lièvre",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Marcassin",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Marmotte",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Martre",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Mauduit - 1",
+   "colour": "RED",
+   "sector": "Méribel",
+   "osmName": "Mauduit"
+  },
+  {
+   "name": "Mauduit - 2",
+   "colour": "RED",
+   "sector": "Méribel",
+   "osmName": "Mauduit"
+  },
+  {
+   "name": "Mauduit - 3",
+   "colour": "RED",
+   "sector": "Méribel",
+   "osmName": "Mauduit"
+  },
+  {
+   "name": "Mouflon",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Mures Rouges",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Niverolle",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Ours",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Ourson",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Perdrix",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Pic Bleu",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Piste des animaux",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Piste des Inuits",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Pouillard",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Raffort",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Renard",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Renardeau",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Rhodos",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Roc de Fer",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Rossignol",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Sanglier",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Sapins",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Sittelle",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Slalom World Champion",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Snowpark - Boardercross",
+   "colour": "BLUE",
+   "sector": "Méribel",
+   "osmName": "Boardercross"
+  },
+  {
+   "name": "Snowpark - Half Pipe",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Snowpark - Parcours bleu",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Snowpark - Parcours noir",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Snowpark - Parcours rouge",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Snowpark - Turn & Run",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Speedy Run - Bump'N'Jump",
+   "colour": "RED",
+   "sector": "Méribel",
+   "osmName": "Speedy Run"
+  },
+  {
+   "name": "Stade Corbey",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Stade de slalom",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Tara",
+   "colour": "BLUE",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Tétras",
+   "colour": "BLACK",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Truite",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Venturon",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Villages",
+   "colour": "RED",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Yéti Park",
+   "colour": "GREEN",
+   "sector": "Méribel"
+  },
+  {
+   "name": "Altiport",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Altipôle",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Amoureux",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Américain",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Anémones",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Ariondaz",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Arolles",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Bel Air",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Bellecôte",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Bellecôte-Pralong",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Belvedere",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Belvedere-Granges",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Biollay",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Biollay-Verdons",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Biollay M",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Boix-Vives",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Bosses",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Bouc Blanc",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Brigues",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Cave des Creux",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Chabichou",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Chanrossa",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Chapelets",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Chenus",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Col de la Loze",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Combe de la Saulire",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Combe des Pylônes",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Coqs",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Cospillot",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Creux",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Cèpes",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Dou des Lanches",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Dou du Midi",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Déviation 1550",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Easy Way",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "L'Éclipse",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Folyères",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Freeride Lab",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Gentianes",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Grand Couloir",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Grandes Bosses",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Grandes Combes",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Granges",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Gravelles",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Indiens",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Jantzen",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Jardin Alpin",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Jardin d'enfants Tania",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Jean Blanc",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Jean Pachod",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Kodiak Area",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Lac Ariondaz",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Lac Bleu",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Lac des Creux",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Lanches",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Loze",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Loze Est",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Piste M",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Marmottes",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Marquetty",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Marquis",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Montagnes Russes",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Moretta Blanche",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Moriond",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Moriond - Natural Canyon",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Moriond - Western Ski Park",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Mousserons",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Mur",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Murette",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Park City",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Petit Dou",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Petit Lac",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Petit Moriond",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Petite Bosse",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania",
+   "osmName": "Petites Bosses"
+  },
+  {
+   "name": "Plan Fontaine",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Plan Mugnier",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Plan du Lac",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Plan du Vah",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Plantrey",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Praline",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Pralinette",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Pralong",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Pralong-Suisses",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Praméruel",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Provères",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Pyramides",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Rama",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Renards",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Roc Merlet",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Roc Mugnier",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Rochers",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Saint-Bon",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Signal",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Slalom Park",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Sources",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Stade Croisette",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Stade Emile Allais",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Stade Moriond",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Stade Tania",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Stade Village",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Suisses",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Super Pralong",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Tovets",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Traversée",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Telephone",
+   "colour": "BLACK",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Verdons",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Village des Enfants",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Vizelle-Combe",
+   "colour": "RED",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Vizelle - Creux",
+   "colour": "BLUE",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Zen Ferme",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Zen Mickey",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Zen Practice",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Zen Pralong",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Zen Praz",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  },
+  {
+   "name": "Zen Tania G2",
+   "colour": "GREEN",
+   "sector": "Courchevel / La Tania"
+  }
+ ],
+ "lifts": [
+  {
+   "name": "3 Vallées",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "3 Vallées",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Boismint",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Bouchet",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Cairn",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Campagnols",
+   "sector": "Val Thorens / Orelle",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Caron",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Cascades",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Castor Pollux",
+   "sector": "Val Thorens / Orelle",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Cime Caron",
+   "sector": "Val Thorens / Orelle",
+   "type": "CABLE_CAR"
+  },
+  {
+   "name": "Deux Lacs",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Face Nord",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Grand Fond",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Lac Blanc",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Moraine",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Moutière",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Musaraigne",
+   "sector": "Val Thorens / Orelle",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Télécabine d'Orelle-Caron",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Peyron",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Pionniers",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Plan de l'Eau",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Plateau",
+   "sector": "Val Thorens / Orelle",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Plein Sud",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Portette",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Funitel Péclet",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Rosaël",
+   "sector": "Val Thorens / Orelle",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Marmottons",
+   "sector": "Val Thorens / Orelle",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Thorens",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Télécabine d'Orelle",
+   "sector": "Val Thorens / Orelle",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Becca",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Bettex",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Biolley 1",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Biolley 2",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Bruyères",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Bruyères 1",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Bruyères 2",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Croisette",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Doron",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Granges",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Jardin d'Enfants",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Masse",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Menuires",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Mont de la Chambre",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Pelvoux",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Plans",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Pointe de la Masse",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Preyerand",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CABLE_CAR"
+  },
+  {
+   "name": "Preyerand",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CABLE_CAR"
+  },
+  {
+   "name": "Reberty",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Reberty",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Roc",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Roc 1",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Roc 2",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Saint Martin 1",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Saint Martin Express",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Stade",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Sunny Express",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Teppes",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Tortollet",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Village",
+   "sector": "Les Menuires / Saint-Martin",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Adret",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Aigle",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Altiport",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Arolles",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Arpasson",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Bouquetin",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Caves",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Chalets",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Châtelet",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Cherferie",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Combes 1",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Combes 2",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Côte Brune",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Côtes",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Dent de Burgin",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Doron",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Fontany",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Golf",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Inuits",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Legends",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Loupiot",
+   "sector": "Méribel",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Loze",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Mont Vallon",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Morel",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Mures Rouges",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Olympe 1",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Olympe 2",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Olympic",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Ourson",
+   "sector": "Méribel",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Pas du Lac 1",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Pas du Lac 2",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Plan des Mains",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Plattieres",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Rhodos",
+   "sector": "Méribel",
+   "osmName": "Rhodos 1",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Roc de Tougne",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Saulire 1",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Saulire 2",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Stade",
+   "sector": "Méribel",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Table verte",
+   "sector": "Méribel",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Tougnète 1",
+   "sector": "Méribel",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Tougnète 2",
+   "sector": "Méribel",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Aiguille du Fruit",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Altiport",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Ariondaz",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Balou",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Bellecôte",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Belvédère",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Biollay",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Bouc Blanc",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Chanrossa",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Chapelets",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Chenus",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Cospillot",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Dou des Lanches",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Epicea",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Étoiles",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Ferme",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Forêt",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Golf 1850 N°1",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Golf 1850 N°2",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Grandes Combes",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Granges",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Grangettes",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Grizzly",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "TKD Gros Murger",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Jardin Alpin",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Loze A",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Loze B",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Marmottes",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Mickey",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Mine",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Mon Tania",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Némo",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Olaf",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Ours Brun",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Petit Moriond",
+   "sector": "Courchevel / La Tania",
+   "type": "CABLE_CAR"
+  },
+  {
+   "name": "Petite Bosse",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Plantrey",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Pralong",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Praz",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Pyramides 1",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Pyramides 2",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Roc Merlet",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Roc Mugnier",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Rocher de l'Ombre",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Roys",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Saulire",
+   "sector": "Courchevel / La Tania",
+   "type": "CABLE_CAR"
+  },
+  {
+   "name": "Sheriff",
+   "sector": "Courchevel / La Tania",
+   "type": "MAGIC_CARPET"
+  },
+  {
+   "name": "Signal",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Sources",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Stade Tania",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Suisses",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "La Tania",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Praz",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Tovets",
+   "sector": "Courchevel / La Tania",
+   "type": "CHAIR_LIFT"
+  },
+  {
+   "name": "Télécorde du Lac Bleu",
+   "sector": "Courchevel / La Tania",
+   "type": "DRAG_LIFT"
+  },
+  {
+   "name": "Verdons",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  },
+  {
+   "name": "Vizelle",
+   "sector": "Courchevel / La Tania",
+   "type": "GONDOLA"
+  }
+ ]
+}

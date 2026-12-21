@@ -1,0 +1,704 @@
+{
+  "source": "Lumiplay map La-Clusaz-Manigod (e6173163-…), 2026-12-20, checked against the 2026-27 map PLAN-Laclusaz-2027.jpg",
+  "officialCounts": {
+    "green": 16,
+    "blue": 33,
+    "red": 30,
+    "black": 10,
+    "lifts": 49
+  },
+  "slopes": [
+    {
+      "name": "Champ Bleu",
+      "colour": "GREEN",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Le Nant",
+      "colour": "GREEN",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Les Ecureuils",
+      "colour": "GREEN",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Louveteau",
+      "colour": "GREEN",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "P'Tit Bossonnet",
+      "colour": "GREEN",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Coeur Du Village",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Juments 2000",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "La Motte",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Le Bossonnet",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Le Dahu",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Le Merle",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Le Merle Variante",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Var",
+      "colour": "BLUE",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Combe des Juments",
+      "colour": "RED",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Fernuy",
+      "colour": "RED",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "L'Aiguille",
+      "colour": "RED",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Le Loup",
+      "colour": "RED",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Les Mélèzes",
+      "colour": "RED",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Mur du Bossonnet",
+      "colour": "RED",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Lapiaz",
+      "colour": "BLACK",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Mur Edgar",
+      "colour": "BLACK",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Etrivaz",
+      "colour": "GREEN",
+      "sector": "Balme"
+    },
+    {
+      "name": "Balme",
+      "colour": "BLUE",
+      "sector": "Balme"
+    },
+    {
+      "name": "Bérgerie",
+      "colour": "BLUE",
+      "sector": "Balme"
+    },
+    {
+      "name": "Plan",
+      "colour": "BLUE",
+      "sector": "Balme"
+    },
+    {
+      "name": "Bergerie Variante",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Blanchot",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Botion",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Crintiaux",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Lachat",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Roualle",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Torchère",
+      "colour": "RED",
+      "sector": "Balme"
+    },
+    {
+      "name": "Candide Thovex",
+      "colour": "BLACK",
+      "sector": "Balme"
+    },
+    {
+      "name": "Choucas",
+      "colour": "BLACK",
+      "sector": "Balme"
+    },
+    {
+      "name": "Vraille",
+      "colour": "BLACK",
+      "sector": "Balme"
+    },
+    {
+      "name": "Baby Flocon",
+      "colour": "GREEN",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Etoile des Neiges",
+      "colour": "GREEN",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "La Source",
+      "colour": "GREEN",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Le Plateau",
+      "colour": "GREEN",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Riffroids",
+      "colour": "GREEN",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Guy Périllat",
+      "colour": "BLUE",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "L'Envers",
+      "colour": "BLUE",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Les Aiglons",
+      "colour": "BLUE",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Les Prises",
+      "colour": "BLUE",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Mur Jaune",
+      "colour": "RED",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Névé",
+      "colour": "RED",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "La Noire",
+      "colour": "BLACK",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Mur à Jules",
+      "colour": "BLACK",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "U'Fredy",
+      "colour": "GREEN",
+      "sector": "Etale"
+    },
+    {
+      "name": "Coverie",
+      "colour": "BLUE",
+      "sector": "Etale"
+    },
+    {
+      "name": "Grand Montagne",
+      "colour": "BLUE",
+      "sector": "Etale"
+    },
+    {
+      "name": "Les Joux",
+      "colour": "BLUE",
+      "sector": "Etale"
+    },
+    {
+      "name": "Les Laquais",
+      "colour": "BLUE",
+      "sector": "Etale"
+    },
+    {
+      "name": "Régine Cavagnoud",
+      "colour": "RED",
+      "sector": "Etale"
+    },
+    {
+      "name": "Le Tétras",
+      "colour": "BLACK",
+      "sector": "Etale"
+    },
+    {
+      "name": "Gentianes (verte)",
+      "colour": "GREEN",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Perce-Neige",
+      "colour": "GREEN",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Crocus",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Croix-Fry",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Fouine",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Gentianes",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Marmotte",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Polailles",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Andran",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Bois",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Dahu (Manigod)",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Jeannot",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "myrtilles",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Verâtres",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Vrailles",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Genêts",
+      "colour": "GREEN",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Papillons",
+      "colour": "GREEN",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Armoises",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Bolets",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Ephémère",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Framboises",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Girolles",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Liaison Grand Chamois",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Myosotis",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Sorbiers Bleu",
+      "colour": "BLUE",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Airelles",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Ancolie",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Edelweiss",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Éphémère (rouge)",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Genepi",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Sorbiers Rouge",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Stade",
+      "colour": "RED",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Eterlou",
+      "colour": "BLACK",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Joubarbes",
+      "colour": "BLACK",
+      "sector": "Manigod - Secteur Merdassier"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Fernuy",
+      "type": "GONDOLA",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Patinoire",
+      "type": "GONDOLA",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Bossonnet",
+      "type": "COMBINED_CHAIR_GONDOLA_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Combe des Juments",
+      "type": "CHAIR_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Crêt du Loup",
+      "type": "CHAIR_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Crêt du Merle",
+      "type": "CHAIR_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Aiguille",
+      "type": "CHAIR_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Grenêche",
+      "type": "CHAIR_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "P'tit Loup",
+      "type": "CHAIR_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Champ Bleu",
+      "type": "DRAG_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Juments 2000",
+      "type": "DRAG_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Louveteau",
+      "type": "DRAG_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Nant",
+      "type": "DRAG_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "P'tit Bossonnet",
+      "type": "DRAG_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Stade",
+      "type": "DRAG_LIFT",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Mélèzes",
+      "type": "MAGIC_CARPET",
+      "sector": "Aiguille"
+    },
+    {
+      "name": "Balme",
+      "type": "GONDOLA",
+      "sector": "Balme"
+    },
+    {
+      "name": "Bergerie",
+      "type": "CHAIR_LIFT",
+      "sector": "Balme"
+    },
+    {
+      "name": "Col de Balme",
+      "type": "CHAIR_LIFT",
+      "sector": "Balme"
+    },
+    {
+      "name": "Étrivaz",
+      "type": "DRAG_LIFT",
+      "sector": "Balme"
+    },
+    {
+      "name": "Torchère",
+      "type": "DRAG_LIFT",
+      "sector": "Balme"
+    },
+    {
+      "name": "Beauregard",
+      "type": "GONDOLA",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Aiglons",
+      "type": "DRAG_LIFT",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Étoile des Neiges",
+      "type": "DRAG_LIFT",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Flocons",
+      "type": "DRAG_LIFT",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Ceutire",
+      "type": "DRAG_LIFT",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Névé",
+      "type": "DRAG_LIFT",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Riffroids",
+      "type": "DRAG_LIFT",
+      "sector": "Beauregard"
+    },
+    {
+      "name": "Transval",
+      "type": "CABLE_CAR",
+      "sector": "Etale"
+    },
+    {
+      "name": "Étale",
+      "type": "COMBINED_CHAIR_GONDOLA_LIFT",
+      "sector": "Etale"
+    },
+    {
+      "name": "Belvédère",
+      "type": "CHAIR_LIFT",
+      "sector": "Etale"
+    },
+    {
+      "name": "Grands Laquais",
+      "type": "DRAG_LIFT",
+      "sector": "Etale"
+    },
+    {
+      "name": "U'Fredy",
+      "type": "DRAG_LIFT",
+      "sector": "Etale"
+    },
+    {
+      "name": "Cabeau",
+      "type": "CHAIR_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Crête Blanche",
+      "type": "CHAIR_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Croix Fry",
+      "type": "CHAIR_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Baby",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Grand Crêt",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Rhodos",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Rosières",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Croix Fry"
+    },
+    {
+      "name": "Tête de Cabeau",
+      "type": "CHAIR_LIFT",
+      "sector": "Manigod - Secteur Croix Fry Été"
+    },
+    {
+      "name": "Chevreuil",
+      "type": "CHAIR_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Blanchot",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Chevrette",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Grand Chamois",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Grand Choucas",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Merle",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Petit Chamois",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    },
+    {
+      "name": "Petit Choucas",
+      "type": "DRAG_LIFT",
+      "sector": "Manigod - Secteur Merdassier"
+    }
+  ]
+}

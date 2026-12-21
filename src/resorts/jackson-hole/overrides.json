@@ -1,0 +1,124 @@
+{
+  "difficultyConvention": "north_america",
+  "renames": {
+    "Two In The Bush (Table Rock)": "Two in the Bush",
+    "Dicks Ditch": "Dick's Ditch",
+    "Union Pass Connection": "U.P. Connection",
+    "Headwall Traverse": "Headwall",
+    "Cirque Bowl": "Cirque",
+    "Solitude Traverse, Teton Traverse": "Teton Traverse",
+    "Apres Vous High Speed Quad": "Après Vous Quad",
+    "Casper Bowl High Speed Quad": "Casper Quad",
+    "Sublette Quad Chair": "Sublette Quad",
+    "Sweetwater Gondola Lower": "Sweetwater Gondola",
+    "Sweetwater Gondola Upper": "Sweetwater Gondola",
+    "Teewinot High Speed Quad": "Teewinot Quad",
+    "Teton Lift": "Teton Quad",
+    "Thunder Quad Chair": "Thunder Quad"
+  },
+  "unnamed": [
+    "Solitude Way"
+  ],
+  "difficultyByName": {
+    "Teewinot Gully": "BLUE"
+  },
+  "ways": [
+    {
+      "osmId": 1125559594,
+      "name": "Eagle's Rest Quad"
+    },
+    {
+      "osmId": 1297464832,
+      "exclude": true
+    },
+    {
+      "osmId": 1297464831,
+      "exclude": true
+    },
+    {
+      "osmId": 1293309746,
+      "exclude": true
+    },
+    {
+      "osmId": 318672230,
+      "exclude": true
+    },
+    {
+      "osmId": 1297464829,
+      "exclude": true
+    },
+    {
+      "osmId": 1363957790,
+      "exclude": true
+    },
+    {
+      "osmId": 1305407651,
+      "exclude": true
+    },
+    {
+      "osmId": 1305149292,
+      "exclude": true
+    },
+    {
+      "osmId": 1359671101,
+      "exclude": true
+    },
+    {
+      "osmId": 1363486574,
+      "exclude": true
+    },
+    {
+      "osmId": 1301013621,
+      "exclude": true
+    },
+    {
+      "osmId": 1489631905,
+      "exclude": true
+    },
+    {
+      "osmId": 318672225,
+      "exclude": true
+    },
+    {
+      "osmId": 1128082056,
+      "exclude": true
+    },
+    {
+      "osmId": 1128082055,
+      "exclude": true
+    },
+    {
+      "osmId": 1363486566,
+      "exclude": true
+    }
+  ],
+  "liftStops": [
+    {
+      "lift": "Sweetwater Gondola",
+      "near": [
+        43.5929,
+        -110.8328
+      ]
+    }
+  ],
+  "extraLinks": [
+    {
+      "from": "Bridger Gondola",
+      "fromEnd": "end",
+      "to": "Headwall",
+      "toEnd": "start"
+    },
+    {
+      "from": "Teton Quad",
+      "fromEnd": "end",
+      "to": "Headwall",
+      "toEnd": "end"
+    },
+    {
+      "from": "Teton Quad",
+      "fromEnd": "end",
+      "to": "Dayton Bowl",
+      "toEnd": "start"
+    }
+  ]
+}

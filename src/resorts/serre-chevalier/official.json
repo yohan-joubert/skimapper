@@ -1,0 +1,800 @@
+{
+  "source": "Digisnow widget map 3 (serre-chevalier.com interactive map, plan27.jpg), 2026-12-20; colours from the ski data, checked against that 2026-27 map (map-colours.json)",
+  "officialCounts": {
+    "green": 13,
+    "blue": 26,
+    "red": 27,
+    "black": 14,
+    "lifts": 51
+  },
+  "slopes": [
+    {
+      "name": "Aiguillette",
+      "colour": "RED",
+      "sector": "",
+      "id": "aiguillette"
+    },
+    {
+      "name": "Ailefroide",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "ailefroide"
+    },
+    {
+      "name": "Alpage",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "alpage"
+    },
+    {
+      "name": "Arthur Bauchet",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "arthur-bauchet"
+    },
+    {
+      "name": "Aya",
+      "colour": "RED",
+      "sector": "",
+      "id": "aya"
+    },
+    {
+      "name": "Barres",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "barres"
+    },
+    {
+      "name": "Bergers",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "bergers"
+    },
+    {
+      "name": "Bez",
+      "colour": "RED",
+      "sector": "",
+      "id": "bez"
+    },
+    {
+      "name": "Bois des Coqs",
+      "colour": "RED",
+      "sector": "",
+      "id": "bois-des-coqs"
+    },
+    {
+      "name": "Bretelle Corvaria",
+      "colour": "RED",
+      "sector": "",
+      "id": "bretelle-corvaria"
+    },
+    {
+      "name": "Briance",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "briance"
+    },
+    {
+      "name": "Cabane",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "cabane"
+    },
+    {
+      "name": "Casse du Boeuf",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "casse-du-boeuf"
+    },
+    {
+      "name": "Celvan",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "celvan"
+    },
+    {
+      "name": "Chaméant",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "chameant"
+    },
+    {
+      "name": "Chaume",
+      "colour": "RED",
+      "sector": "",
+      "id": "chaume"
+    },
+    {
+      "name": "Chauvet",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "chauvet"
+    },
+    {
+      "name": "Chemin",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "chemin"
+    },
+    {
+      "name": "Chemin de Ronde",
+      "colour": "RED",
+      "sector": "",
+      "id": "chemin-de-ronde"
+    },
+    {
+      "name": "Chêne",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "chene"
+    },
+    {
+      "name": "Clot Gaillard",
+      "colour": "RED",
+      "sector": "",
+      "id": "clot-gaillard"
+    },
+    {
+      "name": "Clot Gauthier",
+      "colour": "RED",
+      "sector": "",
+      "id": "clot-gauthier"
+    },
+    {
+      "name": "Col du Vent",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "col-du-vent"
+    },
+    {
+      "name": "Combe Râteau",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "combe-rateau"
+    },
+    {
+      "name": "Combes",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "combes"
+    },
+    {
+      "name": "Condamines",
+      "colour": "RED",
+      "sector": "",
+      "id": "condamine"
+    },
+    {
+      "name": "Corvaria",
+      "colour": "RED",
+      "sector": "",
+      "id": "corvaria"
+    },
+    {
+      "name": "Couloirs",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "couloirs"
+    },
+    {
+      "name": "Creux du Loup",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "creux-du-loup"
+    },
+    {
+      "name": "Crocus",
+      "colour": "RED",
+      "sector": "",
+      "id": "crocus"
+    },
+    {
+      "name": "Croix Michel",
+      "colour": "RED",
+      "sector": "",
+      "id": "croix-michel"
+    },
+    {
+      "name": "Cucumelle",
+      "colour": "RED",
+      "sector": "",
+      "id": "cucumelle"
+    },
+    {
+      "name": "Draye",
+      "colour": "RED",
+      "sector": "",
+      "id": "draye"
+    },
+    {
+      "name": "Échaillon",
+      "colour": "RED",
+      "sector": "",
+      "id": "echaillon"
+    },
+    {
+      "name": "Éduits",
+      "colour": "RED",
+      "sector": "",
+      "id": "eduits"
+    },
+    {
+      "name": "Eftanis",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "eftanis"
+    },
+    {
+      "name": "Eychauda",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "eychauda"
+    },
+    {
+      "name": "Fangeas",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "fangeas"
+    },
+    {
+      "name": "Forêt",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "foret"
+    },
+    {
+      "name": "Génépi",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "genepi"
+    },
+    {
+      "name": "Goulet",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "goulet"
+    },
+    {
+      "name": "Grand Alpe",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "grand-alpe"
+    },
+    {
+      "name": "Grand Serre",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "grand-serre"
+    },
+    {
+      "name": "Grande Gargouille",
+      "colour": "RED",
+      "sector": "",
+      "id": "grande-gargouille"
+    },
+    {
+      "name": "Isolée",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "isolee"
+    },
+    {
+      "name": "Jardin",
+      "colour": "RED",
+      "sector": "",
+      "id": "jardin"
+    },
+    {
+      "name": "La Verte",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "la-verte"
+    },
+    {
+      "name": "Lacets",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "lacets"
+    },
+    {
+      "name": "Lièvre Blanc",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "lievre-blanc"
+    },
+    {
+      "name": "Luc Alphand",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "luc-alphand"
+    },
+    {
+      "name": "Marteau",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "marteau"
+    },
+    {
+      "name": "Mélèzes",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "melezes"
+    },
+    {
+      "name": "Mur Chevalier",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "mur-chevalier"
+    },
+    {
+      "name": "Myrtilles",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "myrtilles"
+    },
+    {
+      "name": "Cibouït noire",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "noire-cibouit"
+    },
+    {
+      "name": "Pas de l'Âne",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "pas-de-lane"
+    },
+    {
+      "name": "Pelvoux",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "pelvoux"
+    },
+    {
+      "name": "Petit Alpe",
+      "colour": "RED",
+      "sector": "",
+      "id": "petit-alpe"
+    },
+    {
+      "name": "Prairies",
+      "colour": "RED",
+      "sector": "",
+      "id": "prairies"
+    },
+    {
+      "name": "Pré Jeanne",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "pre-de-jeanne"
+    },
+    {
+      "name": "Pylônes",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "pylones"
+    },
+    {
+      "name": "Remparts",
+      "colour": "RED",
+      "sector": "",
+      "id": "remparts"
+    },
+    {
+      "name": "Rochamout",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "rochamout"
+    },
+    {
+      "name": "Rocher de l'Enfer",
+      "colour": "RED",
+      "sector": "",
+      "id": "rocher-de-lenfer"
+    },
+    {
+      "name": "Cibouït rouge",
+      "colour": "RED",
+      "sector": "",
+      "id": "rouge-cibouit"
+    },
+    {
+      "name": "Yret",
+      "colour": "RED",
+      "sector": "",
+      "id": "rouge-yret"
+    },
+    {
+      "name": "Route Aravet",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "route-aravet"
+    },
+    {
+      "name": "Route des Espagnols",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "route-des-espagnols"
+    },
+    {
+      "name": "Route Fréjus",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "route-frejus"
+    },
+    {
+      "name": "Saludes",
+      "colour": "RED",
+      "sector": "",
+      "id": "saludes"
+    },
+    {
+      "name": "Sellettes",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "sellettes"
+    },
+    {
+      "name": "Super Draye",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "super-draye"
+    },
+    {
+      "name": "Tabuc",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "tabuc"
+    },
+    {
+      "name": "Tétras",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "tetras"
+    },
+    {
+      "name": "Trafleche",
+      "colour": "BLACK",
+      "sector": "",
+      "id": "trafleche"
+    },
+    {
+      "name": "Traverse",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "traverse"
+    },
+    {
+      "name": "3 Croix",
+      "colour": "GREEN",
+      "sector": "",
+      "id": "trois-croix"
+    },
+    {
+      "name": "Vallons",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "vallons"
+    },
+    {
+      "name": "Vauban",
+      "colour": "RED",
+      "sector": "",
+      "id": "vauban"
+    },
+    {
+      "name": "Yéti",
+      "colour": "BLUE",
+      "sector": "",
+      "id": "yeti"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Charmettes",
+      "type": "MAGIC_CARPET",
+      "sector": "",
+      "id": "tapis-charmettes"
+    },
+    {
+      "name": "TKD1 Méa",
+      "type": "MAGIC_CARPET",
+      "sector": "",
+      "id": "tapis-mea"
+    },
+    {
+      "name": "TCD10 Ratier",
+      "type": "MAGIC_CARPET",
+      "sector": "",
+      "id": "tapis-ratier"
+    },
+    {
+      "name": "TCD4 Aravet",
+      "type": "GONDOLA",
+      "sector": "",
+      "id": "telecabine-aravet"
+    },
+    {
+      "name": "TCD10 Pontillas",
+      "type": "GONDOLA",
+      "sector": "",
+      "id": "telecabine-pontillas"
+    },
+    {
+      "name": "Prorel 1",
+      "type": "GONDOLA",
+      "sector": "",
+      "id": "telecabine-prorel-1"
+    },
+    {
+      "name": "Prorel 2",
+      "type": "GONDOLA",
+      "sector": "",
+      "id": "telecabine-prorel-2"
+    },
+    {
+      "name": "TCD10 Ratier",
+      "type": "GONDOLA",
+      "sector": "",
+      "id": "telecabine-ratier"
+    },
+    {
+      "name": "Serre Chevalier",
+      "type": "CABLE_CAR",
+      "sector": "",
+      "id": "telepherique-serre-chevalier"
+    },
+    {
+      "name": "Aiguillette",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-aiguillette"
+    },
+    {
+      "name": "Aya",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-aya"
+    },
+    {
+      "name": "Cibouït",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-cibouit"
+    },
+    {
+      "name": "Croix Nore",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-croix-la-nore"
+    },
+    {
+      "name": "Cucumelle",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-cucumelle"
+    },
+    {
+      "name": "Bachas",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-bachas"
+    },
+    {
+      "name": "TSD6 Blétonet",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-bletonet"
+    },
+    {
+      "name": "Casse du Bœuf",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-casse-du-boeuf"
+    },
+    {
+      "name": "Clot Gauthier",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-clot-gauthier"
+    },
+    {
+      "name": "Combes",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-combes"
+    },
+    {
+      "name": "TSD6 Côte Chevalier",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-cote-chevalier"
+    },
+    {
+      "name": "Eychauda",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-eychauda"
+    },
+    {
+      "name": "Forêt",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-foret"
+    },
+    {
+      "name": "Grand Serre",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-grand-serre"
+    },
+    {
+      "name": "TSD4 Orée du Bois",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-oree-du-bois"
+    },
+    {
+      "name": "Prorel",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-prorel"
+    },
+    {
+      "name": "Vallons",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-debrayable-vallons"
+    },
+    {
+      "name": "Lauzières",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-lauzieres"
+    },
+    {
+      "name": "Rocher Blanc",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-rocher-blanc"
+    },
+    {
+      "name": "Yret",
+      "type": "CHAIR_LIFT",
+      "sector": "",
+      "id": "telesiege-yret"
+    },
+    {
+      "name": "Alpage",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-alpage"
+    },
+    {
+      "name": "TKD1 Barres",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-barres"
+    },
+    {
+      "name": "TK Bez",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-bez"
+    },
+    {
+      "name": "Bois des Coqs 1",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-bois-des-coqs-1"
+    },
+    {
+      "name": "Bois des Coqs 2",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-bois-des-coqs-2"
+    },
+    {
+      "name": "TKD1 Champcella",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-champcella"
+    },
+    {
+      "name": "TKD Chazelay",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-chazelay"
+    },
+    {
+      "name": "TKD1 Clot",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-clot"
+    },
+    {
+      "name": "École",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-ecole"
+    },
+    {
+      "name": "Etoile",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-etoile"
+    },
+    {
+      "name": "Eychauda",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-eychauda"
+    },
+    {
+      "name": "Grand Alpe",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-grand-alpe"
+    },
+    {
+      "name": "TKD1 Méa",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-mea"
+    },
+    {
+      "name": "TKE Mickey",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-mickey"
+    },
+    {
+      "name": "Pitchounets",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-pitchounets"
+    },
+    {
+      "name": "TKD1 Pré Chabert",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-pre-chabert"
+    },
+    {
+      "name": "Pré Jeanne",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-pre-de-jeanne"
+    },
+    {
+      "name": "Pré Ratier 1",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-pre-ratier-1"
+    },
+    {
+      "name": "Pré Ratier 2",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-pre-ratier-2"
+    },
+    {
+      "name": "Replat",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-replat"
+    },
+    {
+      "name": "Stade",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-stade"
+    },
+    {
+      "name": "Touron",
+      "type": "DRAG_LIFT",
+      "sector": "",
+      "id": "teleski-touron"
+    }
+  ]
+}

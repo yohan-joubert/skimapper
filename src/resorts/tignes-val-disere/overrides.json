@@ -1,0 +1,358 @@
+{
+  "renames": {
+    "Boïu": "Animaux Super Héros",
+    "Asters": "Aster",
+    "Anemone": "Anémone",
+    "Epilobes": "Épilobe",
+    "Criterium": "Critérium",
+    "G": "Piste G",
+    "Coupe du Monde": "OK",
+    "Verte, Mont Blanc": "Ski tranquille Mont Blanc",
+    "Lanche": "Lanches",
+    "Accès Merles": "Bergerie",
+    "Merles, Stade de Lognan-Compétitions": "Merles",
+    "Retour Lavachet": "Lavachet",
+    "Retour Lavachet, Lavachet": "Lavachet",
+    "Lavachet, Digues": "Digues",
+    "Les Tines, Edelweiss": "Edelweiss",
+    "Airelles, Rhododendron": "Airelles",
+    "Liaison Myrtilles Pitots": "Pitots",
+    "Chemin des Côves": "Borsat",
+    "Pissaillas": "Pisaillas",
+    "Montet, Les Champions": "Montet",
+    "Col, Pont Abatte": "Col",
+    "Aiglon, Arollay": "Arollay",
+    "Arcelle, Marmottons": "Arcelle",
+    "Col de la Madeleine, Madeleine": "Madeleine",
+    "Glacier, Plan Milet": "Glaciers",
+    "3000, Plan Milet": "Plan Milet",
+    "Plan Milet, Saint-Jacques": "Saint-Jacques",
+    "St.Jacques": "Saint-Jacques",
+    "Lac/Parc à Moutons": "Lac-Parc à Moutons",
+    "Village-I": "Village I",
+    "Village-I, Village-II": "Village I",
+    "Village-II": "Village II",
+    "Cognon": "Mangard",
+    "Bellevarde Express": "Bellevarde",
+    "TS Fontaine": "Fontaine Froide",
+    "Loyes Express": "Loyes",
+    "Marmottes Express": "Marmottes",
+    "Madeleine Express": "Madeleine",
+    "Manchet Express": "Manchet",
+    "Vallon de l'Iseran": "Vallon",
+    "Signal 1": "Signal",
+    "Signal 2": "Signal",
+    "Savonnette 1": "Savonnette",
+    "Savonnette 2": "Savonnette",
+    "Pim": "Pim Pam",
+    "Pam": "Pim Pam",
+    "TKE Grande Parei": "Grande Pareï",
+    "TSD6 Bollin": "Bollin",
+    "TSD6 Grattalu": "Grattalu",
+    "TSD6 Tichot": "Tichot",
+    "TKD1 Chardonnet": "Chardonnet",
+    "TKD1 Col du Palet": "Col du Palet",
+    "TSF3 Col des Vés": "Col des Vés",
+    "TCD8 des Brévières": "Brévières",
+    "TCD10 des Boisses": "Boisses",
+    "TSD6 Aiguille Rouge": "Aiguille Rouge",
+    "TSD6 Chaudannes": "Chaudannes",
+    "TSD6 Marais": "Marais",
+    "Santons haut": "Santons",
+    "Trolles": "Johan Clarey",
+    "Snow Park": "Snowpark",
+    "Verte": "La Verte"
+  },
+  "namesByColour": {
+    "Glacier": {
+      "BLUE": "Glaciers"
+    }
+  },
+  "difficultyByName": {
+    "Rabotch": "RED",
+    "Myrtilles": "GREEN",
+    "Pitots": "GREEN",
+    "Crocus": "BLACK",
+    "Diebold": "BLUE",
+    "Mélèzes": "RED",
+    "Mangard": "RED",
+    "Combe Folle": "BLACK",
+    "Face de Bellevarde": "BLACK",
+    "Traversée du Rogoney": "BLUE",
+    "Marmottons": "BLACK",
+    "Tunnel": "BLACK",
+    "Cugnaï": "RED"
+  },
+  "ways": [
+    {
+      "osmId": 30721500,
+      "name": "Face de Bellevarde"
+    },
+    {
+      "osmId": 52876769,
+      "name": "Face de Bellevarde"
+    },
+    {
+      "osmId": 30721504,
+      "name": "Face de Bellevarde"
+    },
+    {
+      "osmId": 751028420,
+      "name": "Ski tranquille Mont Blanc"
+    },
+    {
+      "osmId": 330486962,
+      "name": "La Verte"
+    },
+    {
+      "osmId": 1057189870,
+      "name": "Diebold"
+    },
+    {
+      "osmId": 262850178,
+      "name": "Buis"
+    },
+    {
+      "osmId": 94388674,
+      "name": "Balmes"
+    },
+    {
+      "osmId": 450069772,
+      "name": "Valkids"
+    },
+    {
+      "osmId": 450069771,
+      "name": "Valkids"
+    },
+    {
+      "osmId": 32359617,
+      "name": "Diebold"
+    },
+    {
+      "osmId": 56681511,
+      "name": "Isolée"
+    },
+    {
+      "osmId": 52876760,
+      "exclude": true
+    },
+    {
+      "osmId": 111556037,
+      "exclude": true
+    },
+    {
+      "osmId": 209584249,
+      "exclude": true
+    },
+    {
+      "osmId": 1081328883,
+      "exclude": true
+    },
+    {
+      "osmId": 148902875,
+      "exclude": true
+    },
+    {
+      "osmId": 1013289307,
+      "exclude": true
+    },
+    {
+      "osmId": 52876754,
+      "exclude": true
+    },
+    {
+      "osmId": 1484652450,
+      "exclude": true
+    },
+    {
+      "osmId": 224967187,
+      "exclude": true
+    },
+    {
+      "osmId": 56681460,
+      "exclude": true
+    },
+    {
+      "osmId": 256863936,
+      "exclude": true
+    },
+    {
+      "osmId": 765127824,
+      "exclude": true
+    },
+    {
+      "osmId": 238067705,
+      "exclude": true
+    },
+    {
+      "osmId": 236562466,
+      "exclude": true
+    },
+    {
+      "osmId": 1390576817,
+      "exclude": true
+    },
+    {
+      "osmId": 1081362687,
+      "exclude": true
+    },
+    {
+      "osmId": 245660040,
+      "exclude": true
+    },
+    {
+      "osmId": 1382225843,
+      "exclude": true
+    },
+    {
+      "osmId": 1382225842,
+      "exclude": true
+    },
+    {
+      "osmId": 228825819,
+      "exclude": true
+    },
+    {
+      "osmId": 52876757,
+      "exclude": true
+    },
+    {
+      "osmId": 52876758,
+      "exclude": true
+    },
+    {
+      "osmId": 1390576818,
+      "exclude": true
+    },
+    {
+      "osmId": 787347581,
+      "exclude": true
+    },
+    {
+      "osmId": 23140079,
+      "exclude": true
+    },
+    {
+      "osmId": 23140078,
+      "exclude": true
+    },
+    {
+      "osmId": 216555795,
+      "exclude": true
+    },
+    {
+      "osmId": 90421606,
+      "exclude": true
+    },
+    {
+      "osmId": 56681483,
+      "exclude": true
+    },
+    {
+      "osmId": 245659062,
+      "exclude": true
+    },
+    {
+      "osmId": 47377206,
+      "exclude": true
+    },
+    {
+      "osmId": 23139770,
+      "exclude": true
+    },
+    {
+      "osmId": 1097016895,
+      "exclude": true
+    },
+    {
+      "osmId": 1097016897,
+      "exclude": true
+    },
+    {
+      "osmId": 1104054309,
+      "exclude": true
+    },
+    {
+      "osmId": 224880916,
+      "exclude": true
+    },
+    {
+      "osmId": 1104054318,
+      "exclude": true
+    },
+    {
+      "osmId": 1104054319,
+      "exclude": true
+    },
+    {
+      "osmId": 1216895900,
+      "exclude": true
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Creux",
+      "difficulty": "BLUE",
+      "from": "Creux",
+      "fromEnd": "end",
+      "to": "Diebold",
+      "toEnd": "nearest"
+    },
+    {
+      "name": "Gypaète",
+      "difficulty": "GREEN",
+      "from": "La Verte",
+      "fromEnd": "start",
+      "to": "La Verte",
+      "toEnd": "nearest",
+      "via": [
+        [
+          45.4406,
+          6.9474
+        ],
+        [
+          45.43995,
+          6.9469
+        ],
+        [
+          45.4393,
+          6.9453
+        ],
+        [
+          45.43935,
+          6.9436
+        ],
+        [
+          45.43985,
+          6.9419
+        ]
+      ]
+    },
+    {
+      "name": "Génépy",
+      "difficulty": "BLUE",
+      "from": "Grande Motte",
+      "fromEnd": "start",
+      "to": "Génépy",
+      "toEnd": "start"
+    },
+    {
+      "name": "Œillet",
+      "difficulty": "BLACK",
+      "from": "Palafour",
+      "fromEnd": "end",
+      "to": "Œillet",
+      "toEnd": "start"
+    }
+  ],
+  "cutLinks": [
+    {
+      "a": "Creux",
+      "b": "Edelweiss",
+      "near": [
+        45.45464,
+        6.92392
+      ]
+    }
+  ]
+}

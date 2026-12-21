@@ -1,0 +1,1179 @@
+{
+ "source": "Official piste map Tignes – Val d'Isère 2026-27 (https://public.tignes.net/TIGNES.NET/BROCHURES/PLAN_DES_PISTES.pdf, read visually), starting from the Lumiplan openings list on tignes.net (2026-12-20)",
+ "officialCounts": {
+  "green": 25,
+  "blue": 65,
+  "red": 43,
+  "black": 28,
+  "lifts": 72
+ },
+ "slopes": [
+  {
+   "name": "Cairn",
+   "colour": "BLUE",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Génépy",
+   "colour": "BLUE",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Isolée",
+   "colour": "BLUE",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Prariond",
+   "colour": "BLUE",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Cirse",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Dahu",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Double M",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Épena",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Face",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Glacier",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Rabotch",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Rimaye",
+   "colour": "RED",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Animaux Super Héros",
+   "colour": "GREEN",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Cafo",
+   "colour": "GREEN",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Dépôt",
+   "colour": "GREEN",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Digues",
+   "colour": "GREEN",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Lavachet",
+   "colour": "GREEN",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Centre",
+   "colour": "GREEN",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Bollin",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Les Chartreux",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Creux",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Edelweiss",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Henri",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Rosset",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Violettes",
+   "colour": "BLUE",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Rocs",
+   "colour": "RED",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Aster",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Campanules",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Crêtes",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Crocus",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Envers de Campanules",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Johan Clarey",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Pâquerettes",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Balmes",
+   "colour": "BLUE",
+   "sector": "Palet"
+  },
+  {
+   "name": "Carline",
+   "colour": "BLUE",
+   "sector": "Palet"
+  },
+  {
+   "name": "Grattalu",
+   "colour": "BLUE",
+   "sector": "Palet"
+  },
+  {
+   "name": "Lac",
+   "colour": "BLUE",
+   "sector": "Palet"
+  },
+  {
+   "name": "Prémou",
+   "colour": "BLUE",
+   "sector": "Palet"
+  },
+  {
+   "name": "Signal",
+   "colour": "BLUE",
+   "sector": "Palet"
+  },
+  {
+   "name": "Mur",
+   "colour": "RED",
+   "sector": "Palet"
+  },
+  {
+   "name": "Merles",
+   "colour": "RED",
+   "sector": "Palet"
+  },
+  {
+   "name": "Guerlain Chicherit",
+   "colour": "BLACK",
+   "sector": "Palet"
+  },
+  {
+   "name": "Golf",
+   "colour": "BLACK",
+   "sector": "Palet"
+  },
+  {
+   "name": "Pramecou",
+   "colour": "BLACK",
+   "sector": "Palet"
+  },
+  {
+   "name": "Buis",
+   "colour": "GREEN",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Myrtilles",
+   "colour": "GREEN",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Pitots",
+   "colour": "GREEN",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Airelles",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Anémone",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Beau Plan",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Bec Rouge",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Bergerie",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Bruyères",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Colchique",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Combe",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Corniche",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Gentiane",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Joubarbe",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Almes",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Lys",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Perce-Neige",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Petit Col",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Poney",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Rhododendron",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Aigle",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Ancolie",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Arcosses",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Bleuets",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Chardons",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Cyclamen",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Mélèzes",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Myosotis",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Pavot",
+   "colour": "RED",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Épilobe",
+   "colour": "BLACK",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Œillet",
+   "colour": "BLACK",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Aiguille Percée",
+   "colour": "BLACK",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Primevères",
+   "colour": "BLACK",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Sache",
+   "colour": "BLACK",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Silène",
+   "colour": "BLACK",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Alpha Park Junior",
+   "colour": "BLUE",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Borsat",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Fresse",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Génépy",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Grand Pré",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Lanches",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "La Verte",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "3J",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Club des Sports",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Collet",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Critérium",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Diebold",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Les Tines",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Moutons",
+   "colour": "BLUE",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Fontaine Froide",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Piste G",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Joseray",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Les Gamelles",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "OK",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Orange",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Raye",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Santons",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Épaule du Charvet",
+   "colour": "BLACK",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Face de Bellevarde",
+   "colour": "BLACK",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Stade Olympique",
+   "colour": "BLACK",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Gypaète",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Village Perdu",
+   "colour": "RED",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Arollay",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Col",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Isérane",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Pont Abatte",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Pré Chemin",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Pyramides",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Vallon",
+   "colour": "BLUE",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Mangard",
+   "colour": "RED",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Petit Bois",
+   "colour": "RED",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Table d'Orientation",
+   "colour": "RED",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Forêt",
+   "colour": "BLACK",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Signal",
+   "colour": "BLACK",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Tunnel",
+   "colour": "BLACK",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Lac Céma",
+   "colour": "GREEN",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Aiguille Pers",
+   "colour": "BLUE",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Les Champions",
+   "colour": "BLUE",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Montet",
+   "colour": "BLUE",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Pays Désert",
+   "colour": "BLUE",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Pisaillas",
+   "colour": "BLUE",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Traversée des Arses",
+   "colour": "BLUE",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Cascade",
+   "colour": "RED",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Combe du Géant",
+   "colour": "RED",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Moraine",
+   "colour": "RED",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Lac Ouillette",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Madeleine",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Savonnette",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Village I",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Village II",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Zone Tranquille de Madeleine",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Col de la Madeleine",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Glaciers",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Fourche",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Lac-Parc à Moutons",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Leissières",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Marais",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Plan Milet",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Saint-Jacques",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Traversée du Laisinant",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Traversée du Rogoney",
+   "colour": "BLUE",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Aiglon",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Arcelle",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Cugnaï",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Germain Mattis",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Piste L",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Piste M",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Le Plan",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "La Route du Col",
+   "colour": "RED",
+   "sector": "Solaise"
+  },
+  {
+   "name": "3000",
+   "colour": "BLACK",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Combe Martin",
+   "colour": "BLACK",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Marmottons",
+   "colour": "BLACK",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Rhône-Alpes",
+   "colour": "BLACK",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Piste S",
+   "colour": "BLACK",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Valkids",
+   "colour": "GREEN",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Combe Folle",
+   "colour": "BLACK",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Ski tranquille Mont Blanc",
+   "colour": "GREEN",
+   "sector": "Bellevarde"
+  }
+ ],
+ "lifts": [
+  {
+   "name": "Funiculaire Perce-Neige",
+   "type": "FUNICULAR",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Grande Motte",
+   "type": "CABLE_CAR",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Vanoise",
+   "type": "CHAIR_LIFT",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Lanches",
+   "type": "CHAIR_LIFT",
+   "sector": "Grande Motte"
+  },
+  {
+   "name": "Tovière",
+   "type": "GONDOLA",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Fresse",
+   "type": "CHAIR_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Bollin",
+   "type": "CHAIR_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Paquis",
+   "type": "CHAIR_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Tommeuses",
+   "type": "CHAIR_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Rosset",
+   "type": "CHAIR_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Tufs",
+   "type": "CHAIR_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Combe Folle",
+   "type": "DRAG_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Lavachet",
+   "type": "DRAG_LIFT",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Centre",
+   "type": "MAGIC_CARPET",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Val Claret",
+   "type": "MAGIC_CARPET",
+   "sector": "Tovière"
+  },
+  {
+   "name": "Grattalu",
+   "type": "CHAIR_LIFT",
+   "sector": "Palet"
+  },
+  {
+   "name": "Tichot",
+   "type": "CHAIR_LIFT",
+   "sector": "Palet"
+  },
+  {
+   "name": "Chardonnet",
+   "type": "DRAG_LIFT",
+   "sector": "Palet"
+  },
+  {
+   "name": "Col du Palet",
+   "type": "DRAG_LIFT",
+   "sector": "Palet"
+  },
+  {
+   "name": "Col des Vés",
+   "type": "CHAIR_LIFT",
+   "sector": "Palet"
+  },
+  {
+   "name": "Balmes",
+   "type": "MAGIC_CARPET",
+   "sector": "Palet"
+  },
+  {
+   "name": "Brévières",
+   "type": "GONDOLA",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Boisses",
+   "type": "GONDOLA",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Aiguille Percée",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Aiguille Rouge",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Merles",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Chaudannes",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Marais",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Palafour",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Almes",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Grand Huit",
+   "type": "CHAIR_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Grande Pareï",
+   "type": "DRAG_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Tapis 1 Tignes 1800",
+   "type": "MAGIC_CARPET",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Tapis 2 Tignes 1800",
+   "type": "MAGIC_CARPET",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Replat",
+   "type": "DRAG_LIFT",
+   "sector": "Aiguille Percée"
+  },
+  {
+   "name": "Funival",
+   "type": "FUNICULAR",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Olympique",
+   "type": "CABLE_CAR",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Daille",
+   "type": "GONDOLA",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Bellevarde",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Borsat",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Fontaine Froide",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Loyes",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Marmottes",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Grand Pré",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Mont Blanc",
+   "type": "CHAIR_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Lanches",
+   "type": "DRAG_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Slalom",
+   "type": "DRAG_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Snowpark",
+   "type": "DRAG_LIFT",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Carpe Diem",
+   "type": "MAGIC_CARPET",
+   "sector": "Bellevarde"
+  },
+  {
+   "name": "Fornet",
+   "type": "CABLE_CAR",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Vallon",
+   "type": "GONDOLA",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Pyramides",
+   "type": "CHAIR_LIFT",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Signal",
+   "type": "DRAG_LIFT",
+   "sector": "Le Fornet – Iseran"
+  },
+  {
+   "name": "Cascade",
+   "type": "CHAIR_LIFT",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Céma",
+   "type": "CHAIR_LIFT",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Montet",
+   "type": "DRAG_LIFT",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Pays Désert",
+   "type": "DRAG_LIFT",
+   "sector": "Pisaillas"
+  },
+  {
+   "name": "Solaise",
+   "type": "GONDOLA",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Glacier",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Laisinant",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Leissières",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Madeleine",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Manchet",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Cugnaï",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Datcha",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Rogoney",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Village",
+   "type": "CHAIR_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "3000",
+   "type": "DRAG_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Legettaz",
+   "type": "DRAG_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Savonnette",
+   "type": "DRAG_LIFT",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Pim Pam",
+   "type": "MAGIC_CARPET",
+   "sector": "Solaise"
+  },
+  {
+   "name": "Poum",
+   "type": "MAGIC_CARPET",
+   "sector": "Solaise"
+  }
+ ]
+}

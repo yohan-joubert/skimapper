@@ -1,0 +1,1095 @@
+{
+  "source": "Lake Louise Ski Resort trail maps 2025-26 v1 (latest published; front side & Larch + backside, skilouise.com, Dec 2025, includes Richardson's Ridge); names and run numbers checked against the resort's lift & run status feed (ski-louise-status-page.vercel.app/api/ski-data, 2026-12-21). Colours from the map: green circle GREEN, blue square BLUE, black diamond and double black BLACK.",
+  "officialCounts": {
+    "green": 20,
+    "blue": 30,
+    "red": 0,
+    "black": 83,
+    "doubleBlack": 36,
+    "lifts": 13
+  },
+  "slopes": [
+    {
+      "name": "Men's Downhill",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 1
+    },
+    {
+      "name": "Upper Juniper",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 2
+    },
+    {
+      "name": "Juniper",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 3
+    },
+    {
+      "name": "Juniper Jungle",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 4
+    },
+    {
+      "name": "Bald Eagle",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 6
+    },
+    {
+      "name": "Lake Lindsey Way",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 7
+    },
+    {
+      "name": "Cameron's Way",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 8
+    },
+    {
+      "name": "Wiwaxy",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 9
+    },
+    {
+      "name": "Pine Cone Way",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 10
+    },
+    {
+      "name": "Lowest Meadowlark",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 12
+    },
+    {
+      "name": "Easy Street",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 13
+    },
+    {
+      "name": "Sunny Side",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 14
+    },
+    {
+      "name": "Middle Limits",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 17
+    },
+    {
+      "name": "Sunset Pocket",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 18
+    },
+    {
+      "name": "Outer Limits",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 19
+    },
+    {
+      "name": "Headwall Bowl",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 20
+    },
+    {
+      "name": "Sunset",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 21
+    },
+    {
+      "name": "Headwall",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 22
+    },
+    {
+      "name": "Sunset Terrace",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 23
+    },
+    {
+      "name": "Sunset Gully",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 24
+    },
+    {
+      "name": "Charlie's Choice",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 25
+    },
+    {
+      "name": "Tickety Chute",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 26
+    },
+    {
+      "name": "Tight Turn",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 27
+    },
+    {
+      "name": "Upper Wiwaxy",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 28
+    },
+    {
+      "name": "Wrong Turn",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 29
+    },
+    {
+      "name": "Jerry's Jungle",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 30
+    },
+    {
+      "name": "Whitehorn Cat Track",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 31
+    },
+    {
+      "name": "Skyline",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 32
+    },
+    {
+      "name": "Kernahan's",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 33
+    },
+    {
+      "name": "Grizzly Bowl",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 34
+    },
+    {
+      "name": "Helen's",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 35
+    },
+    {
+      "name": "Home Run Chutes",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 36
+    },
+    {
+      "name": "Home Run",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 37
+    },
+    {
+      "name": "Mirkwood",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 38
+    },
+    {
+      "name": "Grizzly Gully",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 39
+    },
+    {
+      "name": "Flight Chutes Cat Track",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 40
+    },
+    {
+      "name": "Upshoots",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 41
+    },
+    {
+      "name": "Flight Chute 1",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 42
+    },
+    {
+      "name": "Flight Chute 2",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 43
+    },
+    {
+      "name": "Steep & Flat",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 44
+    },
+    {
+      "name": "Eagle Flight",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 48
+    },
+    {
+      "name": "Eagle's Beak",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 49
+    },
+    {
+      "name": "Lower Flight",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 50
+    },
+    {
+      "name": "Eagle Trees",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 51
+    },
+    {
+      "name": "Race Pitch",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 52
+    },
+    {
+      "name": "Eagle Poma",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 53
+    },
+    {
+      "name": "Upper Grouse",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 54
+    },
+    {
+      "name": "Eagle Meadows",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 55
+    },
+    {
+      "name": "Deer Run",
+      "colour": "GREEN",
+      "sector": "Front Side",
+      "number": 56
+    },
+    {
+      "name": "Wapta",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 57
+    },
+    {
+      "name": "Upper Meadowlark",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 58
+    },
+    {
+      "name": "Meadowlark",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 59
+    },
+    {
+      "name": "Lower Grouse",
+      "colour": "BLACK",
+      "sector": "Front Side",
+      "number": 60
+    },
+    {
+      "name": "Ptarmigan Chute 1",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 62
+    },
+    {
+      "name": "Ptarmigan Chute 2",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 63
+    },
+    {
+      "name": "Ptarmigan Chute 3",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 64
+    },
+    {
+      "name": "Pika",
+      "colour": "GREEN",
+      "sector": "Back Bowls",
+      "number": 65
+    },
+    {
+      "name": "Exhibition",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 66
+    },
+    {
+      "name": "Ptarmigan Cat Track",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 67
+    },
+    {
+      "name": "Exhibition Trees",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 68
+    },
+    {
+      "name": "Ptarmigan Glades",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 69
+    },
+    {
+      "name": "North Cornice",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 70
+    },
+    {
+      "name": "Wild Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 71
+    },
+    {
+      "name": "Ghostly Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 72
+    },
+    {
+      "name": "Lake Pitch",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 73
+    },
+    {
+      "name": "Old Ptarmigan",
+      "colour": "BLUE",
+      "sector": "Back Bowls",
+      "number": 75
+    },
+    {
+      "name": "Ptarmigan",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 76
+    },
+    {
+      "name": "Raven",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 77
+    },
+    {
+      "name": "Pika Trees",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 78
+    },
+    {
+      "name": "Alley",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 79
+    },
+    {
+      "name": "Pikaboo",
+      "colour": "BLUE",
+      "sector": "Back Bowls",
+      "number": 80
+    },
+    {
+      "name": "Lily Pad",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 82
+    },
+    {
+      "name": "Corridor",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 83
+    },
+    {
+      "name": "East Bowl",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 84
+    },
+    {
+      "name": "Crow Bowl",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 85
+    },
+    {
+      "name": "East Bowl Trees",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 86
+    },
+    {
+      "name": "2/3 Shoulder",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 87
+    },
+    {
+      "name": "Upper Alley",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 88
+    },
+    {
+      "name": "Cowboy",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 89
+    },
+    {
+      "name": "E.R. 3",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 90
+    },
+    {
+      "name": "Swede's",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 91
+    },
+    {
+      "name": "The Heart",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 92
+    },
+    {
+      "name": "Powder Pockets",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 93
+    },
+    {
+      "name": "Fenceline Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 94
+    },
+    {
+      "name": "Paradise Bowl",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 95
+    },
+    {
+      "name": "4/5 Shoulder",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 96
+    },
+    {
+      "name": "Hell's Kitchen",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 97
+    },
+    {
+      "name": "Paradise Cornice",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 98
+    },
+    {
+      "name": "Lower 5",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 100
+    },
+    {
+      "name": "E.R. 6",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 101
+    },
+    {
+      "name": "Big 7",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 102
+    },
+    {
+      "name": "Drop Out",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 103
+    },
+    {
+      "name": "Vertical Cornice",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 104
+    },
+    {
+      "name": "Couloir",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 105
+    },
+    {
+      "name": "Peyto's Pitch",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 106
+    },
+    {
+      "name": "The Beast",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 107
+    },
+    {
+      "name": "Jackpot",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Paradise",
+      "number": 108
+    },
+    {
+      "name": "Saddleback",
+      "colour": "GREEN",
+      "sector": "Back Bowls",
+      "number": 109
+    },
+    {
+      "name": "Read's Way",
+      "colour": "BLACK",
+      "sector": "Paradise",
+      "number": 110
+    },
+    {
+      "name": "Saddleback Bowl",
+      "colour": "BLUE",
+      "sector": "Back Bowls",
+      "number": 111
+    },
+    {
+      "name": "Hour Glass",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 112
+    },
+    {
+      "name": "Wounded Knee",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 113
+    },
+    {
+      "name": "Kiddies' Corner",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 114
+    },
+    {
+      "name": "Split Rock",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 115
+    },
+    {
+      "name": "Warden's Run",
+      "colour": "GREEN",
+      "sector": "Back Bowls",
+      "number": 116
+    },
+    {
+      "name": "4th Gate",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 117
+    },
+    {
+      "name": "3rd Gate",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 118
+    },
+    {
+      "name": "2nd Gate",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 119
+    },
+    {
+      "name": "1st Gate",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 120
+    },
+    {
+      "name": "Ridge Run",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 121
+    },
+    {
+      "name": "Rodney's Ridge",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 123
+    },
+    {
+      "name": "A Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 124
+    },
+    {
+      "name": "B Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 125
+    },
+    {
+      "name": "C Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 126
+    },
+    {
+      "name": "D Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 127
+    },
+    {
+      "name": "E Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 128
+    },
+    {
+      "name": "F Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 129
+    },
+    {
+      "name": "G Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 130
+    },
+    {
+      "name": "H Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 131
+    },
+    {
+      "name": "I Gully",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 132
+    },
+    {
+      "name": "Boomerang",
+      "colour": "BLUE",
+      "sector": "Back Bowls",
+      "number": 133
+    },
+    {
+      "name": "Little Pipestone",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 134
+    },
+    {
+      "name": "Upper Boomerang",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 135
+    },
+    {
+      "name": "Shoulder Roll",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 136
+    },
+    {
+      "name": "Brown Cow",
+      "colour": "BLACK",
+      "sector": "Back Bowls",
+      "number": 137
+    },
+    {
+      "name": "Brown Cow 1st",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 138
+    },
+    {
+      "name": "Brown Cow Main",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 139
+    },
+    {
+      "name": "UNC",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 140
+    },
+    {
+      "name": "Boundary Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Back Bowls",
+      "number": 141
+    },
+    {
+      "name": "Rock Garden",
+      "colour": "BLUE",
+      "sector": "Larch",
+      "number": 142
+    },
+    {
+      "name": "Marmot",
+      "colour": "GREEN",
+      "sector": "Larch",
+      "number": 143
+    },
+    {
+      "name": "Wolverine",
+      "colour": "BLUE",
+      "sector": "Larch",
+      "number": 144
+    },
+    {
+      "name": "30 Goats",
+      "colour": "GREEN",
+      "sector": "Larch",
+      "number": 145
+    },
+    {
+      "name": "Larch Poma",
+      "colour": "BLUE",
+      "sector": "Larch",
+      "number": 146
+    },
+    {
+      "name": "Lynx",
+      "colour": "BLACK",
+      "sector": "Larch",
+      "number": 147
+    },
+    {
+      "name": "Larch",
+      "colour": "BLUE",
+      "sector": "Larch",
+      "number": 148
+    },
+    {
+      "name": "Lipalian Chutes",
+      "colour": "BLACK",
+      "sector": "Larch",
+      "number": 149
+    },
+    {
+      "name": "Lookout",
+      "colour": "GREEN",
+      "sector": "Larch",
+      "number": 150
+    },
+    {
+      "name": "Tower 12",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Larch",
+      "number": 151
+    },
+    {
+      "name": "Lookout Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Larch",
+      "number": 152
+    },
+    {
+      "name": "Bobcat",
+      "colour": "BLUE",
+      "sector": "Larch",
+      "number": 153
+    },
+    {
+      "name": "Prunepickers",
+      "colour": "GREEN",
+      "sector": "Larch",
+      "number": 154,
+      "note": "Not on the 2025-26 map: the resort's status feed lists it (beginner); the 2026-27 'new connection from the Larch area to Richardson's Ridge'"
+    },
+    {
+      "name": "Ski Out",
+      "colour": "GREEN",
+      "sector": "Larch",
+      "number": 155
+    },
+    {
+      "name": "Pipestone Ridge",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 156
+    },
+    {
+      "name": "West Bowl",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 157
+    },
+    {
+      "name": "Temple",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 158
+    },
+    {
+      "name": "Ten Peaks",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 159
+    },
+    {
+      "name": "Instructor's Bowl",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 160
+    },
+    {
+      "name": "Outback",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 161
+    },
+    {
+      "name": "White Rabbit",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 162
+    },
+    {
+      "name": "Instructor's Gully",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 163
+    },
+    {
+      "name": "Enchanted Forest",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 164
+    },
+    {
+      "name": "West Bowl Gully",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 165
+    },
+    {
+      "name": "Doughnut Plains",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 166
+    },
+    {
+      "name": "Maintenance Gully",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 167
+    },
+    {
+      "name": "Maverick",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 168
+    },
+    {
+      "name": "Free Spirit",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 169
+    },
+    {
+      "name": "Oly Slides West",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 170
+    },
+    {
+      "name": "Oly Slides East",
+      "colour": "BLACK",
+      "sector": "West Bowl",
+      "number": 171
+    },
+    {
+      "name": "Egress",
+      "colour": "GREEN",
+      "sector": "West Bowl",
+      "number": 172
+    },
+    {
+      "name": "Blueberry",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 173
+    },
+    {
+      "name": "Buffaloberry",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 174
+    },
+    {
+      "name": "Bearberry",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 175
+    },
+    {
+      "name": "Bunchberry",
+      "colour": "BLUE",
+      "sector": "Front Side",
+      "number": 176
+    },
+    {
+      "name": "Merlin",
+      "colour": "BLUE",
+      "sector": "Richardson's Ridge",
+      "number": 177
+    },
+    {
+      "name": "Skoki",
+      "colour": "GREEN",
+      "sector": "Richardson's Ridge",
+      "number": 178
+    },
+    {
+      "name": "Fossil",
+      "colour": "BLUE",
+      "sector": "Richardson's Ridge",
+      "number": 179
+    },
+    {
+      "name": "Vermillion",
+      "colour": "BLUE",
+      "sector": "Richardson's Ridge",
+      "number": 180
+    },
+    {
+      "name": "Redoubt",
+      "colour": "BLUE",
+      "sector": "Richardson's Ridge",
+      "number": 181
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Glacier Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Grizzly Gondola",
+      "type": "GONDOLA",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Top of the World Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Summit Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Juniper Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Pipestone Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Magic Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Lower Sunny Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Upper Sunny Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Front Side"
+    },
+    {
+      "name": "Paradise Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Back Bowls"
+    },
+    {
+      "name": "Ptarmigan Chair",
+      "type": "CHAIR_LIFT",
+      "sector": "Back Bowls"
+    },
+    {
+      "name": "Larch Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Larch"
+    },
+    {
+      "name": "Richardson's Ridge Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Richardson's Ridge"
+    }
+  ]
+}

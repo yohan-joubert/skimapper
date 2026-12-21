@@ -1,0 +1,1929 @@
+{
+ "source": "Lumiplay interactive map 49e0e3f9-d0a6-40c1-858e-6afeca4e7b75 (staticPoiData, 2026-12-20), checked against the 2026-27 Paradiski and La Plagne piste maps",
+ "officialCounts": {
+  "green": 23,
+  "blue": 127,
+  "red": 68,
+  "black": 36,
+  "lifts": 129
+ },
+ "slopes": [
+  {
+   "name": "Bergerie",
+   "colour": "GREEN",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Bouquetins",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Bozelet",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Crepines",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Éterlou",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Geisha",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Levasset Bas",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Liaison Verdons",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Ravine",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Rossa",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Serac",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Tome",
+   "colour": "BLUE",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Borseliers",
+   "colour": "RED",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Hara Kiri",
+   "colour": "RED",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Kamikaze",
+   "colour": "RED",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Mont de la Guerre",
+   "colour": "RED",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Roc",
+   "colour": "RED",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Tetras",
+   "colour": "RED",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Bosses",
+   "colour": "BLACK",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Les Bois",
+   "colour": "BLACK",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Frête",
+   "colour": "BLUE",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Combe",
+   "colour": "RED",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Lanche Ronde",
+   "colour": "RED",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Bellecôte",
+   "colour": "BLACK",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Dérochoir",
+   "colour": "BLACK",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Rochu",
+   "colour": "BLACK",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Barrieres",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Bauches",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Bijolin",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Carroley",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Dos Rond",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Mont Blanc",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Mouflon",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Myrtilles",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Pierres Blanches",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Plan Bois",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Replat",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Retour Lac Noir",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Route des Bauches",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Salla",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Teppes",
+   "colour": "BLUE",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Coches",
+   "colour": "RED",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Esselet",
+   "colour": "RED",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "La Duy",
+   "colour": "RED",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Marmottes",
+   "colour": "RED",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Montchavin",
+   "colour": "RED",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Crozats",
+   "colour": "BLACK",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Murs",
+   "colour": "BLACK",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Malatray",
+   "colour": "BLACK",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Pelées",
+   "colour": "BLACK",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "École Aime 2000",
+   "colour": "GREEN",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Praconduit",
+   "colour": "GREEN",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Edmond Blanchoz",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Edmond Blanchoz Bas",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Golf",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Halles",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Jean-Marie",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Loup Garou",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Mont Saint-Sauveur",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Pavane",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Réservoir",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Sapins",
+   "colour": "BLUE",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "André Martzolf",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Émile Allais",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Gavotte",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Java",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Les Mines",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Lovatière",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Samba",
+   "colour": "RED",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Coqs",
+   "colour": "BLACK",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Crête-Côte",
+   "colour": "BLACK",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Étroits",
+   "colour": "BLACK",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Grande Pente",
+   "colour": "BLACK",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Morbleu",
+   "colour": "BLACK",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Palsembleu",
+   "colour": "BLACK",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Belle Plagne Débutant",
+   "colour": "GREEN",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Ourson",
+   "colour": "GREEN",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Arolles",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Arpette",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Belle Plagne",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Blanchets",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Bretelle Trieuse",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Dunes",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Laines",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Leitchoums",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Levasset Haut",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Ours",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Quillis",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Rhodos",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Roc du Diable",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Trieuse Bas",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Tunnel",
+   "colour": "BLUE",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Inversens",
+   "colour": "RED",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Lognan",
+   "colour": "RED",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Sources",
+   "colour": "RED",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Mio",
+   "colour": "BLACK",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Pentue",
+   "colour": "BLACK",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Biquet",
+   "colour": "GREEN",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Indiens",
+   "colour": "GREEN",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Boulevard",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Bridge",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Capella",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Chevrette",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Dou du Praz",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Écartée",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Les Croes",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Marie Chantal",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Mira",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Mira Bas",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Petite Rochette",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Puy du Fou",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Ramy",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Soleil",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Trieuse Haut",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Vega",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Verdons",
+   "colour": "BLUE",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Banzaï",
+   "colour": "RED",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Carina",
+   "colour": "RED",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Frisbee",
+   "colour": "BLACK",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Rochette",
+   "colour": "BLACK",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "École Montalbert",
+   "colour": "GREEN",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Prajourdan",
+   "colour": "GREEN",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Adrets",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Gentil",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Jarsey",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Lutins",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Montalbert Bas",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Montalbert Haut",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Plantes",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Pralioud",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Pravendue",
+   "colour": "BLUE",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Bois Croizelin",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Bovet",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Fornelet",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Fornelet Bas",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Grenouilles",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Maignonne",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Mur des Adrets",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Roclisse",
+   "colour": "RED",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Jardin Millerette",
+   "colour": "GREEN",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Piste des Animaux",
+   "colour": "GREEN",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Vezaille",
+   "colour": "GREEN",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Arpette 1",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Belvédère 3",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Belvédère 4",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Bois de Saule",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Clapet",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Combettes",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Gollet",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Lutins",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Mont Blanc",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Traversée 1",
+   "colour": "BLUE",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Arolles",
+   "colour": "RED",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Cachette",
+   "colour": "RED",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Clair Blanc",
+   "colour": "RED",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Clocheret",
+   "colour": "RED",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Granges",
+   "colour": "RED",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Fond Blanc",
+   "colour": "BLACK",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Malgovert",
+   "colour": "BLACK",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Rouelles",
+   "colour": "BLACK",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "1ere Glisse 1800",
+   "colour": "GREEN",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "1ers Virages 1800",
+   "colour": "GREEN",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Piste des Minis",
+   "colour": "GREEN",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Arpette 2",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Arpette 3",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Belvédère 2",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Chantel",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Charmettoger",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "L'Alpage",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Maïtaz",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Traversée 2",
+   "colour": "BLUE",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Carreley",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Col des Frettes",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Froide Fontaine",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Golf",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Grand Renard",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Grands Mélèzes",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Les Coqs",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Petit Renard",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Rêches 1",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Rêches 2",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Vagère",
+   "colour": "RED",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "1ere Glisse 2000",
+   "colour": "GREEN",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "1ers Virages (bas Kl)",
+   "colour": "GREEN",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Chalets",
+   "colour": "GREEN",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Saint-Jacques",
+   "colour": "GREEN",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Bosse de la Flamme",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Col de la Chal",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Dents du Peigne",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Edelweiss",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Lac des Combes",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Marais",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Marmottes",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Piste à Stef",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Plan",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Plan des Eaux",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Plan-Vert",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Réservoir",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Vallée de l'Arc 1",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Vallée de l'Arc 2",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Vallée de l'Arc 3",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Vallée de l'Arc 4",
+   "colour": "BLUE",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Arandelières 1",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Arandelières 2",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Grand Col",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Lac",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Muguet",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Plagnettes",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Secret",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Teppes",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Tuffes",
+   "colour": "RED",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Aiguille Rouge",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Bois de l'Ours",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Combes",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Comborcière",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Crêtes",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Dou de l'Homme",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Droset",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Génépi",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Lanches",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Refuge",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Robert Blanc",
+   "colour": "BLACK",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "1ere Glisse Vallandry",
+   "colour": "GREEN",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "1ers Virages Vallandry",
+   "colour": "GREEN",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Cabri",
+   "colour": "GREEN",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Barmont",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Belvédère 1",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Forêt 1",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Forêt 2",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Grive",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Maïtaz",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Parchey",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Plan Bois",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Poney",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Renard",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Rhodos",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Traversée 3",
+   "colour": "BLUE",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Aigle",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Belette",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Combe",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Morey",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Myrtilles",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Ours",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Ourson",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Perdrix",
+   "colour": "RED",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Bosses",
+   "colour": "BLACK",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Écureuils",
+   "colour": "BLACK",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "1ere Glisse Villaroger",
+   "colour": "GREEN",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Lys",
+   "colour": "BLUE",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Rhonaz",
+   "colour": "BLUE",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Villaroger",
+   "colour": "BLUE",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Aiguille Rouge",
+   "colour": "RED",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Sollières",
+   "colour": "RED",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Solliet",
+   "colour": "BLACK",
+   "sector": "Villaroger"
+  }
+ ],
+ "lifts": [
+  {
+   "name": "Champagny",
+   "type": "GONDOLA",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Borseliers",
+   "type": "CHAIR_LIFT",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Rossa",
+   "type": "CHAIR_LIFT",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Verdons Sud",
+   "type": "CHAIR_LIFT",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Aiglon",
+   "type": "DRAG_LIFT",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Borseliers III",
+   "type": "DRAG_LIFT",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Éterlou",
+   "type": "DRAG_LIFT",
+   "sector": "Champagny en Vanoise"
+  },
+  {
+   "name": "Glaciers 1 - Retour Roche de Mio",
+   "type": "GONDOLA",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Glaciers 1 - Vers Live3000",
+   "type": "GONDOLA",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Glaciers 2",
+   "type": "GONDOLA",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Chalet de Bellecôte",
+   "type": "CHAIR_LIFT",
+   "sector": "Live 3000"
+  },
+  {
+   "name": "Vanoise Express Montchavin",
+   "type": "CABLE_CAR",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Vanoise Express Peisey",
+   "type": "CABLE_CAR",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Coches",
+   "type": "GONDOLA",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Lac Noir",
+   "type": "GONDOLA",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Télébuffette",
+   "type": "GONDOLA",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Bijolin",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Crozats",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Montchavin",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Pierres Blanches",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Plan Bois",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Bauches",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Dos Rond",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Salla",
+   "type": "CHAIR_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Écureuils",
+   "type": "DRAG_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Petit Sauget",
+   "type": "DRAG_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Plan Leschaux",
+   "type": "DRAG_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Petits Loups",
+   "type": "MAGIC_CARPET",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Patinoire",
+   "type": "DRAG_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Replat",
+   "type": "DRAG_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Sucette de Montchavin",
+   "type": "DRAG_LIFT",
+   "sector": "Montchavin - les Coches"
+  },
+  {
+   "name": "Télémétro",
+   "type": "CABLE_CAR",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Bécoin",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Golf",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Plagne 1800",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Aime-la-Plagne",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Crêtes",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Dromadaire",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Praconduit",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Stade",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Aime 2000"
+  },
+  {
+   "name": "Belle Plagne",
+   "type": "GONDOLA",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Roche de Mio 1",
+   "type": "GONDOLA",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Roche de Mio 2",
+   "type": "GONDOLA",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Arpette",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Blanchets",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Carella",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Colosses",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Inversens",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Quillis",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Col de Forcle",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Tyrolien",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Ange",
+   "type": "MAGIC_CARPET",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Belle Plagne",
+   "type": "MAGIC_CARPET",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Ourson",
+   "type": "MAGIC_CARPET",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Plateau de Carella",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Bellecote"
+  },
+  {
+   "name": "Funiplagne Grande Rochette",
+   "type": "GONDOLA",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Télébus",
+   "type": "GONDOLA",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Bergerie",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Colorado",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Lovatière",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Boulevard",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Mélèzes",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Aollets",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Biquet",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Chevrette",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Dou du Praz",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "France",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Indiens",
+   "type": "MAGIC_CARPET",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Solu",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Centre"
+  },
+  {
+   "name": "Montalbert",
+   "type": "GONDOLA",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Envers",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Roche",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Adrets",
+   "type": "CHAIR_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Gentil",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Grangette",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Grenouilles",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Montalbert",
+   "type": "DRAG_LIFT",
+   "sector": "Plagne Montalbert"
+  },
+  {
+   "name": "Funiculaire",
+   "type": "FUNICULAR",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Arpette",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Cachette",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Mont-Blanc",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Clocheret",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Combettes",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Millerette",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Snowpark",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Tommelet",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Vezaille",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 1600"
+  },
+  {
+   "name": "Dahu",
+   "type": "CABLE_CAR",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Transarc 1",
+   "type": "GONDOLA",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Transarc 2",
+   "type": "GONDOLA",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Villards",
+   "type": "GONDOLA",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Carreley",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Vagère",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Charmettoger",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Jardin Alpin",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "1ere glisse 1800",
+   "type": "MAGIC_CARPET",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "1ers virages 1800",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 1800"
+  },
+  {
+   "name": "Aiguille Rouge",
+   "type": "CABLE_CAR",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Varet",
+   "type": "GONDOLA",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Arcabulle",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Pré-Saint-Esprit",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Bois de l'Ours",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Comborcière",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Marmottes",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Plagnettes",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Grand Col",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Lanchettes",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Saint-Jacques",
+   "type": "CHAIR_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Lac des Combes",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Rhodos",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Eldorador",
+   "type": "MAGIC_CARPET",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Éterlou",
+   "type": "MAGIC_CARPET",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Flamme Olympique",
+   "type": "MAGIC_CARPET",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Plan Vert",
+   "type": "DRAG_LIFT",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Cabriolet",
+   "type": "GONDOLA",
+   "sector": "Arc 2000"
+  },
+  {
+   "name": "Télévillage",
+   "type": "GONDOLA",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Vallandry",
+   "type": "GONDOLA",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Derby",
+   "type": "CHAIR_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Grizzly",
+   "type": "CHAIR_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Peisey",
+   "type": "CHAIR_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "2300",
+   "type": "CHAIR_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Parchey",
+   "type": "CHAIR_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "1er Virages",
+   "type": "DRAG_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Cabri",
+   "type": "DRAG_LIFT",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "1ere Glisse",
+   "type": "MAGIC_CARPET",
+   "sector": "Peisey-Vallandry"
+  },
+  {
+   "name": "Villaroger",
+   "type": "GONDOLA",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Droset",
+   "type": "CHAIR_LIFT",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Rhonaz",
+   "type": "DRAG_LIFT",
+   "sector": "Villaroger"
+  },
+  {
+   "name": "Azure",
+   "type": "DRAG_LIFT",
+   "sector": "Villaroger"
+  }
+ ]
+}

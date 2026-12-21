@@ -1,0 +1,61 @@
+{
+  "fangeas": "BLUE",
+  "clot-gaillard": {
+    "colour": "RED",
+    "name": "Clot Gaillard"
+  },
+  "condamine": {
+    "colour": "RED",
+    "name": "Condamines"
+  },
+  "noire-cibouit": {
+    "colour": "BLACK",
+    "name": "Cibouït noire"
+  },
+  "rouge-cibouit": {
+    "colour": "RED",
+    "name": "Cibouït rouge"
+  },
+  "pas-de-lane": {
+    "colour": "BLUE",
+    "name": "Pas de l'Âne"
+  },
+  "rocher-de-lenfer": {
+    "colour": "RED",
+    "name": "Rocher de l'Enfer"
+  },
+  "rouge-yret": {
+    "colour": "RED",
+    "name": "Yret"
+  },
+  "route-aravet": {
+    "colour": "GREEN",
+    "name": "Route Aravet"
+  },
+  "trois-croix": {
+    "colour": "GREEN",
+    "name": "3 Croix"
+  },
+  "teleski-ecole": {
+    "name": "École"
+  },
+  "téléski-etoile": {
+    "name": "Étoile"
+  },
+  "teleski-pre-ratier-1": {
+    "name": "Pré Ratier 1"
+  },
+  "teleski-pre-ratier-2": {
+    "name": "Pré Ratier 2"
+  },
+  "chemin": "BLUE",
+  "chemin-de-ronde": {
+    "colour": "RED",
+    "name": "Chemin de Ronde"
+  },
+  "cabane": "BLUE",
+  "yeti": {
+    "colour": "BLUE",
+    "name": "Yéti"
+  }
+}

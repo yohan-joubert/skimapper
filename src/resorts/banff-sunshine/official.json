@@ -1,0 +1,728 @@
+{
+  "source": "Banff Sunshine trail maps (Goat's Eye, Lookout, Standish and Village & Base Area PDFs, https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps, uploaded 2026-07/2026-10, current for 2026-27); names and colours cross-checked with the Lifts & Trails Report (https://www.skibanff.com/the-mountain/mountain-report/lifts-trails-report, 2026-12-21). North American colours: green circle = GREEN, blue square = BLUE, black diamond and double black diamond = BLACK. Terrain parks, learning areas and the Delirium Dive / Wild West freeride zones are left out.",
+  "officialCounts": {
+    "green": 25,
+    "blue": 34,
+    "red": 0,
+    "black": 62,
+    "doubleBlack": 8,
+    "lifts": 12
+  },
+  "slopes": [
+    {
+      "name": "Afterburner",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "B-Line",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Banff Ave.",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Bluebell",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Cayuse Creek",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Chicken",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Christmas Tree",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Cleavage",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Corral Cut-off",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Cottontail",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Eagle",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Eagle Creek",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Eagle Glades",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Ewe First",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Fall Line",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Farside",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Fireweed",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Forget-Me-Not",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Freefall",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Gladerunner",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Goat Chicken Gully",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Goat's Head Soup",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Goatchicken Glade",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Goatsucker Glade",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Hell's Kitchen",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Jackrabbit",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Juniper",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Kid's Play",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Larch Glade",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Lower Canyon",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Middle Canyon",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Miss Gratz",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Mother-In-Law",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Powerline",
+      "colour": "GREEN",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Raptor",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Renegade",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Roller Coaster",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Rolling Thunder",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Sasquatch",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Scapegoat",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Sergie's Shortcut",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Short & Sweet",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Sky Dive",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Stampede",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Stampeders Way",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Sunshine Coast",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Super Model",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "The Big Woody",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Think Again",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Tower 30",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Trappers",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Upper Canyon",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Wildfire",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Wildside",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Goat's Eye",
+      "note": "double black diamond"
+    },
+    {
+      "name": "Wolverine",
+      "colour": "BLUE",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Wolverine Liftline",
+      "colour": "BLACK",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Angel Flight",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Assiniboine Trail",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Barners",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Big Angel",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Boundary Bowl",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Boutry's Bowl",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Bronze Ecstasy",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Bushwhackers",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Bye Bye Bowl",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Cherub",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Ecstasy",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Green Run",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Grizzly",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Highway One",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Horto's Revenge",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Little Angel",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "N. Pocket",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "North Divide",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "OS Pitch",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Packers",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Pilgrims",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Piste Noir",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Red 90",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Rock Ledges",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "S. Pocket",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Schoolmarm",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Slush Cup",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "South 205",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "South Divide",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "TP Main Chutes",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Teepee Town Liftline",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "The Shoulder",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "The Yellowhead",
+      "colour": "GREEN",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Viking Ridge",
+      "colour": "BLACK",
+      "sector": "Lookout"
+    },
+    {
+      "name": "World Cup Downhill",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Yellowhead North",
+      "colour": "BLUE",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Angel Gully",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Big Bunkers",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Birdcage",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Borderline",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Bunkers",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Creek Run",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Dirty Little Corner",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Donkey's Tail",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Garbage Chutes",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Headwall",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Jerry's Run",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Laryx",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Little Bunkers",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Meadow Park",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Old T-Bar",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Paris Basin",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Paris One",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Paris Two",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Prune Pickers Pass",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Rock Isle Road",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Shaken Not Stirred",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Showboat",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Sidewall",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Snowsnake",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Springhill",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "Standish",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Standish Face",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Star Trek",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Strawberry Face",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Strawberry Surprise",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "The Dell Valley",
+      "colour": "GREEN",
+      "sector": "Standish"
+    },
+    {
+      "name": "The Waterfall",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Tilton Trail",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Tin Can Alley",
+      "colour": "BLUE",
+      "sector": "Standish"
+    },
+    {
+      "name": "Tin Can Trees",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Virgins",
+      "colour": "BLACK",
+      "sector": "Standish"
+    },
+    {
+      "name": "Wawa Bowl",
+      "colour": "BLUE",
+      "sector": "Standish"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Village Gondola",
+      "type": "GONDOLA",
+      "sector": "Village"
+    },
+    {
+      "name": "Goat's Eye Express Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Wolverine Express Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Jackrabbit Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Goat's Eye"
+    },
+    {
+      "name": "Super Angel Luxury Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Teepee Town Luxury Express Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Great Divide Express Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Lookout"
+    },
+    {
+      "name": "Strawberry Express Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Standish"
+    },
+    {
+      "name": "Standish Express Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Standish"
+    },
+    {
+      "name": "Wawa Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Standish"
+    },
+    {
+      "name": "Mitey Mite Conveyor",
+      "type": "MAGIC_CARPET",
+      "sector": "Village"
+    },
+    {
+      "name": "Tiny Tigers Conveyor",
+      "type": "MAGIC_CARPET",
+      "sector": "Village"
+    }
+  ]
+}

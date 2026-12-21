@@ -1,0 +1,32 @@
+{
+  "source": "Lumiplan widget on tignes.net (wp-admin/admin-ajax.php, action=get_lumiplan_data_pistes, station=all); fixture test/fixtures/lumiplan-tignes-2026-12-20.html",
+  "aliases": {
+    "funiculaire": [
+      "perce neige"
+    ],
+    "tp grande motte": [
+      "grande motte"
+    ],
+    "tk parei": [
+      "grande parei"
+    ],
+    "fil neige replat": [
+      "replat"
+    ],
+    "tk montets": [
+      "montet"
+    ],
+    "tk savonette": [
+      "savonnette"
+    ],
+    "tapis du claret": [
+      "val claret"
+    ]
+  },
+  "notInApp": [
+    "balme 1 2"
+  ],
+  "notInFeed": [
+    "col ves"
+  ]
+}

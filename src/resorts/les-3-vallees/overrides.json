@@ -1,0 +1,250 @@
+{
+  "renames": {
+    "Accès UCPA, Access UCPA": "Accès UCPA",
+    "Access UCPA": "Accès UCPA",
+    "Boulevard Goitschel": "Bd Goitschel",
+    "Boulevard Rosaël": "Bd Rosaël",
+    "Boulevard du Téléphérique": "Bd Téléphérique",
+    "Boulevard Lauzes": "Lauzes",
+    "Boulevard Boismint": "Boismint",
+    "Boulevard Cumin": "Cumin",
+    "Niverolles": "Niverolle",
+    "Traversée de Montaulever": "Traversée Montaulever VT",
+    "Traversée Deux Lacs": "Traversée des 2 Lacs",
+    "Boulevard des Echauds": "Bd des Échauds",
+    "Boulevard du France": "Bd du France",
+    "Boulevard des Girauds": "Bd Girauds",
+    "Boulevard Gury": "Bd Guri",
+    "Boulevard de la Loy": "Bd Loy",
+    "Boulevard de la Masse": "Bd de la Masse",
+    "Boulevard du Sunny": "Bd Sunny",
+    "Boulevard de la Tête": "Bd de la Tête",
+    "Boulevard de la Becca": "Bd de la Becca",
+    "Boulevard du Doron": "Bd du Doron",
+    "Boulevard de la Lance": "Bd Lance",
+    "Fréderic Covili": "Fred Covili",
+    "Bouvreuil bleu": "Bouvreuil Bleue",
+    "Chardonneret": "Chardonneret Bleue",
+    "Easy Way Lac de la Chambre": "Lac de la Chambre Bleue",
+    "Doron, Tara": "Doron",
+    "Bourbon, Tara": "Bourbon",
+    "Praline, Belvedere": "Praline",
+    "Plan Fontaine, Murettes": "Plan Fontaine",
+    "Murettes": "Murette",
+    "Chemin Vizelle-Combe Saulire": "Vizelle-Combe",
+    "Chemin Vizelle-Combe de la Saulire": "Vizelle-Combe",
+    "Loze, Loze Est": "Loze Est",
+    "Plateau 1": "Plateau",
+    "Plateau 2": "Plateau",
+    "Télécorde": "Télécorde du Lac Bleu",
+    "Boulevard des Amoureux": "Amoureux",
+    "Coq": "Coqs",
+    "Boulevard des Coqs": "Coqs"
+  },
+  "difficultyByName": {
+    "Allée": "RED",
+    "Bumpy Run": "GREEN",
+    "Speedy Run": "RED",
+    "Freeride Lab": "RED",
+    "Plan du Lac": "BLUE",
+    "Pralinette": "GREEN",
+    "Tovets": "RED"
+  },
+  "namesByColour": {
+    "Lac de la Chambre": {
+      "BLUE": "Lac de la Chambre Bleue",
+      "RED": "Lac de la Chambre Rouge"
+    }
+  },
+  "ways": [
+    {
+      "osmId": 1373159991,
+      "exclude": true
+    },
+    {
+      "osmId": 474023491,
+      "exclude": true
+    },
+    {
+      "osmId": 330430165,
+      "exclude": true
+    },
+    {
+      "osmId": 254376558,
+      "exclude": true
+    },
+    {
+      "osmId": 254376571,
+      "exclude": true
+    },
+    {
+      "osmId": 685013349,
+      "exclude": true
+    },
+    {
+      "osmId": 103068264,
+      "exclude": true
+    },
+    {
+      "osmId": 339992982,
+      "exclude": true
+    },
+    {
+      "osmId": 267582591,
+      "exclude": true
+    },
+    {
+      "osmId": 328867566,
+      "exclude": true
+    },
+    {
+      "osmId": 1059067756,
+      "exclude": true
+    },
+    {
+      "osmId": 565826878,
+      "exclude": true
+    },
+    {
+      "osmId": 102013106,
+      "exclude": true
+    },
+    {
+      "osmId": 105224941,
+      "exclude": true
+    },
+    {
+      "osmId": 73410837,
+      "exclude": true
+    },
+    {
+      "osmId": 269999540,
+      "exclude": true
+    },
+    {
+      "osmId": 103007733,
+      "exclude": true
+    },
+    {
+      "osmId": 108020398,
+      "exclude": true
+    },
+    {
+      "osmId": 105332066,
+      "exclude": true
+    },
+    {
+      "osmId": 340073298,
+      "exclude": true
+    },
+    {
+      "osmId": 1469595888,
+      "exclude": true
+    },
+    {
+      "osmId": 1004799225,
+      "exclude": true
+    },
+    {
+      "osmId": 53508788,
+      "exclude": true
+    },
+    {
+      "osmId": 1158270521,
+      "exclude": true
+    },
+    {
+      "osmId": 329041292,
+      "name": "Plantrey"
+    },
+    {
+      "osmId": 262869487,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 262869486,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1223280306,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 103030217,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1594065891,
+      "exclude": true
+    },
+    {
+      "osmId": 1594065892,
+      "exclude": true
+    },
+    {
+      "osmId": 141822071,
+      "name": "Provères"
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Sapins",
+      "difficulty": "GREEN",
+      "from": "Rhodos 2",
+      "fromEnd": "end",
+      "to": "Forêt",
+      "toEnd": "nearest",
+      "via": [
+        [
+          45.399,
+          6.581
+        ]
+      ]
+    },
+    {
+      "name": "Biche",
+      "difficulty": "BLUE",
+      "from": "Creux",
+      "fromEnd": "start",
+      "to": "Biche",
+      "toEnd": "start",
+      "via": [
+        [
+          45.3802,
+          6.6092
+        ]
+      ]
+    },
+    {
+      "name": "Paturages",
+      "difficulty": "BLUE",
+      "from": "Sunny Express",
+      "fromEnd": "end",
+      "to": "Paturages",
+      "toEnd": "start",
+      "via": [
+        [
+          45.3229,
+          6.567
+        ]
+      ]
+    },
+    {
+      "name": "Chardonneret Bleue",
+      "difficulty": "BLUE",
+      "from": "Pas du Lac 1",
+      "fromEnd": "end",
+      "to": "Chardonneret Bleue",
+      "toEnd": "nearest"
+    }
+  ],
+  "liftStops": [
+    {
+      "lift": "Olympe 2",
+      "near": [
+        45.40787,
+        6.56049
+      ]
+    }
+  ]
+}

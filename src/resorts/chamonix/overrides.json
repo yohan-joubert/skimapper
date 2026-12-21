@@ -1,0 +1,234 @@
+{
+  "renames": {
+    "TSD Tête de Balme": "Tête de Balme",
+    "TK Petit Marmottons": "Petit Marmottons",
+    "TK Vormaine 2": "Vormaine 2",
+    "TS Planards": "Planards",
+    "TK Baby": "Baby",
+    "TK Grépon": "Grépon",
+    "Télécabine de Lognan": "Lognan",
+    "Col de Balme": "Col",
+    "Marmotton": "Marmottons",
+    "Minivor": "Mini Vormaine",
+    "Maison Neuve": "Maisonneuve",
+    "Retour Planpraz Verte": "Retour Plan Praz Verte",
+    "Remuaz Bas": "Remuaz Bas - Stade",
+    "Kandahar Inférieur Schuss Battendier": "Kandahar Inferieur Shuss Battendier",
+    "Blatière": "Blaitiere",
+    "Fontaines": "Fontaine",
+    "Poya - Buet": "Poya",
+    "Bambins": "Tlc Poya"
+  },
+  "unnamed": [
+    "Abbaye, Col de Voza",
+    "Abbaye, Friaz",
+    "Friaz, Abbaye",
+    "Belle Place Bas, Forêt Verte",
+    "Belle Place Bas, La Louve",
+    "Combes, Blanchots",
+    "Forêt Verte, Belle Place Bas",
+    "Kandahar Supérieur La Cassure, Friaz, Les Aillouds Supérieur Col de Voza",
+    "Les Aillouds Supérieur Col de Voza, Table d'Orientation",
+    "Marmottons, Arolles",
+    "Mélèzes, La Cha",
+    "Trappe, Libellules"
+  ],
+  "ways": [
+    {
+      "osmId": 244411410,
+      "exclude": true,
+      "note": "slope Grand Envers du Plan: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 1365539613,
+      "exclude": true,
+      "note": "slope Pas du Chevre: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 1469449068,
+      "exclude": true,
+      "note": "slope (unnamed): off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411414,
+      "exclude": true,
+      "note": "slope Les pentes du Rognon: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 377312006,
+      "exclude": true,
+      "note": "slope La Face: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 1365542198,
+      "exclude": true,
+      "note": "slope Arête Équipée de l'Aiguille du Midi: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 1434833522,
+      "exclude": true,
+      "note": "slope skitour: Haute Route Chamonix-Zermatt Grande Lui Variation, skitour: Cabane Argentière Route, skitour: Cabane Trient Route, Col du Passon & Col de Tour Variation, Point de vue (sometimes groomed): off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 377312003,
+      "exclude": true,
+      "note": "slope Combe des Amethystes, Italian Bowl: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 218454353,
+      "exclude": true,
+      "note": "slope skitour: Haute Route Chamonix-Zermatt Grande Lui Variation, skitour: Cabane Argentière Route, skitour: Cabane Trient Route, Col du Passon & Col de Tour Variation, Point de vue: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244281102,
+      "exclude": true,
+      "note": "slope Pylônes: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 377312004,
+      "exclude": true,
+      "note": "slope Combe des Amethystes, Italian Bowl: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411419,
+      "exclude": true,
+      "note": "slope La Vallée Noire: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 240670199,
+      "exclude": true,
+      "note": "slope Retour Stade: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 1365539612,
+      "exclude": true,
+      "note": "slope James Bond Track: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411411,
+      "exclude": true,
+      "note": "slope Petit Envers du Plan: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411416,
+      "exclude": true,
+      "note": "slope Du col du Géant: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411393,
+      "exclude": true,
+      "note": "slope Vallée Blanche classique: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411406,
+      "exclude": true,
+      "note": "slope La Vraie Vallée Blanche: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 244411409,
+      "exclude": true,
+      "note": "slope Moyen Envers du Plan: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 860901464,
+      "exclude": true,
+      "note": "slope Point de vue: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 83811881,
+      "exclude": true,
+      "note": "slope Couloir de Poubelle: off-piste or ski touring, not a marked slope"
+    },
+    {
+      "osmId": 231454637,
+      "exclude": true,
+      "note": "lift TPH Aiguille du Midi: no marked slopes"
+    },
+    {
+      "osmId": 56179773,
+      "exclude": true,
+      "note": "lift Panoramic Mont Blanc, Kleinkabinenbahn Vallée Blanche, Funivia dei Ghiacciai: glacier gondola to Italy, no slopes"
+    },
+    {
+      "osmId": 319297894,
+      "exclude": true,
+      "note": "lift Jardin d'enfants: kids' area"
+    },
+    {
+      "osmId": 231454630,
+      "exclude": true,
+      "note": "lift Ligne de service Aiguille du Midi 1: service line"
+    },
+    {
+      "osmId": 4821009,
+      "exclude": true,
+      "note": "lift TPH Plan de l'Aiguille: no marked slopes"
+    },
+    {
+      "osmId": 319928657,
+      "exclude": true,
+      "note": "lift Jardin d'Enfants: kids' area"
+    },
+    {
+      "osmId": 1183440386,
+      "exclude": true,
+      "note": "lift TC Mer de Glace: Montenvers, no slopes"
+    },
+    {
+      "osmId": 258685725,
+      "name": "Tlc Col de Voza"
+    },
+    {
+      "osmId": 201238940,
+      "name": "Grand Bois"
+    },
+    {
+      "osmId": 368488115,
+      "name": "Grand Bois"
+    },
+    {
+      "osmId": 252860368,
+      "name": "Grand Chosalet"
+    },
+    {
+      "osmId": 252860370,
+      "name": "Petit Chosalet"
+    },
+    {
+      "osmId": 311743620,
+      "exclude": true,
+      "note": "Point de Vue: off the Grands Montets summit, closed for works in 2026-27 (not on the map)"
+    },
+    {
+      "osmId": 1434833523,
+      "exclude": true,
+      "note": "Point de Vue: off the Grands Montets summit, closed for works in 2026-27 (not on the map)"
+    },
+    {
+      "osmId": 244280952,
+      "exclude": true,
+      "note": "Point de Vue: off the Grands Montets summit, closed for works in 2026-27 (not on the map)"
+    },
+    {
+      "osmId": 1110838534,
+      "exclude": true,
+      "note": "TK Floria drawn a second time, top to bottom (Accès TK Floria ends at its bottom)"
+    },
+    {
+      "osmId": 217801719,
+      "difficulty": "RED",
+      "note": "Stade at Balme: red on the map"
+    }
+  ],
+  "difficultyByName": {
+    "Alpages": "RED",
+    "Béchat": "BLUE",
+    "Friaz": "RED",
+    "Mur des Épines Inférieur": "RED",
+    "Croix de Lognan": "GREEN",
+    "Chosalets": "BLUE"
+  },
+  "twoWayLifts": [
+    "Liaison Brévent - Flégère"
+  ]
+}

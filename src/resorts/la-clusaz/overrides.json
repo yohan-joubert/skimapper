@@ -1,0 +1,178 @@
+{
+  "renames": {
+    "Armoise": "Armoises",
+    "Grande Montagne": "Grand Montagne",
+    "Framboise": "Framboises"
+  },
+  "difficultyByName": {
+    "L'Envers": "BLUE",
+    "Eterlou": "BLACK"
+  },
+  "unnamed": [
+    "Balme, L'Etrivaz",
+    "Balme, Lachat",
+    "L'Ecureuil, La Marmotte",
+    "L'Ecureuil, La Marmotte, Pugis",
+    "L'Envers, Les Joux",
+    "Les Joux, L'Envers",
+    "La Noire, Guy Périllat"
+  ],
+  "ways": [
+    {
+      "osmId": 30959198,
+      "name": "Juments 2000"
+    },
+    {
+      "osmId": 30242906,
+      "name": "Le Merle Variante"
+    },
+    {
+      "osmId": 258666877,
+      "name": "Etoile des Neiges"
+    },
+    {
+      "osmId": 460418591,
+      "name": "Riffroids"
+    },
+    {
+      "osmId": 665204612,
+      "name": "Mur à Jules"
+    },
+    {
+      "osmId": 460406833,
+      "name": "U'Fredy"
+    },
+    {
+      "osmId": 30910297,
+      "name": "Liaison Grand Chamois"
+    },
+    {
+      "osmId": 30910661,
+      "name": "Airelles"
+    },
+    {
+      "osmId": 30910658,
+      "name": "Sorbiers Rouge"
+    },
+    {
+      "osmId": 258666839,
+      "name": "Sorbiers Rouge"
+    },
+    {
+      "osmId": 495924775,
+      "name": "Louveteau",
+      "difficulty": "GREEN"
+    },
+    {
+      "osmId": 495924776,
+      "name": "Louveteau",
+      "difficulty": "GREEN"
+    },
+    {
+      "osmId": 319047950,
+      "exclude": true,
+      "note": "lift Club des Oursons: kids' club lift, not on the map"
+    },
+    {
+      "osmId": 319047951,
+      "exclude": true,
+      "note": "lift Baby Chou: kids' club lift, not on the map"
+    },
+    {
+      "osmId": 551643221,
+      "exclude": true,
+      "note": "boardercross, not a slope"
+    },
+    {
+      "osmId": 1080470950,
+      "exclude": true,
+      "note": "slope Maigre Droite: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470955,
+      "exclude": true,
+      "note": "slope Portatif: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1134840279,
+      "exclude": true,
+      "note": "slope Marmotte Bis: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1079818896,
+      "exclude": true,
+      "note": "slope L'Ecureuil, La Marmotte: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470953,
+      "exclude": true,
+      "note": "slope Abbaye Droite: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1151925188,
+      "exclude": true,
+      "note": "slope Pugis: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470954,
+      "exclude": true,
+      "note": "slope Abbaye Gauche: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470951,
+      "exclude": true,
+      "note": "slope Maigre Gauche: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470949,
+      "exclude": true,
+      "note": "slope La Marmotte: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1079818895,
+      "exclude": true,
+      "note": "slope Les Pugis: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1151925191,
+      "exclude": true,
+      "note": "slope Pugis: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1151925189,
+      "exclude": true,
+      "note": "slope Clapières - Puginières: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1151925190,
+      "exclude": true,
+      "note": "slope Pugis: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470952,
+      "exclude": true,
+      "note": "slope Abbaye Verte: La Giettaz, beyond the Col des Aravis, not on La Clusaz's map"
+    },
+    {
+      "osmId": 30910289,
+      "name": "Marmotte"
+    },
+    {
+      "osmId": 258666855,
+      "name": "Gentianes"
+    },
+    {
+      "osmId": 1080470957,
+      "exclude": true,
+      "note": "slope Col des Aravis Droite: at the Col des Aravis, La Giettaz side, not on La Clusaz's map"
+    },
+    {
+      "osmId": 1080470956,
+      "exclude": true,
+      "note": "slope Col des Aravis Gauche: at the Col des Aravis, La Giettaz side, not on La Clusaz's map"
+    }
+  ],
+  "twoWayLifts": [
+    "Transval"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source": "Lumiplan bulletin https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix (linked from montblancnaturalresort.com/fr/info-live)",
+  "aliases": {
+    "fil neige poya": ["poya"]
+  },
+  "notInApp": ["plan aiguille", "aiguille midi", "mer glace", "2000"],
+  "notInFeed": []
+}

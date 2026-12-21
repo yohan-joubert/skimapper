@@ -1,0 +1,762 @@
+{
+  "source": "Jackson Hole Mountain Resort 2026-27 trail map (James Niehues; https://www.datocms-assets.com/50871/1795798329-jackson-hole-trail-map-website-4800x3180.webp, linked from https://www.jacksonhole.com/maps): run names and label colours (green circle GREEN, blue square and double blue BLUE, black and double black diamond BLACK). Spellings checked against the resort trail status feed (jacksonhole-prod.zaneray.com/api/all.json); Grand Traverse and Cirque Gully are in that feed but not labelled on the map. Gated backcountry (Cody Bowl, Rock Springs Bowl, Casper Bowl) and terrain parks left out.",
+  "officialCounts": {
+    "green": 6,
+    "blue": 52,
+    "red": 0,
+    "black": 54,
+    "doubleBlack": 24,
+    "lifts": 13
+  },
+  "slopes": [
+    {
+      "name": "Rendezvous Bowl",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Corbet's Couloir",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "East Ridge Traverse",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Tensleep",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Tensleep Bowl",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Expert Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Hanging Rock",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Laramie Traverse",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Rendezvous Trail",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Central Chute",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Wally World",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Bivouac",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Cheyenne Bowl",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Bernie's Bowl",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Bird in the Hand",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Two in the Bush",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Split Rock",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Dog Face",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Flip Point",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Laramie Bowl",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Laramie",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Alta Chute 1",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Alta Chute 2",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Alta Chute 3",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Pepi's Run",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Cheyenne Gully",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "South Hoback",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Middle Hoback",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "North Hoback",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Lower Sublette Ridge",
+      "colour": "BLACK",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Grand",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Grand Traverse",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "South Pass Traverse",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Union Pass Traverse",
+      "colour": "BLUE",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Rawlins Bowl",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "South Colter Ridge",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Buffalo Bowl",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "North Colter Ridge",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Gannett",
+      "colour": "BLUE",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Lander Bowl",
+      "colour": "BLUE",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Riverton Bowl",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Thunder",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Hoops Gap",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Tower Three Chute",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Paint Brush",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Tram Line",
+      "colour": "BLUE",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Elk Alley",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Dick's Ditch",
+      "colour": "BLACK",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Way Home",
+      "colour": "BLUE",
+      "sector": "Thunder"
+    },
+    {
+      "name": "U.P. Connection",
+      "colour": "BLUE",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Broadway",
+      "colour": "BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Downhill",
+      "colour": "BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Snag Tree",
+      "colour": "BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Cirque",
+      "colour": "BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Cirque Gully",
+      "colour": "BLUE",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Pair-a-Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Coombs",
+      "colour": "BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Headwall",
+      "colour": "BLACK",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Horn's Hole Traverse",
+      "colour": "BLUE",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Jerry's Way",
+      "colour": "BLUE",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Lupine Way",
+      "colour": "BLUE",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Nez Perce Traverse",
+      "colour": "BLUE",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Amphitheater",
+      "colour": "BLUE",
+      "sector": "Cirque and Headwall"
+    },
+    {
+      "name": "Cascade",
+      "colour": "BLACK",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Ranger",
+      "colour": "BLACK",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Upper Sundance",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Sundance",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Lower Sundance",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Gros Ventre",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Amphitheater Traverse",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Teton Traverse",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Avalanche",
+      "colour": "BLACK",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "F.I.S. Cut",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Slalom",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Cowboy Couloir",
+      "colour": "BLACK",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Jackson Face",
+      "colour": "BLACK",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Blacktail",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Nez Perce",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Croaky Point",
+      "colour": "BLUE",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Surprise",
+      "colour": "BLACK",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Beartooth",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Casper Traverse",
+      "colour": "BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Woolsey Woods",
+      "colour": "BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Greybull",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Moccasin",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Fremont",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Shot 9",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Shot 8",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Shot 7",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Liar's Slide",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Camp Ground",
+      "colour": "BLUE",
+      "sector": "Casper"
+    },
+    {
+      "name": "Easy Does It",
+      "colour": "BLUE",
+      "sector": "Casper"
+    },
+    {
+      "name": "Sundog",
+      "colour": "BLUE",
+      "sector": "Casper"
+    },
+    {
+      "name": "Sleeping Indian",
+      "colour": "BLUE",
+      "sector": "Casper"
+    },
+    {
+      "name": "Wide Open",
+      "colour": "BLUE",
+      "sector": "Casper"
+    },
+    {
+      "name": "Beaver Tooth",
+      "colour": "BLACK",
+      "sector": "Casper"
+    },
+    {
+      "name": "Ashley Ridge (Upper)",
+      "colour": "BLUE",
+      "sector": "Casper",
+      "osmName": "Ashley Ridge"
+    },
+    {
+      "name": "Ashley Ridge (Lower)",
+      "colour": "BLACK",
+      "sector": "Casper",
+      "osmName": "Ashley Ridge"
+    },
+    {
+      "name": "Sheridan Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Limber Pine Chute",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Dayton Bowl",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Crags Run",
+      "colour": "BLUE",
+      "sector": "Teton"
+    },
+    {
+      "name": "Grizzly Glade",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Washakie Glade",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Moran Face",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Moran Woods",
+      "colour": "BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Kemmerer (Upper)",
+      "colour": "BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Kemmerer (Lower)",
+      "colour": "BLUE",
+      "sector": "Teton"
+    },
+    {
+      "name": "Moran Traverse",
+      "colour": "BLUE",
+      "sector": "Teton"
+    },
+    {
+      "name": "Togwotee Pass Traverse",
+      "colour": "BLUE",
+      "sector": "Teton"
+    },
+    {
+      "name": "Solitude Gully",
+      "colour": "BLACK",
+      "sector": "Teton"
+    },
+    {
+      "name": "Upper Werner",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Symmetry",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Easiest Way",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Moran",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "St. John's",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Teewinot",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Teewinot Face",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Teewinot Gully",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Upper Hanna",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Hanna",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Buck Run",
+      "colour": "BLUE",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Secret Slope",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Pathfinder",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Crowheart",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Saratoga Bowl",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Big Horn",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Saratoga Bowl Traverse",
+      "colour": "BLACK",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Werner",
+      "colour": "BLUE",
+      "sector": "Base area"
+    },
+    {
+      "name": "Lower Werner",
+      "colour": "GREEN",
+      "sector": "Base area"
+    },
+    {
+      "name": "Lower Teewinot",
+      "colour": "GREEN",
+      "sector": "Base area"
+    },
+    {
+      "name": "Yeti or Not",
+      "colour": "GREEN",
+      "sector": "Base area"
+    },
+    {
+      "name": "Antelope Flats",
+      "colour": "GREEN",
+      "sector": "Base area"
+    },
+    {
+      "name": "Pooh Bear",
+      "colour": "GREEN",
+      "sector": "Base area"
+    },
+    {
+      "name": "Eagle's Rest",
+      "colour": "GREEN",
+      "sector": "Base area"
+    },
+    {
+      "name": "Eagle's Rest Cutoff",
+      "colour": "BLUE",
+      "sector": "Base area"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Aerial Tram",
+      "type": "CABLE_CAR",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Bridger Gondola",
+      "type": "GONDOLA",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Sweetwater Gondola",
+      "type": "GONDOLA",
+      "sector": "Base area"
+    },
+    {
+      "name": "Teewinot Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Base area"
+    },
+    {
+      "name": "Eagle's Rest Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Base area"
+    },
+    {
+      "name": "Après Vous Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Après Vous"
+    },
+    {
+      "name": "Casper Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Casper"
+    },
+    {
+      "name": "Teton Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Teton"
+    },
+    {
+      "name": "Marmot Double",
+      "type": "CHAIR_LIFT",
+      "sector": "Bridger Gondola and Marmot"
+    },
+    {
+      "name": "Thunder Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Sublette Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Rendezvous Mountain (Tram, Sublette)"
+    },
+    {
+      "name": "Union Pass Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Thunder"
+    },
+    {
+      "name": "Moose Creek Quad",
+      "type": "CHAIR_LIFT",
+      "sector": "Thunder"
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "source": "Whitefish Mountain Resort 2026-27 trail maps (skiwhitefish.com/assets/WMR_Frontside_2627.pdf, WMR_Hellroaring_2627.pdf, WMR_Northside_2627.pdf, James Niehues); spellings checked against the snow report's run list (skiwhitefish.com/snowreport/, 2026-12-20). North American colours: GREEN = green circle, BLUE = blue square, BLACK = black diamond, DOUBLE_BLACK = double black diamond. Glades marked only by a diamond and a name are listed as BLACK.",
+  "officialCounts": {
+    "green": 14,
+    "blue": 41,
+    "red": 0,
+    "black": 52,
+    "doubleBlack": 8,
+    "lifts": 16
+  },
+  "slopes": [
+    {
+      "name": "Home Again",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Ski Way",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Alpinglow Alley",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hope Slope",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hailey's",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Interstate",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Russ's Street",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Barndance",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Huckleberry Patch",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chipmunk",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Lower Inspiration",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Under Easy",
+      "colour": "GREEN",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Minnow Park",
+      "colour": "GREEN",
+      "sector": "Frontside",
+      "note": "terrain park (XS)"
+    },
+    {
+      "name": "2nd Street",
+      "colour": "BLUE",
+      "sector": "Frontside",
+      "note": "terrain park"
+    },
+    {
+      "name": "Central Avenue",
+      "colour": "BLUE",
+      "sector": "Frontside",
+      "note": "terrain park"
+    },
+    {
+      "name": "The Depot",
+      "colour": "BLUE",
+      "sector": "Frontside",
+      "note": "terrain park"
+    },
+    {
+      "name": "Caribou",
+      "colour": "GREEN",
+      "sector": "North Side"
+    },
+    {
+      "name": "Swift Creek",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hellroaring",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Ranger Trail",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Heaven",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Nice Day",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hibernation",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Ed's Run",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Mully's",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Mully's Moguls",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Big Ravine",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Toni Matt",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Middle Fork",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Bad Rock",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Bench Run",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Corkscrew",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Inspiration",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Moe Mentum",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hogan's",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hogan's East",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Over the Hill Gang",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Expressway",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Moose",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Upper Russ's Street",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Trapper's Trail",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Lynx",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Lodi Ridge",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "One Grand Parade",
+      "colour": "BLUE",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Hell Fire",
+      "colour": "BLUE",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Lacy Lane",
+      "colour": "BLUE",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Gray Wolf",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Whitetail",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Silvertip",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "George's Gorge",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Goat Haunt",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Whiskey Spring",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Big Creek",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Inside Road",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Ridge Run",
+      "colour": "BLUE",
+      "sector": "North Side"
+    },
+    {
+      "name": "Snow Making Ponds",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Good Medicine",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Sandi's",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Bad Medicine",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Wood Lot",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Head Wall",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Big Twig",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Ptarmigan Bowl",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Little Bavaria",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Powder Bowl",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Larch",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Heep Steep",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Powder Trap",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Big Face",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chute",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Upper Langley",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Langley",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Friends of Langley",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Schmidt's Chute",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "North Bowl Face",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Elephant's Graveyard",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Cal's Country",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "No Name",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Fault 2",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Fault 3",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Elkweed",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Movie Land",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chappy Hour",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Three Stooges",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "East Rim Face",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Whitey's",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Evan's Heaven",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Lee's Way",
+      "colour": "BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "East Rim",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Don's Descent",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "First Creek",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "N.B.C.",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Haskill Slide",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Frontside"
+    },
+    {
+      "name": "1000 Turns",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Glory Hole",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Connie's Coulee",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Sling Shot",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "The Back 9",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Gray's Golf Course",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "RadJack",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Pat's Ride",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Chet's 'Stache",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Teepee",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Short but Sweet",
+      "colour": "BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Picture Chutes",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Wing and a Prayer",
+      "colour": "DOUBLE_BLACK",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Stumptown",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Marmot",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Black Bear",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Hollywood",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Kodiak",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Outside Road",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "North Fork",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Hidden Meadow",
+      "colour": "BLACK",
+      "sector": "North Side"
+    },
+    {
+      "name": "Bighorn",
+      "colour": "DOUBLE_BLACK",
+      "sector": "North Side"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Chair 1 Big Mountain Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 2 Swift Creek Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 3 Tenderfoot",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 4 Snow Ghost Express",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 5 East Rim",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 6 Base Lodge",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 7 Big Creek Express",
+      "type": "CHAIR_LIFT",
+      "sector": "North Side"
+    },
+    {
+      "name": "Chair 8 Hellroaring",
+      "type": "CHAIR_LIFT",
+      "sector": "Hellroaring Basin"
+    },
+    {
+      "name": "Chair 9 Easy Rider",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 10 Bad Rock",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Chair 11 Flower Point",
+      "type": "CHAIR_LIFT",
+      "sector": "North Side"
+    },
+    {
+      "name": "Bigfoot T-Bar",
+      "type": "DRAG_LIFT",
+      "sector": "North Side"
+    },
+    {
+      "name": "Heritage T-Bar",
+      "type": "DRAG_LIFT",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Big Easy Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Frontside"
+    },
+    {
+      "name": "2 Easy Carpet",
+      "type": "MAGIC_CARPET",
+      "sector": "Frontside"
+    },
+    {
+      "name": "Home Access Lift",
+      "type": "CHAIR_LIFT",
+      "sector": "Frontside"
+    }
+  ]
+}

@@ -1,0 +1,2275 @@
+{
+  "renames": {
+    "1800": "Plagne 1800",
+    "Accès Arc 1600": "Mont Blanc",
+    "Accès Arc 2000": "Marmottes",
+    "Accès Arcabulle": "Chalets",
+    "Accès Centre de vacances Jean Franco": "Pralioud",
+    "Accès Colorado": "Indiens",
+    "Accès Plan-Peisey": "Combe",
+    "Accès Transarc": "Traversée 3",
+    "Accès Village des Deux Têtes": "Mont Blanc",
+    "Aiglon / Bergerie": "Bergerie",
+    "Aiguille Rouge, Lys": "Lys",
+    "Allée du Mont Blanc": "Marmottes",
+    "Arc1800 vers ND des Vernettes": "Poney",
+    "Arc1800 vers ND des Vernettes, Accès Peisey-Vallandry": "Poney",
+    "Arc1800 vers ND des Vernettes, Belvédère": "Belvédère 1",
+    "Arc1800 vers ND des Vernettes, Poney": "Poney",
+    "Arc1800 vers ND des Vernettes, Retour Plan Peisey": "Combe",
+    "Arc1800 vers ND des Vernettes, Route des Espagnols": "Charmettoger",
+    "Barmont": "Barmont",
+    "Bas KL": "1ers Virages (bas Kl)",
+    "Blanchets, Les Ours": "Blanchets",
+    "Bois Crozelin": "Bois Croizelin",
+    "Borseliers 3": "Borseliers III",
+    "Boucle de la retenue Collinaire des Adrets": "Plan",
+    "Boucle de la retenue Collinaire des Adrets, Arc 1950": "Marmottes",
+    "Boucle de la retenue Collinaire des Adrets, Marais": "Chalets",
+    "Boucle de la retenue Collinaire des Adrets, Piste à Steph": "Piste à Stef",
+    "Bouquetin": "Bouquetins",
+    "Chemin Bellecote, Tommelet": "Traversée 1",
+    "Chemin de Blanche Murée": "Charmettoger",
+    "Chemin du Front de Neige": "Chantel",
+    "Dos Rond": "Mont Blanc",
+    "Départ MMV": "Crête-Côte",
+    "Funiculaire Les Arcs' Express": "Funiculaire",
+    "Glaciers 1": "Glaciers 1 - Vers Live3000",
+    "La Forêt, Écureuils": "Ours",
+    "La Jaccotaz": "Mouflon",
+    "La Route Bleue": "Liaison Verdons",
+    "La Vallée de la Mort": "Puy du Fou",
+    "Legend": "L'Alpage",
+    "Les Cabanes": "Piste des Minis",
+    "Les Dolines": "Écartée",
+    "Les Marmottes": "Marmottes",
+    "Les Teppes": "Les Teppes",
+    "Levasset": "Levasset Haut",
+    "Liaison Grizzly": "Barmont",
+    "Liaison Mélèzes": "Loup Garou",
+    "Liaison Plan des Violettes": "Lys",
+    "Lys, Aiguille Rouge": "Aiguille Rouge",
+    "Marsupilami": "Charmettoger",
+    "Myrtilles": "Myrtilles",
+    "Passage Facile des Blanchets": "Blanchets",
+    "Pentue": "Mio",
+    "Piste à Steph": "Marmottes",
+    "Planay": "Sollières",
+    "Poney": "Parchey",
+    "Premiers Virages": "1er Virages",
+    "Premières Glisses": "1ere Glisse",
+    "Puy du Fou, Colorado Park": "Puy du Fou",
+    "Ravines": "Ravine",
+    "Rossa Bas": "Tetras",
+    "Rossa Haut": "Rossa",
+    "Rossa bas": "Tetras",
+    "Route des Chalets de l'Arc": "Marmottes",
+    "Route des Lanchettes": "Piste à Stef",
+    "Rue de la Piste des Étoiles": "Marmottes",
+    "Snow Park": "Snowpark",
+    "Stade": "Fornelet",
+    "Stade Vezaille": "Vezaille",
+    "SuperSlalom": "Golf",
+    "Transarc I": "Transarc 1",
+    "Transarc II": "Transarc 2",
+    "Traversée": "Traversée 3",
+    "Vallée de l'Arc": "Vallée de l'Arc 3",
+    "Vanoise Express 1": "Vanoise Express Montchavin",
+    "Vanoise Express 2": "Vanoise Express Peisey",
+    "Variante Emile Allais": "Émile Allais",
+    "Woodstock": "Forêt 2"
+  },
+  "difficultyByName": {
+    "1ere Glisse 1800": "GREEN",
+    "1ere Glisse 2000": "GREEN",
+    "1ere Glisse Vallandry": "GREEN",
+    "1ere Glisse Villaroger": "GREEN",
+    "1ers Virages 1800": "GREEN",
+    "1ers Virages (bas Kl)": "GREEN",
+    "1ers Virages Vallandry": "GREEN",
+    "Piste à Stef": "BLUE",
+    "Adrets": "BLUE",
+    "Aigle": "RED",
+    "L'Alpage": "BLUE",
+    "André Martzolf": "RED",
+    "Piste des Animaux": "GREEN",
+    "Arandelières 1": "RED",
+    "Arandelières 2": "RED",
+    "Arpette": "BLUE",
+    "Arpette 1": "BLUE",
+    "Arpette 2": "BLUE",
+    "Arpette 3": "BLUE",
+    "Banzaï": "RED",
+    "Barmont": "BLUE",
+    "Barrieres": "BLUE",
+    "Bauches": "BLUE",
+    "Belette": "RED",
+    "Belle Plagne": "BLUE",
+    "Belle Plagne Débutant": "GREEN",
+    "Bellecôte": "BLACK",
+    "Belvédère 1": "BLUE",
+    "Belvédère 2": "BLUE",
+    "Belvédère 3": "BLUE",
+    "Belvédère 4": "BLUE",
+    "Bergerie": "GREEN",
+    "Bijolin": "BLUE",
+    "Biquet": "GREEN",
+    "Blanchets": "BLUE",
+    "Les Bois": "BLACK",
+    "Bois Croizelin": "RED",
+    "Bois de l'Ours": "BLACK",
+    "Bois de Saule": "BLUE",
+    "Borseliers": "RED",
+    "Bosse de la Flamme": "BLUE",
+    "Bosses": "BLACK",
+    "Boulevard": "BLUE",
+    "Bouquetins": "BLUE",
+    "Bovet": "RED",
+    "Bozelet": "BLUE",
+    "Bretelle Trieuse": "BLUE",
+    "Bridge": "BLUE",
+    "Cabri": "GREEN",
+    "Cachette": "RED",
+    "Capella": "BLUE",
+    "Carina": "RED",
+    "Carreley": "RED",
+    "Carroley": "BLUE",
+    "Chalets": "GREEN",
+    "Chantel": "BLUE",
+    "Charmettoger": "BLUE",
+    "Chevrette": "BLUE",
+    "Clair Blanc": "RED",
+    "Clapet": "BLUE",
+    "Clocheret": "RED",
+    "Coches": "RED",
+    "Col de la Chal": "BLUE",
+    "Col des Frettes": "RED",
+    "Combe": "RED",
+    "Combes": "BLACK",
+    "Combettes": "BLUE",
+    "Comborcière": "BLACK",
+    "Crepines": "BLUE",
+    "Crête-Côte": "BLACK",
+    "Crêtes": "BLACK",
+    "Les Croes": "BLUE",
+    "Crozats": "BLACK",
+    "Dents du Peigne": "BLUE",
+    "Dérochoir": "BLACK",
+    "Dos Rond": "BLUE",
+    "Dou de l'Homme": "BLACK",
+    "Dou du Praz": "BLUE",
+    "Droset": "BLACK",
+    "Dunes": "BLUE",
+    "La Duy": "RED",
+    "Écartée": "BLUE",
+    "École Aime 2000": "GREEN",
+    "École Montalbert": "GREEN",
+    "Écureuils": "BLACK",
+    "Edelweiss": "BLUE",
+    "Edmond Blanchoz": "BLUE",
+    "Edmond Blanchoz Bas": "BLUE",
+    "Émile Allais": "RED",
+    "Esselet": "RED",
+    "Éterlou": "BLUE",
+    "Étroits": "BLACK",
+    "Fond Blanc": "BLACK",
+    "Forêt 1": "BLUE",
+    "Forêt 2": "BLUE",
+    "Fornelet": "RED",
+    "Fornelet Bas": "RED",
+    "Frête": "BLUE",
+    "Frisbee": "BLACK",
+    "Froide Fontaine": "RED",
+    "Gavotte": "RED",
+    "Geisha": "BLUE",
+    "Génépi": "BLACK",
+    "Gentil": "BLUE",
+    "Gollet": "BLUE",
+    "Grand Col": "RED",
+    "Grand Renard": "RED",
+    "Grande Pente": "BLACK",
+    "Grands Mélèzes": "RED",
+    "Granges": "RED",
+    "Grenouilles": "RED",
+    "Grive": "BLUE",
+    "Halles": "BLUE",
+    "Hara Kiri": "RED",
+    "Indiens": "GREEN",
+    "Inversens": "RED",
+    "Jardin Millerette": "GREEN",
+    "Jarsey": "BLUE",
+    "Java": "RED",
+    "Jean-Marie": "BLUE",
+    "Kamikaze": "RED",
+    "Lac": "RED",
+    "Lac des Combes": "BLUE",
+    "Laines": "BLUE",
+    "Lanche Ronde": "RED",
+    "Lanches": "BLACK",
+    "Leitchoums": "BLUE",
+    "Levasset Bas": "BLUE",
+    "Levasset Haut": "BLUE",
+    "Liaison Verdons": "BLUE",
+    "Lognan": "RED",
+    "Loup Garou": "BLUE",
+    "Lovatière": "RED",
+    "Lutins": "BLUE",
+    "Lys": "BLUE",
+    "Maignonne": "RED",
+    "Maïtaz": "BLUE",
+    "Malatray": "BLACK",
+    "Malgovert": "BLACK",
+    "Marais": "BLUE",
+    "Marie Chantal": "BLUE",
+    "Les Mines": "RED",
+    "Piste des Minis": "GREEN",
+    "Mio": "BLACK",
+    "Mira": "BLUE",
+    "Mira Bas": "BLUE",
+    "Mont Blanc": "BLUE",
+    "Mont de la Guerre": "RED",
+    "Mont Saint-Sauveur": "BLUE",
+    "Montalbert Bas": "BLUE",
+    "Montalbert Haut": "BLUE",
+    "Montchavin": "RED",
+    "Morbleu": "BLACK",
+    "Morey": "RED",
+    "Mouflon": "BLUE",
+    "Muguet": "RED",
+    "Mur des Adrets": "RED",
+    "Murs": "BLACK",
+    "Palsembleu": "BLACK",
+    "Parchey": "BLUE",
+    "Pavane": "BLUE",
+    "Pelées": "BLACK",
+    "Pentue": "BLACK",
+    "Perdrix": "RED",
+    "Petit Renard": "RED",
+    "Petite Rochette": "BLUE",
+    "Pierres Blanches": "BLUE",
+    "Plagnettes": "RED",
+    "Plan": "BLUE",
+    "Plan Bois": "BLUE",
+    "Plan des Eaux": "BLUE",
+    "Plan-Vert": "BLUE",
+    "Plantes": "BLUE",
+    "Poney": "BLUE",
+    "Praconduit": "GREEN",
+    "Prajourdan": "GREEN",
+    "Pralioud": "BLUE",
+    "Pravendue": "BLUE",
+    "Puy du Fou": "BLUE",
+    "Quillis": "BLUE",
+    "Ramy": "BLUE",
+    "Ravine": "BLUE",
+    "Rêches 1": "RED",
+    "Rêches 2": "RED",
+    "Refuge": "BLACK",
+    "Renard": "BLUE",
+    "Replat": "BLUE",
+    "Réservoir": "BLUE",
+    "Retour Lac Noir": "BLUE",
+    "Rhodos": "BLUE",
+    "Rhonaz": "BLUE",
+    "Robert Blanc": "BLACK",
+    "Roc": "RED",
+    "Roc du Diable": "BLUE",
+    "Rochette": "BLACK",
+    "Rochu": "BLACK",
+    "Roclisse": "RED",
+    "Rossa": "BLUE",
+    "Rouelles": "BLACK",
+    "Route des Bauches": "BLUE",
+    "Saint-Jacques": "GREEN",
+    "Salla": "BLUE",
+    "Samba": "RED",
+    "Sapins": "BLUE",
+    "Secret": "RED",
+    "Serac": "BLUE",
+    "Soleil": "BLUE",
+    "Sollières": "RED",
+    "Solliet": "BLACK",
+    "Sources": "RED",
+    "Tetras": "RED",
+    "Tome": "BLUE",
+    "Traversée 1": "BLUE",
+    "Traversée 2": "BLUE",
+    "Traversée 3": "BLUE",
+    "Trieuse Bas": "BLUE",
+    "Trieuse Haut": "BLUE",
+    "Tuffes": "RED",
+    "Tunnel": "BLUE",
+    "Vagère": "RED",
+    "Vallée de l'Arc 1": "BLUE",
+    "Vallée de l'Arc 2": "BLUE",
+    "Vallée de l'Arc 3": "BLUE",
+    "Vallée de l'Arc 4": "BLUE",
+    "Vega": "BLUE",
+    "Verdons": "BLUE",
+    "Vezaille": "GREEN",
+    "Villaroger": "BLUE"
+  },
+  "ways": [
+    {
+      "osmId": 4295877,
+      "name": "Stade"
+    },
+    {
+      "osmId": 23024842,
+      "name": "Dos Rond"
+    },
+    {
+      "osmId": 23139348,
+      "exclude": true
+    },
+    {
+      "osmId": 23139636,
+      "exclude": true
+    },
+    {
+      "osmId": 23139637,
+      "exclude": true
+    },
+    {
+      "osmId": 23139639,
+      "exclude": true
+    },
+    {
+      "osmId": 23139700,
+      "exclude": true
+    },
+    {
+      "osmId": 23139702,
+      "exclude": true
+    },
+    {
+      "osmId": 23139771,
+      "exclude": true
+    },
+    {
+      "osmId": 23139772,
+      "exclude": true
+    },
+    {
+      "osmId": 23139849,
+      "exclude": true
+    },
+    {
+      "osmId": 23656200,
+      "exclude": true
+    },
+    {
+      "osmId": 23950193,
+      "exclude": true
+    },
+    {
+      "osmId": 23961179,
+      "name": "Les Teppes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 30721437,
+      "exclude": true
+    },
+    {
+      "osmId": 32204935,
+      "name": "Marmottes",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 42838050,
+      "name": "Arolles",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 42838051,
+      "name": "Tuffes"
+    },
+    {
+      "osmId": 42838058,
+      "name": "Forêt 2"
+    },
+    {
+      "osmId": 42838071,
+      "name": "Grands Mélèzes"
+    },
+    {
+      "osmId": 42838074,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 44645881,
+      "exclude": true
+    },
+    {
+      "osmId": 46786154,
+      "exclude": true
+    },
+    {
+      "osmId": 47374114,
+      "exclude": true
+    },
+    {
+      "osmId": 47374115,
+      "exclude": true
+    },
+    {
+      "osmId": 47374116,
+      "exclude": true
+    },
+    {
+      "osmId": 47377047,
+      "exclude": true
+    },
+    {
+      "osmId": 47377206,
+      "exclude": true
+    },
+    {
+      "osmId": 47377207,
+      "exclude": true
+    },
+    {
+      "osmId": 47377208,
+      "exclude": true
+    },
+    {
+      "osmId": 47419359,
+      "exclude": true
+    },
+    {
+      "osmId": 47478616,
+      "exclude": true
+    },
+    {
+      "osmId": 47478625,
+      "exclude": true
+    },
+    {
+      "osmId": 48056016,
+      "name": "La Duy"
+    },
+    {
+      "osmId": 48064820,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 48067402,
+      "name": "Ours",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 48133052,
+      "name": "Mira"
+    },
+    {
+      "osmId": 48830851,
+      "name": "Marais"
+    },
+    {
+      "osmId": 48830853,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 49965051,
+      "name": "Cabri"
+    },
+    {
+      "osmId": 49965052,
+      "name": "Cabri"
+    },
+    {
+      "osmId": 50056812,
+      "name": "Poney"
+    },
+    {
+      "osmId": 50056821,
+      "name": "Poney"
+    },
+    {
+      "osmId": 51043296,
+      "name": "Marie Chantal"
+    },
+    {
+      "osmId": 51044673,
+      "name": "Trieuse Haut"
+    },
+    {
+      "osmId": 52755192,
+      "name": "Chevrette"
+    },
+    {
+      "osmId": 52755273,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 52755282,
+      "name": "Trieuse Haut"
+    },
+    {
+      "osmId": 53224369,
+      "name": "1ere Glisse Vallandry"
+    },
+    {
+      "osmId": 53224372,
+      "name": "Barmont"
+    },
+    {
+      "osmId": 56681483,
+      "exclude": true
+    },
+    {
+      "osmId": 56681526,
+      "exclude": true
+    },
+    {
+      "osmId": 56681536,
+      "exclude": true
+    },
+    {
+      "osmId": 77819463,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 77821678,
+      "name": "Plan Bois"
+    },
+    {
+      "osmId": 77821680,
+      "name": "Forêt 1"
+    },
+    {
+      "osmId": 77833336,
+      "exclude": true
+    },
+    {
+      "osmId": 89475180,
+      "exclude": true
+    },
+    {
+      "osmId": 89475234,
+      "exclude": true
+    },
+    {
+      "osmId": 90410038,
+      "exclude": true
+    },
+    {
+      "osmId": 90410040,
+      "exclude": true
+    },
+    {
+      "osmId": 90440220,
+      "exclude": true
+    },
+    {
+      "osmId": 94388674,
+      "exclude": true
+    },
+    {
+      "osmId": 126049344,
+      "name": "Belvédère 1"
+    },
+    {
+      "osmId": 128191318,
+      "name": "Lys"
+    },
+    {
+      "osmId": 146183848,
+      "name": "Samba"
+    },
+    {
+      "osmId": 155877929,
+      "name": "Plan des Eaux"
+    },
+    {
+      "osmId": 156071900,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 156076319,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 156079441,
+      "name": "Aiguille Rouge",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 156087137,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 156096005,
+      "name": "Tuffes"
+    },
+    {
+      "osmId": 156542685,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 156542687,
+      "name": "Cabri"
+    },
+    {
+      "osmId": 156542690,
+      "name": "Cabri"
+    },
+    {
+      "osmId": 156542691,
+      "name": "Aigle"
+    },
+    {
+      "osmId": 156782324,
+      "name": "Renard"
+    },
+    {
+      "osmId": 156782325,
+      "name": "Myrtilles",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 156813860,
+      "name": "Belvédère 2"
+    },
+    {
+      "osmId": 156813862,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 156814542,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 156976326,
+      "name": "Puy du Fou"
+    },
+    {
+      "osmId": 157157583,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 160403654,
+      "exclude": true
+    },
+    {
+      "osmId": 160404893,
+      "name": "Arandelières 1"
+    },
+    {
+      "osmId": 160407236,
+      "name": "Chalets"
+    },
+    {
+      "osmId": 160450184,
+      "name": "Arandelières 1"
+    },
+    {
+      "osmId": 160459383,
+      "name": "Rhonaz"
+    },
+    {
+      "osmId": 160474268,
+      "name": "Arandelières 2"
+    },
+    {
+      "osmId": 173434124,
+      "exclude": true
+    },
+    {
+      "osmId": 210270363,
+      "exclude": true
+    },
+    {
+      "osmId": 210270365,
+      "exclude": true
+    },
+    {
+      "osmId": 212908961,
+      "name": "Mira"
+    },
+    {
+      "osmId": 218242123,
+      "name": "Rochette"
+    },
+    {
+      "osmId": 218242134,
+      "name": "Verdons"
+    },
+    {
+      "osmId": 218242142,
+      "name": "Carina"
+    },
+    {
+      "osmId": 220712920,
+      "name": "Rhonaz"
+    },
+    {
+      "osmId": 220863529,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 220863530,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 220863531,
+      "name": "Chalets"
+    },
+    {
+      "osmId": 220869851,
+      "exclude": true
+    },
+    {
+      "osmId": 220869859,
+      "exclude": true
+    },
+    {
+      "osmId": 221981323,
+      "exclude": true
+    },
+    {
+      "osmId": 221981324,
+      "exclude": true
+    },
+    {
+      "osmId": 223966482,
+      "exclude": true
+    },
+    {
+      "osmId": 223966491,
+      "exclude": true
+    },
+    {
+      "osmId": 223966499,
+      "exclude": true
+    },
+    {
+      "osmId": 224256815,
+      "name": "Biquet"
+    },
+    {
+      "osmId": 224256816,
+      "name": "Les Croes"
+    },
+    {
+      "osmId": 224507379,
+      "name": "Carroley"
+    },
+    {
+      "osmId": 224512202,
+      "name": "Pierres Blanches"
+    },
+    {
+      "osmId": 224526999,
+      "name": "Mouflon"
+    },
+    {
+      "osmId": 225902424,
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 226833481,
+      "name": "Blanchets"
+    },
+    {
+      "osmId": 226837862,
+      "name": "Arpette 3"
+    },
+    {
+      "osmId": 226837864,
+      "name": "Belvédère 3"
+    },
+    {
+      "osmId": 232155745,
+      "exclude": true
+    },
+    {
+      "osmId": 243173640,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 245657827,
+      "exclude": true
+    },
+    {
+      "osmId": 245659062,
+      "exclude": true
+    },
+    {
+      "osmId": 245660040,
+      "exclude": true
+    },
+    {
+      "osmId": 246488265,
+      "exclude": true
+    },
+    {
+      "osmId": 247506390,
+      "exclude": true
+    },
+    {
+      "osmId": 247846542,
+      "exclude": true
+    },
+    {
+      "osmId": 247846545,
+      "exclude": true
+    },
+    {
+      "osmId": 249184741,
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 255697305,
+      "exclude": true
+    },
+    {
+      "osmId": 256863936,
+      "exclude": true
+    },
+    {
+      "osmId": 256983046,
+      "exclude": true
+    },
+    {
+      "osmId": 256983323,
+      "name": "Biquet"
+    },
+    {
+      "osmId": 257128546,
+      "exclude": true
+    },
+    {
+      "osmId": 260730377,
+      "name": "Sapins"
+    },
+    {
+      "osmId": 260730378,
+      "name": "Golf",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 260730379,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 262750872,
+      "name": "Combettes"
+    },
+    {
+      "osmId": 262853272,
+      "name": "Pavane"
+    },
+    {
+      "osmId": 263344683,
+      "name": "Belle Plagne"
+    },
+    {
+      "osmId": 263347883,
+      "name": "Gollet"
+    },
+    {
+      "osmId": 263347886,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 263347888,
+      "exclude": true
+    },
+    {
+      "osmId": 317190375,
+      "exclude": true
+    },
+    {
+      "osmId": 317190849,
+      "name": "Belvédère 1"
+    },
+    {
+      "osmId": 330226999,
+      "name": "Golf",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 330663604,
+      "exclude": true
+    },
+    {
+      "osmId": 330663605,
+      "exclude": true
+    },
+    {
+      "osmId": 334484749,
+      "name": "Piste à Stef"
+    },
+    {
+      "osmId": 363932957,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 367871535,
+      "name": "Charmettoger"
+    },
+    {
+      "osmId": 367871536,
+      "name": "Arpette 3"
+    },
+    {
+      "osmId": 367871539,
+      "name": "Arpette 3"
+    },
+    {
+      "osmId": 367871546,
+      "name": "Arpette 2"
+    },
+    {
+      "osmId": 367871548,
+      "name": "Arpette 2"
+    },
+    {
+      "osmId": 367872174,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 377280403,
+      "name": "Montalbert Haut"
+    },
+    {
+      "osmId": 377280407,
+      "name": "École Montalbert"
+    },
+    {
+      "osmId": 380399500,
+      "name": "Belle Plagne Débutant"
+    },
+    {
+      "osmId": 380399505,
+      "name": "Belle Plagne Débutant"
+    },
+    {
+      "osmId": 380399508,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 383420442,
+      "name": "Palsembleu"
+    },
+    {
+      "osmId": 399259147,
+      "name": "Verdons"
+    },
+    {
+      "osmId": 399721194,
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 402770893,
+      "name": "Fornelet"
+    },
+    {
+      "osmId": 405324095,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 407568054,
+      "name": "Gentil"
+    },
+    {
+      "osmId": 407568063,
+      "name": "Fornelet"
+    },
+    {
+      "osmId": 407568166,
+      "name": "Pentue"
+    },
+    {
+      "osmId": 430166742,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 430166745,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 430185493,
+      "name": "Belvédère 2"
+    },
+    {
+      "osmId": 430933889,
+      "name": "Piste des Minis"
+    },
+    {
+      "osmId": 431040283,
+      "name": "Golf",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 436944757,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 438166564,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 438166567,
+      "name": "Plan"
+    },
+    {
+      "osmId": 450070412,
+      "name": "Edmond Blanchoz"
+    },
+    {
+      "osmId": 508694375,
+      "name": "Piste à Stef"
+    },
+    {
+      "osmId": 508694377,
+      "exclude": true
+    },
+    {
+      "osmId": 508696332,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 555726068,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 555726070,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 555744872,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 555744873,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 555744877,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 583583816,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 625523043,
+      "name": "Coches"
+    },
+    {
+      "osmId": 625542954,
+      "name": "Replat"
+    },
+    {
+      "osmId": 654740468,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 654740470,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 668345477,
+      "name": "Loup Garou"
+    },
+    {
+      "osmId": 668345478,
+      "name": "Boulevard"
+    },
+    {
+      "osmId": 668712478,
+      "name": "Capella"
+    },
+    {
+      "osmId": 668713856,
+      "name": "Boulevard"
+    },
+    {
+      "osmId": 668713857,
+      "name": "Boulevard"
+    },
+    {
+      "osmId": 668713858,
+      "name": "Boulevard"
+    },
+    {
+      "osmId": 668715507,
+      "name": "Crête-Côte"
+    },
+    {
+      "osmId": 668715509,
+      "name": "Émile Allais"
+    },
+    {
+      "osmId": 668715721,
+      "name": "Réservoir"
+    },
+    {
+      "osmId": 668715722,
+      "name": "Pavane"
+    },
+    {
+      "osmId": 668762999,
+      "name": "Montchavin"
+    },
+    {
+      "osmId": 669187508,
+      "exclude": true
+    },
+    {
+      "osmId": 676871400,
+      "name": "Capella"
+    },
+    {
+      "osmId": 676885594,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 677132965,
+      "exclude": true
+    },
+    {
+      "osmId": 686311056,
+      "exclude": true
+    },
+    {
+      "osmId": 711280803,
+      "name": "Forêt 1"
+    },
+    {
+      "osmId": 711283834,
+      "exclude": true
+    },
+    {
+      "osmId": 721242669,
+      "name": "Vallée de l'Arc 1"
+    },
+    {
+      "osmId": 721242670,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 733981342,
+      "name": "Tetras"
+    },
+    {
+      "osmId": 762726245,
+      "name": "Java"
+    },
+    {
+      "osmId": 768953663,
+      "name": "Les Croes"
+    },
+    {
+      "osmId": 769363520,
+      "name": "Cabri"
+    },
+    {
+      "osmId": 769363521,
+      "name": "Arpette 3"
+    },
+    {
+      "osmId": 769363522,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 769363524,
+      "name": "Lys"
+    },
+    {
+      "osmId": 769755493,
+      "exclude": true
+    },
+    {
+      "osmId": 770408920,
+      "name": "Barrieres"
+    },
+    {
+      "osmId": 770408921,
+      "name": "Barrieres"
+    },
+    {
+      "osmId": 770417739,
+      "name": "Mira"
+    },
+    {
+      "osmId": 770747421,
+      "exclude": true
+    },
+    {
+      "osmId": 776814139,
+      "name": "Forêt 1"
+    },
+    {
+      "osmId": 784766551,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 784766553,
+      "exclude": true
+    },
+    {
+      "osmId": 803838368,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 805795418,
+      "exclude": true
+    },
+    {
+      "osmId": 805795434,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 818116178,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 818116185,
+      "name": "Arolles",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 818116186,
+      "name": "Arolles",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819113268,
+      "name": "Forêt 2"
+    },
+    {
+      "osmId": 819142767,
+      "name": "Combe"
+    },
+    {
+      "osmId": 819144439,
+      "name": "Forêt 1"
+    },
+    {
+      "osmId": 819146854,
+      "name": "Belvédère 1"
+    },
+    {
+      "osmId": 819146855,
+      "name": "Belvédère 1"
+    },
+    {
+      "osmId": 819148800,
+      "name": "Belvédère 1"
+    },
+    {
+      "osmId": 819155500,
+      "name": "Perdrix"
+    },
+    {
+      "osmId": 819163072,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 819164860,
+      "name": "Plan"
+    },
+    {
+      "osmId": 819164861,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819164862,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819361575,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 819361576,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 819371481,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 819371482,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 819532429,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 819532431,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 819532438,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 819532439,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 819532443,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 819539483,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 819539484,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 819541912,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819541913,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819541914,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819541915,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819542775,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 819545402,
+      "name": "Vallée de l'Arc 4"
+    },
+    {
+      "osmId": 819545404,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 819545406,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 819835132,
+      "name": "Rhonaz"
+    },
+    {
+      "osmId": 820205609,
+      "name": "Grands Mélèzes"
+    },
+    {
+      "osmId": 820205615,
+      "name": "Forêt 1"
+    },
+    {
+      "osmId": 820205620,
+      "name": "Écureuils"
+    },
+    {
+      "osmId": 821729128,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 821729129,
+      "name": "Poney"
+    },
+    {
+      "osmId": 822323459,
+      "name": "Edmond Blanchoz"
+    },
+    {
+      "osmId": 850577188,
+      "exclude": true
+    },
+    {
+      "osmId": 850577189,
+      "exclude": true
+    },
+    {
+      "osmId": 908460165,
+      "exclude": true
+    },
+    {
+      "osmId": 908460166,
+      "name": "Maïtaz"
+    },
+    {
+      "osmId": 908460167,
+      "exclude": true
+    },
+    {
+      "osmId": 908460168,
+      "exclude": true
+    },
+    {
+      "osmId": 927135330,
+      "exclude": true
+    },
+    {
+      "osmId": 931397055,
+      "exclude": true
+    },
+    {
+      "osmId": 931397064,
+      "exclude": true
+    },
+    {
+      "osmId": 931397065,
+      "exclude": true
+    },
+    {
+      "osmId": 931397068,
+      "name": "Belvédère 4"
+    },
+    {
+      "osmId": 970166540,
+      "name": "Plan"
+    },
+    {
+      "osmId": 970386249,
+      "name": "Rêches 2"
+    },
+    {
+      "osmId": 970386254,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 970437415,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 970965989,
+      "name": "Traversée 1"
+    },
+    {
+      "osmId": 971110915,
+      "name": "Secret"
+    },
+    {
+      "osmId": 971113608,
+      "name": "Rêches 2"
+    },
+    {
+      "osmId": 971341091,
+      "name": "Funiculaire"
+    },
+    {
+      "osmId": 971772426,
+      "name": "Rhonaz"
+    },
+    {
+      "osmId": 971777837,
+      "name": "Plan des Eaux"
+    },
+    {
+      "osmId": 971777838,
+      "name": "Plan des Eaux"
+    },
+    {
+      "osmId": 971778132,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 971778133,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 971778134,
+      "name": "Vallée de l'Arc 1"
+    },
+    {
+      "osmId": 972045672,
+      "name": "Edelweiss"
+    },
+    {
+      "osmId": 977331945,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1014472473,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1019781471,
+      "exclude": true
+    },
+    {
+      "osmId": 1019781472,
+      "name": "Fornelet"
+    },
+    {
+      "osmId": 1019781474,
+      "exclude": true
+    },
+    {
+      "osmId": 1019781482,
+      "exclude": true
+    },
+    {
+      "osmId": 1019781485,
+      "exclude": true
+    },
+    {
+      "osmId": 1019781486,
+      "exclude": true
+    },
+    {
+      "osmId": 1029115496,
+      "name": "Teppes",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1030803015,
+      "name": "Combe"
+    },
+    {
+      "osmId": 1030803018,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1030803019,
+      "name": "Chalets"
+    },
+    {
+      "osmId": 1031029852,
+      "name": "Combe"
+    },
+    {
+      "osmId": 1046269422,
+      "name": "Écureuils"
+    },
+    {
+      "osmId": 1080049565,
+      "exclude": true
+    },
+    {
+      "osmId": 1080050654,
+      "exclude": true
+    },
+    {
+      "osmId": 1080055023,
+      "name": "Dents du Peigne"
+    },
+    {
+      "osmId": 1080055028,
+      "name": "Vallée de l'Arc 3"
+    },
+    {
+      "osmId": 1080097949,
+      "exclude": true
+    },
+    {
+      "osmId": 1080295475,
+      "name": "Rêches 2"
+    },
+    {
+      "osmId": 1080295480,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1080299162,
+      "name": "Arandelières 2"
+    },
+    {
+      "osmId": 1080299165,
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 1080299166,
+      "name": "Arandelières 2"
+    },
+    {
+      "osmId": 1080299167,
+      "name": "Aiguille Rouge",
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 1080302747,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 1080304355,
+      "name": "Arpette 3"
+    },
+    {
+      "osmId": 1080443416,
+      "name": "Piste des Minis"
+    },
+    {
+      "osmId": 1080447630,
+      "name": "Grands Mélèzes"
+    },
+    {
+      "osmId": 1080447632,
+      "name": "Piste des Minis"
+    },
+    {
+      "osmId": 1081064865,
+      "name": "Belvédère 1"
+    },
+    {
+      "osmId": 1081323847,
+      "name": "Piste à Stef"
+    },
+    {
+      "osmId": 1081323848,
+      "name": "Lac des Combes"
+    },
+    {
+      "osmId": 1081323850,
+      "name": "Réservoir"
+    },
+    {
+      "osmId": 1081364950,
+      "name": "Solliet"
+    },
+    {
+      "osmId": 1081364951,
+      "name": "Solliet"
+    },
+    {
+      "osmId": 1081391322,
+      "exclude": true
+    },
+    {
+      "osmId": 1084222790,
+      "name": "Piste des Animaux"
+    },
+    {
+      "osmId": 1084248517,
+      "name": "Lys"
+    },
+    {
+      "osmId": 1084248521,
+      "name": "Lys"
+    },
+    {
+      "osmId": 1084248522,
+      "exclude": true
+    },
+    {
+      "osmId": 1097038370,
+      "name": "Sapins"
+    },
+    {
+      "osmId": 1097038371,
+      "name": "Dunes"
+    },
+    {
+      "osmId": 1097038373,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1097038374,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1097038375,
+      "name": "Coches"
+    },
+    {
+      "osmId": 1097038377,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1097038378,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1097038380,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1097038383,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1131285531,
+      "name": "Myrtilles",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1131286340,
+      "name": "Dents du Peigne"
+    },
+    {
+      "osmId": 1148133457,
+      "name": "Traversée 3"
+    },
+    {
+      "osmId": 1148135783,
+      "name": "Forêt 1"
+    },
+    {
+      "osmId": 1148135793,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 1148139756,
+      "name": "Piste à Stef"
+    },
+    {
+      "osmId": 1148307729,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1149651049,
+      "name": "Charmettoger"
+    },
+    {
+      "osmId": 1150433856,
+      "name": "Plan-Vert"
+    },
+    {
+      "osmId": 1150433857,
+      "exclude": true
+    },
+    {
+      "osmId": 1150437944,
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1150711143,
+      "name": "Dents du Peigne"
+    },
+    {
+      "osmId": 1150711149,
+      "name": "1ers Virages Vallandry"
+    },
+    {
+      "osmId": 1150711150,
+      "name": "1ers Virages Vallandry"
+    },
+    {
+      "osmId": 1150711151,
+      "name": "1ers Virages Vallandry"
+    },
+    {
+      "osmId": 1150711154,
+      "name": "Bosses"
+    },
+    {
+      "osmId": 1150961556,
+      "exclude": true
+    },
+    {
+      "osmId": 1151213285,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 1151213286,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 1151213287,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 1151213288,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 1151213290,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 1151213291,
+      "name": "Chantel"
+    },
+    {
+      "osmId": 1151213292,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 1151213293,
+      "name": "L'Alpage"
+    },
+    {
+      "osmId": 1152407522,
+      "exclude": true
+    },
+    {
+      "osmId": 1152407523,
+      "name": "Forêt 2"
+    },
+    {
+      "osmId": 1152667580,
+      "name": "Rêches 2"
+    },
+    {
+      "osmId": 1152667581,
+      "name": "Traversée 3"
+    },
+    {
+      "osmId": 1154852961,
+      "exclude": true
+    },
+    {
+      "osmId": 1155416294,
+      "exclude": true
+    },
+    {
+      "osmId": 1155416296,
+      "exclude": true
+    },
+    {
+      "osmId": 1155416297,
+      "exclude": true
+    },
+    {
+      "osmId": 1155900536,
+      "exclude": true
+    },
+    {
+      "osmId": 1157734514,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1157734515,
+      "name": "Chalets"
+    },
+    {
+      "osmId": 1157734516,
+      "name": "Rhonaz"
+    },
+    {
+      "osmId": 1158635340,
+      "exclude": true
+    },
+    {
+      "osmId": 1158635344,
+      "name": "Grand Col"
+    },
+    {
+      "osmId": 1158640166,
+      "name": "Les Coqs",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1158640167,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 1158640170,
+      "name": "Arpette 1"
+    },
+    {
+      "osmId": 1158735206,
+      "name": "Marmottes",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1159153708,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1159844846,
+      "name": "Arolles",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1159844850,
+      "name": "Verdons"
+    },
+    {
+      "osmId": 1187199368,
+      "reverse": true
+    },
+    {
+      "osmId": 1200589653,
+      "name": "Poney"
+    },
+    {
+      "osmId": 1201464682,
+      "exclude": true
+    },
+    {
+      "osmId": 1201464683,
+      "exclude": true
+    },
+    {
+      "osmId": 1211191625,
+      "name": "Pavane"
+    },
+    {
+      "osmId": 1223734603,
+      "exclude": true
+    },
+    {
+      "osmId": 1226559324,
+      "exclude": true
+    },
+    {
+      "osmId": 1226559325,
+      "exclude": true
+    },
+    {
+      "osmId": 1227846185,
+      "name": "La Duy"
+    },
+    {
+      "osmId": 1227846187,
+      "name": "La Duy"
+    },
+    {
+      "osmId": 1227846196,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1227846197,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1227863873,
+      "name": "Pierres Blanches"
+    },
+    {
+      "osmId": 1227863874,
+      "name": "Pierres Blanches"
+    },
+    {
+      "osmId": 1246248554,
+      "name": "Combe"
+    },
+    {
+      "osmId": 1246461324,
+      "name": "Arpette 2"
+    },
+    {
+      "osmId": 1246804714,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1246822944,
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1246919965,
+      "exclude": true
+    },
+    {
+      "osmId": 1246919973,
+      "name": "Secret"
+    },
+    {
+      "osmId": 1246919974,
+      "name": "Belvédère 4"
+    },
+    {
+      "osmId": 1247201434,
+      "name": "Lognan"
+    },
+    {
+      "osmId": 1247311308,
+      "name": "Pelées"
+    },
+    {
+      "osmId": 1251048971,
+      "name": "Vallée de l'Arc 1"
+    },
+    {
+      "osmId": 1252364706,
+      "exclude": true
+    },
+    {
+      "osmId": 1253287509,
+      "exclude": true
+    },
+    {
+      "osmId": 1264973744,
+      "name": "Mont Blanc"
+    },
+    {
+      "osmId": 1267479437,
+      "name": "Clair Blanc"
+    },
+    {
+      "osmId": 1267484595,
+      "name": "Grands Mélèzes"
+    },
+    {
+      "osmId": 1310602047,
+      "exclude": true
+    },
+    {
+      "osmId": 1311507264,
+      "name": "Villaroger"
+    },
+    {
+      "osmId": 1312016993,
+      "name": "Rêches 1"
+    },
+    {
+      "osmId": 1313949182,
+      "name": "Forêt 2"
+    },
+    {
+      "osmId": 1344121887,
+      "name": "Arpette 3"
+    },
+    {
+      "osmId": 1344121889,
+      "name": "Grands Mélèzes"
+    },
+    {
+      "osmId": 1344121890,
+      "name": "Maïtaz"
+    },
+    {
+      "osmId": 1344121891,
+      "name": "Maïtaz"
+    },
+    {
+      "osmId": 1344755004,
+      "name": "Ramy"
+    },
+    {
+      "osmId": 1344768059,
+      "name": "Edelweiss"
+    },
+    {
+      "osmId": 1344773912,
+      "difficulty": "BLACK"
+    },
+    {
+      "osmId": 1346357315,
+      "exclude": true
+    },
+    {
+      "osmId": 1346650028,
+      "name": "Combe"
+    },
+    {
+      "osmId": 1347298560,
+      "name": "Myrtilles",
+      "difficulty": "RED"
+    },
+    {
+      "osmId": 1347377307,
+      "name": "Plan des Eaux"
+    },
+    {
+      "osmId": 1347377309,
+      "name": "Plan des Eaux"
+    },
+    {
+      "osmId": 1352157889,
+      "name": "Mira"
+    },
+    {
+      "osmId": 1352157890,
+      "name": "Mira"
+    },
+    {
+      "osmId": 1352169378,
+      "name": "Marie Chantal"
+    },
+    {
+      "osmId": 1352703242,
+      "name": "Arolles",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1358091882,
+      "exclude": true
+    },
+    {
+      "osmId": 1361150095,
+      "exclude": true
+    },
+    {
+      "osmId": 1410960075,
+      "name": "Granges"
+    },
+    {
+      "osmId": 1421523864,
+      "name": "Clair Blanc"
+    },
+    {
+      "osmId": 1422097986,
+      "name": "Vallée de l'Arc 3"
+    },
+    {
+      "osmId": 1422097987,
+      "name": "Vallée de l'Arc 3"
+    },
+    {
+      "osmId": 1445270082,
+      "exclude": true
+    },
+    {
+      "osmId": 1445270089,
+      "name": "Pentue"
+    },
+    {
+      "osmId": 1460352760,
+      "name": "Traversée 3"
+    },
+    {
+      "osmId": 1460352761,
+      "name": "Traversée 3"
+    },
+    {
+      "osmId": 1464122715,
+      "name": "Cabri"
+    },
+    {
+      "osmId": 1484821621,
+      "exclude": true
+    },
+    {
+      "osmId": 1484821622,
+      "exclude": true
+    },
+    {
+      "osmId": 1484821623,
+      "exclude": true
+    },
+    {
+      "osmId": 1484821625,
+      "exclude": true
+    },
+    {
+      "osmId": 1487756041,
+      "name": "Arpette"
+    },
+    {
+      "osmId": 1487756045,
+      "difficulty": "GREEN"
+    },
+    {
+      "osmId": 1487756048,
+      "name": "Tunnel"
+    },
+    {
+      "osmId": 1487758108,
+      "name": "Pentue"
+    },
+    {
+      "osmId": 1488184087,
+      "name": "Arolles",
+      "difficulty": "BLUE"
+    },
+    {
+      "osmId": 1489192840,
+      "name": "Montalbert Haut"
+    },
+    {
+      "osmId": 1489192841,
+      "name": "Grenouilles"
+    },
+    {
+      "osmId": 1489192842,
+      "name": "Prajourdan"
+    },
+    {
+      "osmId": 1489192843,
+      "name": "Prajourdan"
+    },
+    {
+      "osmId": 1489192844,
+      "name": "Montalbert Haut"
+    },
+    {
+      "osmId": 1489192845,
+      "name": "Montalbert Haut"
+    },
+    {
+      "osmId": 1489192846,
+      "name": "Montalbert Haut"
+    },
+    {
+      "osmId": 1489192847,
+      "name": "Ourson",
+      "difficulty": "GREEN"
+    },
+    {
+      "osmId": 1489192848,
+      "name": "Belle Plagne"
+    },
+    {
+      "osmId": 1489984675,
+      "exclude": true
+    },
+    {
+      "osmId": 1544584162,
+      "exclude": true
+    },
+    {
+      "osmId": 1544584163,
+      "name": "Dou de l'Homme"
+    },
+    {
+      "osmId": 1544584164,
+      "name": "Dou de l'Homme"
+    },
+    {
+      "osmId": 1544591446,
+      "name": "Combe"
+    },
+    {
+      "osmId": 1544591447,
+      "name": "Combe"
+    },
+    {
+      "osmId": 1549150478,
+      "name": "Piste des Minis"
+    },
+    {
+      "osmId": 1550315509,
+      "name": "Sollières"
+    },
+    {
+      "osmId": 1550315510,
+      "name": "Sollières"
+    },
+    {
+      "osmId": 1550318810,
+      "name": "Pralioud"
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Retour Lac Noir",
+      "difficulty": "BLUE",
+      "from": "Lac Noir",
+      "fromEnd": "end",
+      "to": "Bijolin",
+      "toEnd": "start"
+    }
+  ],
+  "liftStops": [
+    {
+      "lift": "Funiculaire",
+      "near": [
+        45.6035,
+        6.7836
+      ]
+    }
+  ],
+  "twoWayLifts": [
+    "Glaciers 1 - Vers Live3000"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "renames": {
+    "TKE1Alpage": "Alpage",
+    "TKF Exercice Ratier 1": "Pré Ratier 1",
+    "TKF Exercice Ratier 2": "Pré Ratier 2",
+    "Clot de l'Étoile": "Étoile",
+    "Clos Gaillard": "Clot Gaillard",
+    "TKF Chanteloube 1": "École"
+  },
+  "namesByColour": {
+    "Cibouït": {
+      "RED": "Cibouït rouge",
+      "BLACK": "Cibouït noire"
+    }
+  },
+  "unnamed": [
+    "Aiguillette, Éduits",
+    "Casse du Boeuf, Marteau",
+    "Sellettes, Clot Gauthier",
+    "Cabane, Lac",
+    "Pelvoux, Condamines"
+  ],
+  "ways": [
+    {
+      "osmId": 194536055,
+      "exclude": true,
+      "note": "slope Bois: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 253994508,
+      "exclude": true,
+      "note": "slope Exercice Ratier 1: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 236981587,
+      "exclude": true,
+      "note": "slope École Chanteloube: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 253975091,
+      "exclude": true,
+      "note": "slope Renard: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 256278425,
+      "exclude": true,
+      "note": "slope Ourson: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 253975090,
+      "exclude": true,
+      "note": "slope Grande Boucle: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 253975088,
+      "exclude": true,
+      "note": "slope Escartons: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 1097719944,
+      "exclude": true,
+      "note": "slope Pitchoune: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 236982365,
+      "exclude": true,
+      "note": "slope École Fréjus: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 254513187,
+      "exclude": true,
+      "note": "slope Luge Villeneuve: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 253994507,
+      "exclude": true,
+      "note": "slope Exercice Ratier 2: beginner area, sledge or freeride, not on the map"
+    },
+    {
+      "osmId": 256278423,
+      "exclude": true,
+      "note": "lift Ourson: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 1033578523,
+      "exclude": true,
+      "note": "lift Haut 1: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 253972514,
+      "exclude": true,
+      "note": "lift Aravet 1: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 236859860,
+      "exclude": true,
+      "note": "lift Chanteloube 2: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 22797813,
+      "exclude": true,
+      "note": "lift École de Fréjus: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 1033578509,
+      "exclude": true,
+      "note": "lift Blanchot: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 253975089,
+      "exclude": true,
+      "note": "lift Pralong: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 1041720109,
+      "exclude": true,
+      "note": "lift Télécorde de Fréjus: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 253972515,
+      "exclude": true,
+      "note": "lift Aravet 2: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 1033578500,
+      "exclude": true,
+      "note": "lift Oursons de Pralong: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 236859858,
+      "exclude": true,
+      "note": "lift Siflotte: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 236982354,
+      "exclude": true,
+      "note": "lift Bas: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 1033578524,
+      "exclude": true,
+      "note": "lift Haut 2: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 236859859,
+      "exclude": true,
+      "note": "lift Neiges: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 256278424,
+      "exclude": true,
+      "note": "lift Patou: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 254513183,
+      "exclude": true,
+      "note": "lift TKF Aïche: village carpet or kids' lift, not on the map"
+    },
+    {
+      "osmId": 660217830,
+      "name": "Route Aravet"
+    },
+    {
+      "osmId": 656735415,
+      "name": "Route Aravet"
+    },
+    {
+      "osmId": 1473363288,
+      "name": "Route Aravet"
+    },
+    {
+      "osmId": 254508052,
+      "name": "Route Aravet"
+    }
+  ]
+}

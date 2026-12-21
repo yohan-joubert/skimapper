@@ -1,0 +1,12 @@
+# Upload only what the web build needs: never the signing key, official maps, Android project or tools.
+/*
+!/src
+!/api
+!/public
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/capacitor.config.ts
+!/vercel.json

@@ -1,0 +1,929 @@
+{
+  "source": "Lumiplan bulletin (bulletinv3.lumiplan.pro, station=chamonix), 2026-12-20, checked against the Compagnie du Mont-Blanc 2026-27 maps",
+  "officialCounts": {
+    "green": 20,
+    "blue": 38,
+    "red": 48,
+    "black": 18,
+    "lifts": 59
+  },
+  "slopes": [
+    {
+      "name": "Combe Vioz",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Meleze Rouge",
+      "colour": "RED",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Blanchots",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Stade Geant",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Retour Plan Praz Verte",
+      "colour": "GREEN",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Verte 2000",
+      "colour": "GREEN",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Col Cornu",
+      "colour": "RED",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Charles Bozon",
+      "colour": "BLACK",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Variante Charles Bozon",
+      "colour": "BLACK",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Charlanon",
+      "colour": "RED",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Bouquetins",
+      "colour": "BLACK",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Les Lycopodes",
+      "colour": "RED",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Sources",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Tétras",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Accès Flégère",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Retour Brévent Bleue",
+      "colour": "BLUE",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Nants",
+      "colour": "BLACK",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Samaran",
+      "colour": "GREEN",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Savoy",
+      "colour": "GREEN",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Chavanne",
+      "colour": "BLUE",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Index",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Trappe",
+      "colour": "GREEN",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Libellules",
+      "colour": "GREEN",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Remuaz Bas - Stade",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "François Bonlieu",
+      "colour": "BLACK",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Pylônes",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Retour Flégère",
+      "colour": "BLUE",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Evettes",
+      "colour": "BLUE",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Lachenal",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Crochues",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Floria",
+      "colour": "BLACK",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Remuaz Haut",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Accès TK Floria",
+      "colour": "RED",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Les Praz",
+      "colour": "BLACK",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Caisets",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Écuries",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Liaison Ecurie",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Le Col",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Stade Balme",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Arve",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Liaison Balme",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Solonges Bas",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Retour Charamillon",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Solonges Haut",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Alpages",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Béchat",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Aiguillette",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Les Posettes",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Les Creches",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Esserts Haut",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Esserts Bas",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Liaison Esserts",
+      "colour": "BLUE",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Variante Esserts",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Belle Place Haut",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Belle Place Bas",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Marmottes",
+      "colour": "BLACK",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Forêt Verte",
+      "colour": "RED",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "École",
+      "colour": "GREEN",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mont Blanc",
+      "colour": "GREEN",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Prarion",
+      "colour": "GREEN",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Abbaye",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Chamois",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Jorland retour Téléphérique",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "La Cha",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Les Aillouds Intermédiaire La Carbotte",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Les Aillouds Retour Télécabine",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Les Aillouds Supérieur Col de Voza",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mélèzes",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Piste à Léon",
+      "colour": "BLUE",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Bellevue",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Col de Voza",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Fontaine",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Friaz",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Grand Bois",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Maisonneuve",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mur des Épines Inférieur",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mur des Épines Intermédiaire",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mur des Épines Supérieur",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Plan du Cret Inferieur",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Plan du Cret Supérieur",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Plancerts",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Praz Dru",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Stade Chamois",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Stade FIS",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Stade Grand Bois",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Table d'orientation",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Variante Hôtel",
+      "colour": "RED",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Kandahar Inferieur Shuss Battendier",
+      "colour": "BLACK",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Kandahar Intermédiaire",
+      "colour": "BLACK",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Kandahar Supérieur La Cassure",
+      "colour": "BLACK",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Shuss des Dames",
+      "colour": "BLACK",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Pylônes Bas",
+      "colour": "BLACK",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Blanchots",
+      "colour": "BLACK",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Variante Hôtel",
+      "colour": "BLACK",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Chamois",
+      "colour": "BLACK",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Remuaz",
+      "colour": "BLACK",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Bochard Haut",
+      "colour": "RED",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Bochard Bas",
+      "colour": "RED",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Combes",
+      "colour": "RED",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "La Pierre à Ric",
+      "colour": "RED",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Arolles",
+      "colour": "BLUE",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Coqs",
+      "colour": "BLUE",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Tabe",
+      "colour": "BLUE",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Pradian",
+      "colour": "BLUE",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Marmottons",
+      "colour": "BLUE",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Croix de Lognan",
+      "colour": "GREEN",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Le Pré",
+      "colour": "GREEN",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Écuries (Grands Montets)",
+      "colour": "GREEN",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Grands Champs",
+      "colour": "GREEN",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Les Crys",
+      "colour": "GREEN",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Mini Vormaine",
+      "colour": "GREEN",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "La Moraine",
+      "colour": "BLUE",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Blaitiere",
+      "colour": "GREEN",
+      "sector": "Planards"
+    },
+    {
+      "name": "Grépon",
+      "colour": "GREEN",
+      "sector": "Planards"
+    },
+    {
+      "name": "Planards",
+      "colour": "BLUE",
+      "sector": "Planards"
+    },
+    {
+      "name": "Stade de slalom",
+      "colour": "RED",
+      "sector": "Planards"
+    },
+    {
+      "name": "Fil Neige Poya Verte",
+      "colour": "GREEN",
+      "sector": "Poya"
+    },
+    {
+      "name": "Poya 1 Bleue",
+      "colour": "BLUE",
+      "sector": "Poya"
+    },
+    {
+      "name": "Poya 1 Rouge",
+      "colour": "RED",
+      "sector": "Poya"
+    },
+    {
+      "name": "Poya 2 Rouge",
+      "colour": "RED",
+      "sector": "Poya"
+    },
+    {
+      "name": "Poya 2 Noire",
+      "colour": "BLACK",
+      "sector": "Poya"
+    },
+    {
+      "name": "Baby aux Chosalets",
+      "colour": "GREEN",
+      "sector": "Les Chosalets"
+    },
+    {
+      "name": "Forêt aux Chosalets",
+      "colour": "GREEN",
+      "sector": "Les Chosalets"
+    },
+    {
+      "name": "Chosalets",
+      "colour": "BLUE",
+      "sector": "Les Chosalets"
+    }
+  ],
+  "lifts": [
+    {
+      "name": "Planpraz",
+      "type": "GONDOLA",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Altitude 2000",
+      "type": "DRAG_LIFT",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Brévent",
+      "type": "CABLE_CAR",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Charlanon",
+      "type": "CHAIR_LIFT",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Parsa",
+      "type": "CHAIR_LIFT",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Sources",
+      "type": "CHAIR_LIFT",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Col Cornu",
+      "type": "CHAIR_LIFT",
+      "sector": "Brevent"
+    },
+    {
+      "name": "2000",
+      "type": "FUNICULAR",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Savoy",
+      "type": "MAGIC_CARPET",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Samaran",
+      "type": "DRAG_LIFT",
+      "sector": "Brevent"
+    },
+    {
+      "name": "Flégère",
+      "type": "GONDOLA",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Index",
+      "type": "CHAIR_LIFT",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Floria",
+      "type": "DRAG_LIFT",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Évettes",
+      "type": "CHAIR_LIFT",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Chavanne",
+      "type": "CHAIR_LIFT",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Trappe",
+      "type": "CHAIR_LIFT",
+      "sector": "Flegere"
+    },
+    {
+      "name": "Charamillon",
+      "type": "GONDOLA",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Vallorcine",
+      "type": "GONDOLA",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Autannes",
+      "type": "CHAIR_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Tête de Balme",
+      "type": "CHAIR_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Aiguillette",
+      "type": "DRAG_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Arve",
+      "type": "DRAG_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Col",
+      "type": "DRAG_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Plan des Reines",
+      "type": "DRAG_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Posettes",
+      "type": "DRAG_LIFT",
+      "sector": "Domaine de Balme"
+    },
+    {
+      "name": "Bellevue",
+      "type": "CABLE_CAR",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Prarion",
+      "type": "GONDOLA",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mélèzes",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Crozat",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "École",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Kandahar",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Maisonneuve",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Schuss des Dames",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Voza-Prarion",
+      "type": "CHAIR_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Grands Bois",
+      "type": "DRAG_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Mont Blanc",
+      "type": "DRAG_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Plancerts",
+      "type": "DRAG_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Tlc Col de Voza",
+      "type": "DRAG_LIFT",
+      "sector": "Les Houches"
+    },
+    {
+      "name": "Plan Joran",
+      "type": "GONDOLA",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Lognan",
+      "type": "GONDOLA",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Bochard",
+      "type": "GONDOLA",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "La Herse",
+      "type": "CHAIR_LIFT",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Retour Pendant",
+      "type": "CHAIR_LIFT",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Tabé",
+      "type": "CHAIR_LIFT",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Petit Marmottons",
+      "type": "DRAG_LIFT",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Marmottons",
+      "type": "DRAG_LIFT",
+      "sector": "Grands Montets"
+    },
+    {
+      "name": "Mini Vormaine",
+      "type": "DRAG_LIFT",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Vormaine 1",
+      "type": "DRAG_LIFT",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Vormaine 2",
+      "type": "DRAG_LIFT",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Vormaine 3",
+      "type": "DRAG_LIFT",
+      "sector": "La Vormaine"
+    },
+    {
+      "name": "Planards",
+      "type": "CHAIR_LIFT",
+      "sector": "Planards"
+    },
+    {
+      "name": "Baby",
+      "type": "DRAG_LIFT",
+      "sector": "Planards"
+    },
+    {
+      "name": "Grépon",
+      "type": "DRAG_LIFT",
+      "sector": "Planards"
+    },
+    {
+      "name": "Poya 1",
+      "type": "DRAG_LIFT",
+      "sector": "Poya"
+    },
+    {
+      "name": "Poya 2",
+      "type": "DRAG_LIFT",
+      "sector": "Poya"
+    },
+    {
+      "name": "Poya",
+      "type": "DRAG_LIFT",
+      "sector": "Poya"
+    },
+    {
+      "name": "Tlc Poya",
+      "type": "DRAG_LIFT",
+      "sector": "Poya"
+    },
+    {
+      "name": "Grand Chosalet",
+      "type": "DRAG_LIFT",
+      "sector": "Les Chosalets"
+    },
+    {
+      "name": "Petit Chosalet",
+      "type": "DRAG_LIFT",
+      "sector": "Les Chosalets"
+    }
+  ]
+}

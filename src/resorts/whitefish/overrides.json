@@ -1,0 +1,134 @@
+{
+  "difficultyConvention": "north_america",
+  "renames": {
+    "Heratage T-Bar (Intermittent)": "Heritage T-Bar",
+    "Chair 10 Bad Rock (Intermittent)": "Chair 10 Bad Rock",
+    "Bigfoot T-Bar (T-bar 2)": "Bigfoot T-Bar",
+    "Elk Highlands Chair (Private Homeowner Lift)": "Home Access Lift",
+    "Chipmonk": "Chipmunk",
+    "Swift Creek Express": "Swift Creek",
+    "Heaven's": "Heaven",
+    "Slalom": "Nice Day",
+    "Upper Mully's": "Mully's",
+    "Lower Mully's": "Mully's",
+    "The Big Ravine": "Big Ravine",
+    "Bald Rock": "Bad Rock",
+    "Headwall": "Head Wall",
+    "Movieland": "Movie Land",
+    "NBC": "N.B.C.",
+    "Slingshot": "Sling Shot",
+    "Caribou Cut-Across": "Caribou"
+  },
+  "namesByColour": {
+    "Russ's Street": {
+      "BLUE": "Upper Russ's Street",
+      "GREEN": "Russ's Street"
+    },
+    "Inspiration": {
+      "BLUE": "Inspiration",
+      "GREEN": "Lower Inspiration"
+    }
+  },
+  "unnamed": [
+    "Glory Hole, Lacy Lane",
+    "Unnamed",
+    "Unnamed Cat Track",
+    "Tunnel Run",
+    "Over Easy"
+  ],
+  "difficultyByName": {
+    "Upper Langley": "BLACK",
+    "The Depot": "BLUE",
+    "Over the Hill Gang": "BLUE",
+    "Short but Sweet": "BLACK",
+    "Outside Road": "BLACK",
+    "North Fork": "BLACK",
+    "Gray's Golf Course": "BLACK",
+    "Wing and a Prayer": "DOUBLE_BLACK"
+  },
+  "ways": [
+    {
+      "osmId": 51721109,
+      "name": "",
+      "note": "green link below Expressway through the base-area slow zone; the map names Expressway only above Inspiration"
+    },
+    {
+      "osmId": 473176697,
+      "name": "One Grand Parade",
+      "note": "OSM calls it Lodi Ridge; on the map One Grand Parade runs from the top of Chair 11 down to the Easiest Route"
+    },
+    {
+      "osmId": 460833345,
+      "name": "Hope Slope",
+      "note": "OSM calls it Alpinglow Alley; the map's Hope Slope runs beside Chair 3 from its top to the Village"
+    },
+    {
+      "osmId": 929022115,
+      "name": "Mully's Moguls",
+      "note": "unnamed in OSM; the map's Mully's Moguls leaves Home Again at the end of Interstate and rejoins Mully's"
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Upper Russ's Street",
+      "difficulty": "BLUE",
+      "from": "Chair 1 Big Mountain Express",
+      "fromEnd": "end",
+      "to": "Upper Russ's Street",
+      "toEnd": "start",
+      "via": [
+        [
+          48.50268,
+          -114.34081
+        ],
+        [
+          48.50257,
+          -114.33976
+        ]
+      ],
+      "note": "the map starts Russ's Street at the Summit House; OSM draws that first 150 m as the top of Moe Mentum"
+    },
+    {
+      "name": "Interstate",
+      "difficulty": "GREEN",
+      "from": "Chair 2 Swift Creek Express",
+      "fromEnd": "end",
+      "to": "Home Again",
+      "toEnd": "start",
+      "via": [
+        [
+          48.49332,
+          -114.35886
+        ],
+        [
+          48.4924,
+          -114.358
+        ]
+      ],
+      "note": "the map's green S-curve from the top of Chair 2 (end of Interstate) down to Home Again; OSM stops Interstate at Mully's"
+    },
+    {
+      "name": "Hell Fire",
+      "difficulty": "BLUE",
+      "from": "Chair 1 Big Mountain Express",
+      "fromEnd": "end",
+      "to": "Hell Fire",
+      "toEnd": "start",
+      "via": [
+        [
+          48.5032,
+          -114.34153
+        ],
+        [
+          48.5036,
+          -114.3417
+        ],
+        [
+          48.5045,
+          -114.34261
+        ]
+      ],
+      "note": "Hell Fire leaves the Summit House on the map; OSM draws its top along the first 200 m of Gray Wolf"
+    }
+  ]
+}

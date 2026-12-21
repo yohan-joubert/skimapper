@@ -1,0 +1,426 @@
+{
+  "difficultyConvention": "north_america",
+  "renames": {
+    "Banff Avenue": "Banff Ave.",
+    "Ski-Out": "Banff Ave.",
+    "Power Line": "Powerline",
+    "Boundry Bowl": "Boundary Bowl",
+    "Bushwackers": "Bushwhackers",
+    "Christmas Trees": "Christmas Tree",
+    "Glade Runner": "Gladerunner",
+    "North Pocket": "N. Pocket",
+    "South Pocket": "S. Pocket",
+    "Teepee Main Chutes": "TP Main Chutes",
+    "Wildslide": "Wildside",
+    "Paris": "Paris Basin",
+    "Sunshine Village Gondola I": "Village Gondola",
+    "Sunshine Village Gondola II": "Village Gondola",
+    "Super Angel Express": "Super Angel Luxury Express",
+    "Tee Pee Town Luxury Express Quad": "Teepee Town Luxury Express Quad",
+    "Wawa Quad Chair": "Wawa Quad"
+  },
+  "namesByColour": {
+    "Ecstasy": {
+      "BLACK": "Ecstasy",
+      "BLUE": "Bronze Ecstasy"
+    }
+  },
+  "difficultyByName": {
+    "Upper Canyon": "BLUE",
+    "Wolverine": "BLUE"
+  },
+  "ways": [
+    {
+      "osmId": 842327945,
+      "exclude": true,
+      "note": "Bre X: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327943,
+      "exclude": true,
+      "note": "Buffalo Jump: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327923,
+      "exclude": true,
+      "note": "Cream: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327946,
+      "exclude": true,
+      "note": "Delirium: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327929,
+      "exclude": true,
+      "note": "Diamond Back: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 155155535,
+      "exclude": true,
+      "note": "Engler's: freeride line in the Wild West freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842310496,
+      "exclude": true,
+      "note": "Exit: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327949,
+      "exclude": true,
+      "note": "Fat Boy: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327950,
+      "exclude": true,
+      "note": "Fat Boy Traverse: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327938,
+      "exclude": true,
+      "note": "G1: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327937,
+      "exclude": true,
+      "note": "G2: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327936,
+      "exclude": true,
+      "note": "G3: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327935,
+      "exclude": true,
+      "note": "G4: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327930,
+      "exclude": true,
+      "note": "G4 Enterance: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327934,
+      "exclude": true,
+      "note": "G5: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327933,
+      "exclude": true,
+      "note": "G6: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327931,
+      "exclude": true,
+      "note": "Galaxy Chutes Traverse: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327926,
+      "exclude": true,
+      "note": "Hayes Hill: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327925,
+      "exclude": true,
+      "note": "Hayes Hill: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327928,
+      "exclude": true,
+      "note": "Java Hill: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 155155537,
+      "exclude": true,
+      "note": "Kain Cliffs: freeride line in the Wild West freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 155155534,
+      "exclude": true,
+      "note": "Kain Cliffs: freeride line in the Wild West freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 155155533,
+      "exclude": true,
+      "note": "Luxton's: freeride line in the Wild West freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327948,
+      "exclude": true,
+      "note": "Milky Way: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327924,
+      "exclude": true,
+      "note": "Morain Gully: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 155155538,
+      "exclude": true,
+      "note": "Peyto's: freeride line in the Wild West freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327940,
+      "exclude": true,
+      "note": "Practice Cliffs: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327944,
+      "exclude": true,
+      "note": "Star $$: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327947,
+      "exclude": true,
+      "note": "Steel Pipe: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327942,
+      "exclude": true,
+      "note": "Sugar Bowl: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327939,
+      "exclude": true,
+      "note": "Sugar Cubes: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327941,
+      "exclude": true,
+      "note": "Sweet & Low: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 155155536,
+      "exclude": true,
+      "note": "Wheeler's: freeride line in the Wild West freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 842327932,
+      "exclude": true,
+      "note": "Z Gully: freeride line in the Delirium Dive freeride zone (avalanche gear required), not a trail on the map"
+    },
+    {
+      "osmId": 739168526,
+      "exclude": true,
+      "note": "Saddledome: above Eagle Creek in Eagle Basin, not on the map"
+    },
+    {
+      "osmId": 258174501,
+      "name": "Mitey Mite Conveyor",
+      "note": "carpet next to the Strawberry Express base (village map no. 4)"
+    },
+    {
+      "osmId": 258178409,
+      "name": "Tiny Tigers Conveyor",
+      "note": "carpet next to the Wawa Quad base (village map no. 6)"
+    },
+    {
+      "osmId": 842321215,
+      "name": "",
+      "note": "Paris Traverse: unnamed access from the Wawa top to the Paris runs"
+    },
+    {
+      "osmId": 842294335,
+      "name": "",
+      "note": "below the blue Standish (119): an unnumbered black line beside the Standish Express, not part of Standish"
+    },
+    {
+      "osmId": 842294123,
+      "name": "",
+      "note": "same: unnumbered black line below Standish"
+    },
+    {
+      "osmId": 1589954835,
+      "name": "",
+      "note": "short blue link from Middle Canyon (black) into Lower Canyon"
+    },
+    {
+      "osmId": 842310497,
+      "difficulty": "BLUE",
+      "note": "the blue 'To Goat's Eye' link from the bottom of The Shoulder towards the Jackrabbit top (green in OSM)"
+    },
+    {
+      "osmId": 23302080,
+      "reverse": true,
+      "note": "Corral Cut-off is drawn uphill: it runs from Meadow Park down to Banff Ave. / Powerline"
+    }
+  ],
+  "liftStops": [
+    {
+      "lift": "Village Gondola",
+      "near": [
+        51.09593,
+        -115.77248
+      ]
+    }
+  ],
+  "addedSlopes": [
+    {
+      "name": "Banff Ave.",
+      "difficulty": "GREEN",
+      "from": "Strawberry Express Quad",
+      "fromEnd": "start",
+      "to": "Jackrabbit Quad",
+      "toEnd": "start",
+      "via": [
+        [
+          51.07861,
+          -115.78214
+        ],
+        [
+          51.079,
+          -115.7817
+        ],
+        [
+          51.0797,
+          -115.7822
+        ],
+        [
+          51.0803,
+          -115.7814
+        ],
+        [
+          51.081,
+          -115.7812
+        ],
+        [
+          51.08195,
+          -115.781
+        ],
+        [
+          51.0823,
+          -115.77973
+        ],
+        [
+          51.0835,
+          -115.779
+        ],
+        [
+          51.0841,
+          -115.7772
+        ]
+      ],
+      "note": "Banff Ave. (green 1) from the Village plaza (Strawberry and Super Angel bases, gondola top, Wawa base) to the Jackrabbit Quad base, missing in OSM; Powerline branches off it"
+    },
+    {
+      "name": "Showboat",
+      "difficulty": "BLACK",
+      "from": "Prune Pickers Pass",
+      "fromEnd": "end",
+      "to": "Standish Express Quad",
+      "toEnd": "start",
+      "via": [
+        [
+          51.0772,
+          -115.7831
+        ]
+      ],
+      "note": "Showboat (45, black) from Prune Pickers Pass down the right of the Standish Express to the Village, missing in OSM"
+    },
+    {
+      "name": "South Side Chutes Access",
+      "difficulty": "BLACK",
+      "from": "Goat's Eye Express Quad",
+      "fromEnd": "end",
+      "to": "Stampede",
+      "toEnd": "start",
+      "via": [
+        [
+          51.0954,
+          -115.75133
+        ],
+        [
+          51.09515,
+          -115.75085
+        ],
+        [
+          51.09471,
+          -115.75044
+        ],
+        [
+          51.09437,
+          -115.74995
+        ],
+        [
+          51.09404,
+          -115.74935
+        ],
+        [
+          51.0936,
+          -115.74818
+        ],
+        [
+          51.09238,
+          -115.74845
+        ],
+        [
+          51.09257,
+          -115.74767
+        ]
+      ],
+      "note": "the map's South Side Chutes Access (red dotted) from the Goat's Eye Express top to the tops of the South Side chutes (Cleavage to Stampede)"
+    },
+    {
+      "name": "Tower 30",
+      "difficulty": "BLACK",
+      "from": "Wolverine",
+      "fromEnd": "end",
+      "to": "Tower 30",
+      "toEnd": "start",
+      "note": "Tower 30 (112) leaves Wolverine and Upper Canyon by the gondola line; OSM starts it 70 m away"
+    }
+  ],
+  "cutLinks": [
+    {
+      "a": "Powerline",
+      "b": "Village Gondola",
+      "near": [
+        51.0953,
+        -115.7731
+      ],
+      "radiusM": 150,
+      "note": "Powerline ends at the Wolverine Express base, below the gondola's Goat's Eye station and the start of the ski-out: the map sends green skiers to the parking lot by Banff Ave. and the Jackrabbit Quad"
+    },
+    {
+      "a": "Juniper",
+      "b": "Village Gondola",
+      "near": [
+        51.0953,
+        -115.7731
+      ],
+      "radiusM": 150,
+      "note": "Juniper ends at the Wolverine Express base, below the gondola's Goat's Eye station"
+    },
+    {
+      "a": "Powerline",
+      "b": "Banff Ave.",
+      "near": [
+        51.095,
+        -115.7732
+      ],
+      "radiusM": 250,
+      "note": "same: no walk up from the Wolverine base to the ski-out"
+    },
+    {
+      "a": "Powerline",
+      "b": "Goat's Eye Express Quad",
+      "near": [
+        51.0951,
+        -115.7728
+      ],
+      "radiusM": 150,
+      "note": "no walk up from the Wolverine base to the Goat's Eye Express"
+    },
+    {
+      "a": "Juniper",
+      "b": "Goat's Eye Express Quad",
+      "near": [
+        51.0951,
+        -115.7728
+      ],
+      "radiusM": 150,
+      "note": "same"
+    }
+  ]
+}
