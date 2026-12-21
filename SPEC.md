@@ -427,6 +427,18 @@ some return HTML, so the function relays them as JSON. Responses are cached with
   The Aiguille du Midi, Mer de Glace and the Brévent 2000 funicular are in the feed, not in the app.
 - **Serre Chevalier:** none. Its Digisnow widget pushes openings over MQTT on a websocket, which the
   relay doesn't speak.
+- **The four North American resorts** (parsers in `src/core/status/northAmerica.ts`, plain GETs; lift
+  types are read from the names: Tram, Gondola, Chair/Quad/Express, T-Bar, Carpet/Conveyor):
+  - **Whitefish:** the snow report page `skiwhitefish.com/snowreport/`, its JSON-LD ItemList `#lifts`
+    (Status Open / Closed, Operating Hours); "Terrain Parks" is skipped. Chair 10, the Heritage T-Bar
+    and the Home Access Lift aren't listed.
+  - **Jackson Hole:** the website's backend `jacksonhole-prod.zaneray.com/api/all.json`, `lifts`:
+    OPEN → Open, FORECAST (before opening time) → Opening, anything else → Closed.
+  - **Banff Sunshine:** the Lifts & Trails Report page (HTML), `node--type-lift` blocks: Open → Open,
+    Standby → Opening, Closed → Closed.
+  - **Lake Louise:** the resort's status app `ski-louise-status-page.vercel.app/api/ski-data` (XML),
+    `<lift status="Open|Closed">` per `<area>`. Its `realtime` attribute reads Closed out of hours and
+    isn't used.
 
 **Matching feed lifts to app lifts.** By `key()` and the feed's lift type. Exceptions go in
 `src/resorts/<id>/lift-status.json`:
@@ -557,6 +569,7 @@ Pitfalls the audits found:
 | `test/core.test.ts` | Names, difficulty and lift mapping, graph building and snapping, level filter, closed lifts, modes, step merging, place search |
 | `test/skidata.test.ts` | Ski data decoding, shared junction nodes, the ski area index and its search |
 | `test/location.test.ts` | My location on Tignes: nearest routable points and landmark, routes from and to it, too far, accuracy |
+| `test/liftStatusNorthAmerica.test.ts` | The four North American parsers on saved answers, and for each resort: every feed lift matched, every lift with a status except `notInFeed` |
 | `test/scale.test.ts` | Scale from location, OSM difficulties on each scale, saved level read on the scale, old saved North American areas migrated; Jackson Hole: Corbet's Couloir is double black and never used at black level; Tignes: double black reads as black |
 | `test/gradient.test.ts` | Heights in files v2 (v1 still loads), smoothed gradients, glide and steep limits, skis over a short flat vs a snowboard on a longer way; on Tignes: heights present, known flats found, a snowboard never makes a route impossible |
 | `test/resortSearch.test.ts` | Resort search suggestions on the real index: verified resorts first, areas inside them, word-start ranking, offline |
@@ -565,7 +578,7 @@ Pitfalls the audits found:
 | `test/mapAudit.test.ts` | The audit tool: skipped unless `AUDIT_RESORT` is set |
 
 Helpers: `test/helpers.ts` (`loadResort` builds a verified resort from its `skidata.json`, `place`).
-Current result (before the four North American resorts' own tests are listed here): 124 passed, 1 skipped.
+Current result: 136 passed, 1 skipped.
 
 **Browser smoke test.** Run `node tools/smoke_test.mjs "<tile name>" [--url URL] [--lift-status]`.
 It opens the site in headless Chrome like a first-time visitor, taps the tile, waits for the plan

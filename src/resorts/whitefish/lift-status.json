@@ -1,0 +1,14 @@
+{
+  "source": "Whitefish snow report page: GET https://skiwhitefish.com/snowreport/ (JSON-LD ItemList #lifts, Status Open / Closed)",
+  "aliases": {
+    "bigfoot t bar 2": [
+      "bigfoot t bar"
+    ]
+  },
+  "notInApp": [],
+  "notInFeed": [
+    "chair 10 bad rock",
+    "heritage t bar",
+    "home access lift"
+  ]
+}

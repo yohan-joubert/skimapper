@@ -1,13 +1,14 @@
 ---
 name: add-resort
-description: Add a new verified ski resort to SkiMapper end to end. Download the resort's official piste map and use it to define the ski area (its villages, sectors and bounds), its official slope and lift list, and the corrections that make the OpenSkiData (OpenStreetMap) route graph follow the map (names, colours, directions, junctions). Then add its tile, live lift status if published, tests, and deploy. Use when the user asks to add, verify, audit or correct a resort (e.g. "add Les Arcs", "add Serre Chevalier", "check the routes against the map").
+description: Add a new verified ski resort to SkiMapper end to end. Download the resort's official piste map and use it to define the ski area (its villages, sectors and bounds), its official slope and lift list, and the corrections that make the OpenSkiData (OpenStreetMap) route graph follow the map (names, colours, directions, junctions). Then wire up its live lift status (always part of adding a resort, including the parser for a new feed format), add its tile and tests, and deploy. Use when the user asks to add, verify, audit or correct a resort (e.g. "add Les Arcs", "add Serre Chevalier", "check the routes against the map").
 ---
 
 # Add a verified resort
 
 Goal: the resort appears as a tile in the resort picker, its routes follow the official piste map,
-it shows live lift openings when the resort publishes them, and it is live on
-https://skimapper.vercel.app.
+it shows live lift openings from the day it goes live, and it is live on https://skimapper.vercel.app.
+Live lift status is part of the job, not a follow-up: a resort is not finished while it publishes lift
+openings that the app doesn't read.
 
 ## The rule: the official piste map is the source of truth
 
@@ -252,44 +253,70 @@ landmarks: lift bottoms, villages, summits).
 Fix what's wrong (step 5), rerun, and repeat until every junction matches the map. When the user reports
 a wrong route, start from the map, then audit the whole sector around it.
 
-## 7. Live lift openings (if the resort publishes them)
+## 7. Live lift openings (always: find the feed and wire it up)
 
-Find the resort's real-time openings page ("ouvertures temps réel", "remontées ouvertes", "lift
-status") and record what it loads:
+Every resort gets live lift status in the same change that adds it. Do this step fully even when
+another agent or step covers the map work; don't leave a feed "saved for later".
+
+**Find the feed.** Start from the resort's lift/trail status page ("lift status", "lifts & trails",
+"snow report", "ouvertures temps réel", "remontées ouvertes") and record what it loads:
 
 ```sh
 node tools/record_requests.mjs "<openings page URL>"
 ```
 
-- **Lumiplan widget on WordPress** (POST `admin-ajax.php`, `action=get_lumiplan_data_pistes`, like
-  Tignes): add `'<id>': lumiplanWordpress('<site>/wp-admin/admin-ajax.php')` to `SOURCES` in
-  `api/lift-status.ts`.
-- **Lumiplay map** (`public.lumiplay.link/interactive-map/v1/map/<map id>/…`, like Paradiski): add
-  `'<id>': lumiplay('<map id>')`. The `?lang=fr` parameter is required, and sector item ids are strings.
-- **Another provider:** write a parser next to `src/core/status/lumiplan.ts` that returns
-  `LiftStatusEntry[]`, with no imports so it runs in the Vercel function, and import it with a `.js`
-  extension.
-- **Nothing usable:** skip this step and tell the user. The resort works without live status.
+Prefer, in order: a JSON or XML feed the page calls; data embedded in the page (JSON-LD, a JSON script);
+the server-rendered HTML itself. Pick a plain GET when one exists.
 
-With a feed:
-- save one answer under `test/fixtures/`;
-- write `src/resorts/<id>/lift-status.json` (`source`, `aliases`, `notInApp`, `notInFeed`);
-- test that every feed lift matches except `notInApp`, and that every official lift has a status except
-  `notInFeed`.
+**Connect it** in `api/lift-status.ts` (`SOURCES`), reusing a parser when the provider is known:
+
+| Provider | Example | Source |
+|---|---|---|
+| Lumiplan widget on WordPress (POST `admin-ajax.php`, `action=get_lumiplan_data_pistes`) | Tignes | `lumiplanWordpress('<site>/wp-admin/admin-ajax.php')` |
+| Lumiplan bulletin (`bulletinv3.lumiplan.pro/bulletin.php?station=…`) | Chamonix | `lumiplanBulletin('<station>')` |
+| Lumiplay map (`public.lumiplay.link/interactive-map/v1/map/<map id>/…`; `?lang=fr` required) | Paradiski, La Clusaz | `lumiplay('<map id>')` |
+| Zaneray website backend (`<resort>-prod.zaneray.com/api/all.json`) | Jackson Hole | `page(url, (t) => parseZaneray(JSON.parse(t)))` |
+| JSON-LD ItemList `#lifts` in a page | Whitefish | `page(url, parseSkiWhitefishHtml)` |
+| Drupal `node--type-lift` blocks in a page | Banff Sunshine | `page(url, parseSkiBanffHtml)` |
+| XML `<lift name status>` | Lake Louise | `page(url, parseSkiLouiseXml)` |
+
+**A new format: write the parser.** Add a function to `src/core/status/` (one file per provider family,
+like `northAmerica.ts`) that returns `{ updatedAt, lifts: LiftStatusEntry[] }`:
+- no runtime imports (only `import type … from './lumiplan.js'`): the Vercel function runs the file as
+  plain ESM, and imports it with a `.js` extension;
+- states: running → `OPEN`; scheduled later today, standby, "forecast" → `EXPECTED`; anything else →
+  `CLOSED`. Use the day's opening, not a "running right now" flag that reads closed out of hours;
+- `type`: a word `feedLiftType()` reads (Télésiège, Télécabine, Téléphérique, Téléski, Tapis,
+  Funiculaire), from the feed's type or the lift's name; skip entries that aren't lifts (terrain parks);
+- `hours` and `sector` when the feed has them; HTML entities decoded, whitespace collapsed.
+If the feed needs something the relay can't do (a login, a websocket, MQTT), stop there and tell the
+user; that is the only case where the resort ships without live status.
+
+**Then, for every feed:**
+- save one answer as `test/fixtures/<provider>-<id>-<date>.<ext>`;
+- write `src/resorts/<id>/lift-status.json`: `source` (URL, method, format, states), `aliases` (feed
+  name → app lift keys, where `key()` alone doesn't match: looked up folded in full, then as a key),
+  `notInApp` (feed lifts the app doesn't have), `notInFeed` (app lifts the feed doesn't list);
+- set `liftStatus` on the resort's `KnownResort` (step 8);
+- add the resort to a lift-status test (like `test/liftStatusNorthAmerica.test.ts`): the parser reads
+  the fixture (lift count, one lift's state and hours), every feed lift is matched except `notInApp`,
+  and every app lift has a status except `notInFeed`;
+- call the relay against the real feed once, e.g. a throwaway vitest file that imports `GET` from
+  `api/lift-status.ts` and requests `?resort=<id>`: it must answer 200 with every lift.
 
 These feeds are not public APIs: tell the user to ask the resort for permission before relying on one.
-Lift status stays web-only.
+Lift status stays web-only (`LIFT_STATUS_ENABLED`).
 
 ## 8. Register the resort and its tile
 
-In `src/core/graph/knownResorts.ts`, import `src/resorts/<id>/overrides.json` (and `lift-status.json` if
-there is one) and complete the `KnownResort`:
+In `src/core/graph/knownResorts.ts`, import `src/resorts/<id>/overrides.json` and `lift-status.json`, and
+complete the `KnownResort`:
 - `overrides` (cast `as unknown as ResortOverrides`);
 - `aliases`;
 - `villages` (2–4, from step 2);
 - official counts (from `official.json`);
 - `tileSky` (a gradient unlike the other tiles);
-- `liftStatus`, if there is a feed.
+- `liftStatus` (step 7).
 
 Add it to `KNOWN_RESORTS`. The picker tile is built from this entry.
 
@@ -319,15 +346,20 @@ Report to the user:
 - what the audit changed (removed, renamed, recoloured, connected);
 - what is missing and why;
 - anything uncertain on the map;
-- whether live lift status works (and that it needs the resort's permission).
+- live lift status: the source, how many lifts it reports open right now, `notInApp` / `notInFeed`,
+  and that it needs the resort's permission.
 
 Update the README and SPEC.md §10 (resort table and fixes) and §15 (what's missing). **Ask before
 deploying to production.** Then:
 
+Pushing to `main` on GitHub deploys to production (the repository is connected to Vercel), so commit
+and push only once the user agrees:
+
 ```sh
-npx vercel deploy --prod --yes
+git push origin main          # deploys; or: npx vercel deploy --prod --yes --archive=tgz
 curl -s "https://skimapper.vercel.app/resorts/<id>/skidata.json" -o /dev/null -w "%{http_code}\n"   # 200
-node tools/smoke_test.mjs "<name on the tile>" [--lift-status]
+curl -s "https://skimapper.vercel.app/api/lift-status?resort=<id>" | head -c 300                     # lifts
+node tools/smoke_test.mjs "<name on the tile>" --lift-status
 ```
 
 Show the user the smoke test's screenshot. Android: the `android/` project must be regenerated

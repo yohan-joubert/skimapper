@@ -1,0 +1,6 @@
+{
+  "source": "Jackson Hole website backend (Zaneray): GET https://jacksonhole-prod.zaneray.com/api/all.json, `lifts` (openingStatus OPEN / CLOSED / FORECAST)",
+  "aliases": {},
+  "notInApp": [],
+  "notInFeed": []
+}

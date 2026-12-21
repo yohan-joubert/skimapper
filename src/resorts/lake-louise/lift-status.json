@@ -1,10 +1,18 @@
 {
-  "source": "Lake Louise lift & run status app https://ski-louise-status-page.vercel.app/status (linked from skilouise.com lift-trails-grooming page): GET /api/ski-data, XML <report>, <lift name status=\"Open|Closed\" realtime=…>",
+  "source": "Lake Louise status app (linked from skilouise.com): GET https://ski-louise-status-page.vercel.app/api/ski-data (XML <lift name status=\"Open|Closed\">; realtime is not used)",
   "aliases": {
-    "top of the world": ["top of the world express"],
-    "pipestone express chair": ["pipestone express"],
-    "paradise": ["paradise chair"],
-    "ptarmigan": ["ptarmigan chair"]
+    "top of the world": [
+      "top of the world express"
+    ],
+    "pipestone express chair": [
+      "pipestone express"
+    ],
+    "paradise": [
+      "paradise chair"
+    ],
+    "ptarmigan": [
+      "ptarmigan chair"
+    ]
   },
   "notInApp": [],
   "notInFeed": []

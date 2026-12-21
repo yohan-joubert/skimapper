@@ -18,6 +18,10 @@ import serreChevalierOfficial from '../../resorts/serre-chevalier/official.json'
 import laClusazOverrides from '../../resorts/la-clusaz/overrides.json'
 import laClusazOfficial from '../../resorts/la-clusaz/official.json'
 import laClusazLiftStatus from '../../resorts/la-clusaz/lift-status.json'
+import whitefishLiftStatus from '../../resorts/whitefish/lift-status.json'
+import jacksonHoleLiftStatus from '../../resorts/jackson-hole/lift-status.json'
+import banffSunshineLiftStatus from '../../resorts/banff-sunshine/lift-status.json'
+import lakeLouiseLiftStatus from '../../resorts/lake-louise/lift-status.json'
 import whitefishOverrides from '../../resorts/whitefish/overrides.json'
 import whitefishOfficial from '../../resorts/whitefish/official.json'
 import jacksonHoleOverrides from '../../resorts/jackson-hole/overrides.json'
@@ -136,6 +140,7 @@ export const WHITEFISH: KnownResort = {
   villages: ['Village', 'Base Lodge', 'Summit House', 'North Side'],
   ...counts(whitefishOfficial as Official),
   tileSky: ['#1a237e', '#9fa8da'],
+  liftStatus: whitefishLiftStatus as LiftStatusConfig,
 }
 
 export const JACKSON_HOLE: KnownResort = {
@@ -147,6 +152,7 @@ export const JACKSON_HOLE: KnownResort = {
   villages: ['Teton Village', 'Rendezvous Mountain', 'Après Vous'],
   ...counts(jacksonHoleOfficial as Official),
   tileSky: ['#3e2723', '#bcaaa4'],
+  liftStatus: jacksonHoleLiftStatus as LiftStatusConfig,
 }
 
 export const BANFF_SUNSHINE: KnownResort = {
@@ -158,6 +164,7 @@ export const BANFF_SUNSHINE: KnownResort = {
   villages: ['Sunshine Village', "Goat's Eye", 'Gondola Base'],
   ...counts(banffSunshineOfficial as Official),
   tileSky: ['#f9a825', '#fff59d'],
+  liftStatus: banffSunshineLiftStatus as LiftStatusConfig,
 }
 
 export const LAKE_LOUISE: KnownResort = {
@@ -169,6 +176,7 @@ export const LAKE_LOUISE: KnownResort = {
   villages: ['Lake Louise', 'Whitehorn', 'Temple Lodge', 'Larch'],
   ...counts(lakeLouiseOfficial as Official),
   tileSky: ['#004d40', '#80cbc4'],
+  liftStatus: lakeLouiseLiftStatus as LiftStatusConfig,
 }
 
 export const KNOWN_RESORTS: KnownResort[] = [LES_3_VALLEES, PARADISKI, TIGNES_VAL_DISERE, CHAMONIX, SERRE_CHEVALIER, LA_CLUSAZ, WHITEFISH, JACKSON_HOLE, BANFF_SUNSHINE, LAKE_LOUISE]

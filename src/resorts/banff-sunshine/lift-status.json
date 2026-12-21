@@ -1,0 +1,19 @@
+{
+  "source": "Banff Sunshine Lifts & Trails Report page: GET https://www.skibanff.com/the-mountain/mountain-report/lifts-trails-report (HTML, node--type-lift blocks: Open / Closed / Standby)",
+  "aliases": {
+    "gondola": [
+      "village gondola"
+    ],
+    "jackrabbit fixed grip quad": [
+      "jackrabbit quad"
+    ],
+    "wawa fixed grip quad": [
+      "wawa quad"
+    ],
+    "super angel luxury express six pack": [
+      "super angel luxury express"
+    ]
+  },
+  "notInApp": [],
+  "notInFeed": []
+}

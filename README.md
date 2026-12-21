@@ -69,7 +69,8 @@ Official map PDFs go in `maps/<id>/` (git-ignored, never shipped: the artwork be
 
 `/api/lift-status?resort=<id>` (a Vercel function) relays Tignes' Lumiplan widget, Chamonix's Lumiplan
 bulletin and the Lumiplay maps of Paradiski and La Clusaz. Serre Chevalier has none. The four North
-American resorts publish lift states (saved in `test/fixtures/`), not yet read by the app. Closed lifts are left out of routes unless "Include closed lifts" is on. These feeds are
+American resorts' own pages and feeds are relayed too: Whitefish's snow report, Jackson Hole's website
+backend, Banff Sunshine's lifts & trails report and Lake Louise's status app. Closed lifts are left out of routes unless "Include closed lifts" is on. These feeds are
 undocumented: ask the resorts for permission before relying on them. The Android app doesn't call them.
 
 ## Tools

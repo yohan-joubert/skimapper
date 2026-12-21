@@ -3,6 +3,7 @@
 import { request as httpsRequest } from 'node:https'
 import { parseLumiplanBulletin, parseLumiplanLifts, type ResortLiftStatus } from '../src/core/status/lumiplan.js'
 import { parseLumiplayLifts, type LumiplayDynamic, type LumiplayStatic } from '../src/core/status/lumiplay.js'
+import { parseSkiBanffHtml, parseSkiLouiseXml, parseSkiWhitefishHtml, parseZaneray, type ZanerayFeed } from '../src/core/status/northAmerica.js'
 
 const USER_AGENT = 'SkiMapper/0.2 (+https://skimapper.vercel.app)'
 const TIMEOUT_MS = 15_000
@@ -73,11 +74,24 @@ function lumiplay(mapId: string): Source {
   }
 }
 
+/** GET a page or feed with fetch() and parse its text. */
+function page(url: string, parse: (text: string) => Omit<ResortLiftStatus, 'fetchedAtEpochMs'>): Source {
+  return async () => {
+    const response = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(TIMEOUT_MS) })
+    if (!response.ok) throw new Error(`The resort answered HTTP ${response.status}`)
+    return parse(await response.text())
+  }
+}
+
 const SOURCES: Record<string, Source> = {
   'tignes-val-disere': lumiplanWordpress('https://www.tignes.net/wp-admin/admin-ajax.php'),
   paradiski: lumiplay('49e0e3f9-d0a6-40c1-858e-6afeca4e7b75'),
   chamonix: lumiplanBulletin('chamonix'),
   'la-clusaz': lumiplay('e6173163-ed58-4409-98e8-c88d34e48599'),
+  whitefish: page('https://skiwhitefish.com/snowreport/', parseSkiWhitefishHtml),
+  'jackson-hole': page('https://jacksonhole-prod.zaneray.com/api/all.json', (text) => parseZaneray(JSON.parse(text) as ZanerayFeed)),
+  'banff-sunshine': page('https://www.skibanff.com/the-mountain/mountain-report/lifts-trails-report', parseSkiBanffHtml),
+  'lake-louise': page('https://ski-louise-status-page.vercel.app/api/ski-data', parseSkiLouiseXml),
 }
 
 const json = (body: unknown, status: number, cache: string) =>
