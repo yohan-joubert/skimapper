@@ -5,11 +5,11 @@ import { MY_LOCATION_ID, MY_LOCATION_NAME } from '../../core/graph/location'
 import type { Place, PlaceIndex } from '../../core/graph/places'
 import { fold } from '../../core/model/names'
 import type { MatchedLiftStatus } from '../../core/status/liftStatus'
-import { liftEmoji } from '../format'
 import { LevelIcon } from './LevelIcon'
+import { LiftIcon } from './LiftIcon'
 import { LiftStatusTag } from './LiftStatusTag'
 
-export const placeIcon = (p: Place) => (p.id === MY_LOCATION_ID ? '📍' : p.kind === 'LIFT' ? liftEmoji(p.liftType) : <LevelIcon level={p.difficulty ?? 'RED'} />)
+export const placeIcon = (p: Place) => (p.id === MY_LOCATION_ID ? '📍' : p.kind === 'LIFT' ? <LiftIcon type={p.liftType} /> : <LevelIcon level={p.difficulty ?? 'RED'} />)
 
 interface Props {
   label: string

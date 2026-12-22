@@ -1,4 +1,4 @@
-import type { EdgeKind, LiftType, SkiLevel } from '../core/model/model'
+import type { EdgeKind, SkiLevel } from '../core/model/model'
 
 export function formatDuration(seconds: number): string {
   const min = Math.max(1, Math.round(seconds / 60))
@@ -8,21 +8,6 @@ export function formatDuration(seconds: number): string {
 
 export function formatDistance(m: number): string {
   return m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1)} km`
-}
-
-export function liftEmoji(type: LiftType | null): string {
-  switch (type) {
-    case 'CABLE_CAR':
-      return '🚡'
-    case 'GONDOLA':
-      return '🚠'
-    case 'CHAIR_LIFT':
-      return '🪑'
-    case 'FUNICULAR':
-      return '🚞'
-    default:
-      return '⬆️'
-  }
 }
 
 const SLOPE_COLOUR: Record<SkiLevel, string> = { GREEN: '#2e9d4a', BLUE: '#1e6fd9', RED: '#d32f2f', BLACK: '#202124', DOUBLE_BLACK: '#000000' }

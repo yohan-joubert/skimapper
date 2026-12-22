@@ -4,7 +4,8 @@ import { MODE_LABEL } from '../../core/routing/router'
 import type { Step } from '../../core/routing/summarizer'
 import { LiftStatusTag } from '../components/LiftStatusTag'
 import { RouteMap } from '../components/RouteMap'
-import { formatDistance, formatDuration, liftEmoji, stepColour } from '../format'
+import { formatDistance, formatDuration, stepColour } from '../format'
+import { LiftIcon } from '../components/LiftIcon'
 import { goBack } from '../router'
 import { useUi } from '../store'
 
@@ -14,7 +15,7 @@ function instruction(s: Step): string {
   return `Ski ${s.name}`
 }
 
-const icon = (s: Step) => (s.kind === 'LIFT' ? liftEmoji(s.liftType) : s.kind === 'CONNECTOR' ? '🚶' : <LevelIcon level={s.difficulty ?? 'RED'} />)
+const icon = (s: Step) => (s.kind === 'LIFT' ? <LiftIcon type={s.liftType} /> : s.kind === 'CONNECTOR' ? '🚶' : <LevelIcon level={s.difficulty ?? 'RED'} />)
 
 export function RouteDetail({ index }: { index: number }) {
   const ui = useUi()
